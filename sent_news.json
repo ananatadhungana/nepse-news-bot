@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/170428",
-    "headline": "बाफियामा संशोधन हुँदै गरेका १० बुँदाहरू, के–के छन् प्रस्तावित व्यवस्था?",
-    "sent_at": "2026-11-20T10:02:42.478838+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/178761/",
-    "headline": "साताको सुनः २७ हजार ८०० रुपैयाँले घट्यो मूल्य",
-    "sent_at": "2026-11-20T10:02:46.357664+00:00"
-  },
-  {
-    "link": "https://arthasarokar.com/2026/11/on-friday-the-nepse-index-fell-by-7-38-points-with-the-market-at-2621-29-points.html",
-    "headline": "शुक्रबार ७.३८ अंकले घट्यो नेप्से परिसूचक, बजार २६२१.२९ बिन्दुमा",
-    "sent_at": "2026-11-20T10:02:49.357796+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/banking/403010",
-    "headline": "२६२१ विन्दुमा नेप्से, ३ अर्ब ८८ करोडको सेयर किनबेच",
-    "sent_at": "2026-11-20T10:02:49.357821+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/88832",
-    "headline": "Revenue over Rs 334 million raised from mountaineering",
-    "sent_at": "2026-11-20T10:02:49.357828+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthasarokar.com/2026/11/after-gold-prices-fell-those-planning-to-get-married-in-mansir-flocked-to-the-shops-disappointing-those-who-bought-at-high-prices.html",
-    "headline": "सुनको भाउ घटेपछि मंसिरमा विवाह गर्न लागेकाहरु सुन पसलमा झुम्मिए, महँगोमा किनेकाहरु निराश !",
-    "sent_at": "2026-11-20T10:02:50.252589+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/11/506567.html",
     "headline": "रिद्धि सिद्धि सिमेन्टको ‘शिलान्यासमा रिद्धि सिद्धिसँग’ योजना, ५ ग्राम चाँदीको सिक्कासहित पूजा सामग्री पाइने",
     "sent_at": "2026-11-20T10:02:54.183182+00:00"
@@ -8006,5 +7973,36 @@
     "link": "https://www.onlinekhabar.com/2026/11/2066769/foundation-stone-laid-for-3-motorable-bridges-in-rolpa-budget-of-rs-300-million",
     "headline": "रोल्पामा ३ मोटरेबल पुलको शिलान्यास, ३० करोड बजेट",
     "sent_at": "2026-11-28T12:31:56.648590+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/politics/403592",
+    "headline": "शक्तिखोर औद्योगिक क्षेत्रको काम अघि बढाउन मन्त्री लम्सालको निर्देशन",
+    "sent_at": "2026-11-28T13:02:01.754908+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/11/28/785306/businessmen-urge-speaker-to-facilitate-trade-in-border-areas-and-assist-in-airport-operations/",
+    "headline": "सीमा क्षेत्रको व्यापार सहजीकरण र विमानस्थल सञ्चालनमा सहयोग गर्न सभामुखसँग व्यवसायीको आग्रह",
+    "sent_at": "2026-11-28T13:02:05.690811+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/11/2066971/pokharas-municipal-transport-starts-electric-bus-service-hands-over-16-minibuses",
+    "headline": "पोखराको नगर यातायातले थाल्यो विद्युतीय बस सेवा, १६ थान मिनिबस हस्तान्तरण",
+    "sent_at": "2026-11-28T13:02:09.606912+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/politics/403591",
+    "headline": "सिग्नेचर पुल निर्माणको निरीक्षणपछि पूर्वाधारमन्त्रीले सिडिओलाई भने– ठेकेदारलाई जेलमा राख्नू",
+    "sent_at": "2026-11-28T13:02:14.450774+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261128183024.html",
+    "headline": "एमसीसी परियोजनाको कार्यान्वयन अवधि एक वर्ष थप्ने सरकारको निर्णय, थप खर्च नलाग्ने",
+    "sent_at": "2026-11-28T13:02:18.395575+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/11/2066964/ministry-of-finance-granted-authority-to-extend-mcc-compact-by-one-year",
+    "headline": "एमसीसी कम्प्याक्टको म्याद एक वर्ष थप गर्ने अधिकार अर्थमन्त्रालयलाई प्रदान",
+    "sent_at": "2026-11-28T13:02:21.395725+00:00",
+    "dup": true
   }
 ]
