@@ -1,32 +1,5 @@
 [
   {
-    "link": "https://himalpress.com/2026/11/new-transit-routes-and/",
-    "headline": "पारवहनका नयाँ ढोका र पुराना प्रतिबद्धता कार्यान्वयन गर्ने अवसर",
-    "sent_at": "2026-11-21T10:02:19.264583+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/gold-tumbles-14-months-low-as-price-nosedives-rs-26300-in-a-week-silver-she-86-59.html",
-    "headline": "Gold tumbles 14 months low as price nosedives Rs 26,300 in a week; silver sheds Rs 590",
-    "sent_at": "2026-11-21T10:32:01.056448+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261121154658.html",
-    "headline": "आधा अर्ब लगानीमा पोखरामा बन्दै अत्याधुनिक क्लब, कमर्सियल कम्प्लेक्स पनि सँगै",
-    "sent_at": "2026-11-21T10:32:01.899534+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/11/private-sector-engagement-with-india/",
-    "headline": "‘भारतसँग निजी क्षेत्रका समस्या प्राथमिकताका साथ उठाइयोस्’",
-    "sent_at": "2026-11-21T11:02:01.760089+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/87651/work-begins-to-prevent-dry-landslides-in-ghoptebhir-by-closing-the-highway",
-    "headline": "Prithvi Highway Section Closed Daily for Landslide Prevention",
-    "sent_at": "2026-11-21T11:02:04.760296+00:00",
-    "dup": true
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/229830",
     "headline": "विद्युत् ठेक्का वर्षौंदेखि अलपत्र, अँध्यारोमा गाउँबस्ती",
     "sent_at": "2026-11-21T11:02:06.758741+00:00"
@@ -7995,5 +7968,32 @@
     "link": "http://english.ratopati.com/story/88804/a-total-of-rs-169-billion-was-transferred-to-malaysia-17-times-in-4-years",
     "headline": "Investigation Reveals Rs 1.69 Billion Sent to Malaysia in 17 Tranches",
     "sent_at": "2026-11-29T09:32:23.740789+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/11/national-lifes-gandaki-province-level-ceo-club-felicitation-program-concluded.html",
+    "headline": "नेशनल लाइफको गण्डकी प्रदेशस्तरीय सिइओ क्लब सम्मान कार्यक्रम सम्पन्न",
+    "sent_at": "2026-11-29T10:02:21.282660+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261129154124.html",
+    "headline": "एक महिनाभित्र तनहुँ र चितवन जोड्ने घुमाउने पुलको निर्माण थाल्ने मन्त्री लम्सालले गरे प्रतिबद्धता",
+    "sent_at": "2026-11-29T10:02:24.994570+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/88811/mcc-deadline-extended-now-awaiting-board-approval",
+    "headline": "Millennium Challenge Account Nepal Project Duration Extended by One Year",
+    "sent_at": "2026-11-29T10:02:27.994766+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html",
+    "headline": "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
+    "sent_at": "2026-11-29T10:02:28.720397+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/170706",
+    "headline": "आफ्नो बैंक खाता अरूलाई चलाउन दिनुहुन्छ ? हुण्डीको ‘म्युल’ बन्न सक्ने जोखिम",
+    "sent_at": "2026-11-29T10:02:31.720549+00:00",
+    "dup": true
   }
 ]
