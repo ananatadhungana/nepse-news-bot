@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://kathmandupost.com/national/2026/11/22/delhi-positive-on-2-billion-nepal-aid-proposal-new-air-route-yet-to-be-agreed",
-    "headline": "Delhi positive on $2 billion Nepal aid proposal, new air route yet to be agreed",
-    "sent_at": "2026-11-22T01:01:52.888853+00:00"
-  },
-  {
     "link": "https://bizmandu.com/content/20261122064514.html",
     "headline": "भन्सारको अधिकांश काम डिजिटल, तर ड्रोनबाट सीमा निगरानी कति सम्भव?",
     "sent_at": "2026-11-22T01:01:56.399865+00:00"
@@ -7988,5 +7983,11 @@
     "link": "https://bizmandu.com/content/20261129172148.html",
     "headline": "बाढीमा परेका आयोजनाको ‘डेब्रिज’ हटाउन धमाधम कम्पनी छान्दै प्राधिकरण, उपकरण कसरी लाने?",
     "sent_at": "2026-11-29T12:32:30.945248+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/govt-warns-of-taking-stern-action-against-manpower-sending-workers-in-indiv-62-22.html",
+    "headline": "Govt warns of taking stern action against manpower sending workers in individual labor permits",
+    "sent_at": "2026-11-29T13:02:16.343710+00:00",
+    "dup": true
   }
 ]
