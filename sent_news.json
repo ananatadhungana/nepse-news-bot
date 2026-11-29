@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/11/506201.html",
-    "headline": "३० दिनसम्म मात्रै बिदा सञ्चित गर्न पाइने, बढी अवधिको बिदाबापत पारिश्रमिक भुक्तानी गर्नुपर्ने",
-    "sent_at": "2026-11-22T04:31:49.504628+00:00"
-  },
-  {
     "link": "https://arthasarokar.com/2026/11/build-nepal-expo-2026-is-underway-in-bharatpur-with-the-goal-of-boosting-the-slowing-housing-and-construction-sector.html",
     "headline": "सुस्ताएको घरजग्गा र निर्माण क्षेत्रलाई गति दिने लक्ष्यसहित भरतपुरमा ‘बिल्ड नेपाल एक्स्पो-२०२६’ हुँदै",
     "sent_at": "2026-11-22T04:31:53.214001+00:00"
@@ -7989,5 +7984,11 @@
     "link": "https://bizmandu.com/content/20261129211018.html",
     "headline": "सुपारी तथा छोकडाको कोटा तोकेर आयात खोल्ने तयारी, व्यवसायी भन्छन्, ‘ओजिएलमै खुला गर’",
     "sent_at": "2026-11-29T15:31:48.908968+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/11/29/785612/the-issue-of-double-taxation-is-becoming-complicated-arbitrary-interpretations-are-affecting-foreign-investment/",
+    "headline": "दोहोरो करको विषय पेचिलो बन्दै, आफूखुसी व्याख्याले विदेशी लगानीलाई असर",
+    "sent_at": "2026-11-29T16:16:38.331378+00:00",
+    "dup": true
   }
 ]
