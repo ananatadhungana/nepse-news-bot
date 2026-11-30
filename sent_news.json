@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://bizkhabar.com/267735",
-    "headline": "प्रतितोला २४ सयले घट्यो सुनको मूल्य, कतिमा हुँदैछ कारोबार ?",
-    "sent_at": "2026-11-22T05:31:56.047678+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261122105740.html",
-    "headline": "प्रोभिजनिङ राइट ब्याक गर्दा श्रृजनशील लघुवित्तको नाफा २ करोड ५ लाख, बढ्यो खराब कर्जा",
-    "sent_at": "2026-11-22T05:31:59.811822+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/68963",
-    "headline": "Gold price drops by Rs 2, 800 per tola on Sunday",
-    "sent_at": "2026-11-22T06:01:54.265930+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/wagle-promises-support-for-customs-infrastructure-while-demanding-strict-revenue-targets-2026-11-22",
-    "headline": "Wagle Promises Support for Customs Infrastructure While Demanding Strict Revenue Targets",
-    "sent_at": "2026-11-22T06:01:55.239798+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=132776",
     "headline": "अन्तर्राष्ट्रिय बजारमा सुनचाँदीको मूल्यमा पहिरो : सुन प्रतिऔंस ८६ डलरले घट्यो, चाँदीमा झण्डै ४ प्रतिशतको गिरावट",
     "sent_at": "2026-11-22T06:01:59.003882+00:00"
@@ -7988,5 +7967,26 @@
     "link": "https://gorkhapatraonline.com/news/230908",
     "headline": "भोटेकोशीमै बग्यो चाडपर्वको खुसी",
     "sent_at": "2026-11-30T01:02:08.419067+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment",
+    "headline": "Britain’s ambassador on festivals, floods and foreign investment",
+    "sent_at": "2026-11-30T01:31:55.039688+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/88860/project-showcase-opportunity-at-nepal-infrastructure-summit-2026",
+    "headline": "Nepal Infrastructure Summit 2026 to Showcase Public-Private Projects",
+    "sent_at": "2026-11-30T01:31:58.762420+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/88859/the-500-million-dollar-budhi-gandaki-project-was-launched-with-a-budget-of-15-billion",
+    "headline": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
+    "sent_at": "2026-11-30T01:32:01.762594+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/nepals-new-air-route-will-be-judged-at-the-runway-35-98.html",
+    "headline": "Nepal’s New Air Route Will Be Judged at the Runway",
+    "sent_at": "2026-11-30T01:32:02.670670+00:00"
   }
 ]
