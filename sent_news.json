@@ -1,11 +1,5 @@
 [
   {
-    "link": "http://english.ratopati.com/story/87914/revenue-leakage-provisions-being-repealed-to-eliminate-legal-duplication",
-    "headline": "Finance Ministry Proposes Repeal of Revenue Leakage Control Laws",
-    "sent_at": "2026-11-23T09:32:25.851189+00:00",
-    "dup": true
-  },
-  {
     "link": "http://english.ratopati.com/story/87912/indias-vast-energy-market-can-make-nepals-hydropower-a-basis-for-economic-prosperity-modi",
     "headline": "India's PM Modi Highlights Nepal's Hydropower Potential, Jointly Inaugurates Lower Arun Project",
     "sent_at": "2026-11-23T09:32:25.851219+00:00",
@@ -7971,5 +7965,11 @@
     "link": "https://www.onlinekhabar.com/2026/11/2068293/announcement-to-waive-certain-loans-of-rasuwa-flood-victims",
     "headline": "रसुवा बाढी प्रभावितको निश्चित कर्जा मिनाहा गर्ने घोषणा",
     "sent_at": "2026-11-30T17:02:08.896633+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/govt-cuts-electricity-vat-for-household-consumers-to-1-percent-38-30.html",
+    "headline": "Govt cuts electricity VAT for household consumers to 1 percent",
+    "sent_at": "2026-11-30T17:31:50.096829+00:00",
+    "dup": true
   }
 ]
