@@ -1,59 +1,5 @@
 [
   {
-    "link": "http://english.ratopati.com/story/87810/increase-in-tourist-arrivals",
-    "headline": "Annapurna Conservation Area Sees 123,714 Foreign Tourists from July to October",
-    "sent_at": "2026-11-22T17:16:36.611379+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508026",
-    "headline": "पोखरामा करिब ५० करोडको लगानीमा ‘क्लब भोल्कानो’ निर्माण हुँदै",
-    "sent_at": "2026-11-22T17:16:39.611560+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508028",
-    "headline": "महँगिएको सुन र डलर मूल्य किन निरन्तर घट्यो ?",
-    "sent_at": "2026-11-22T17:31:36.823999+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230012",
-    "headline": "बीमाको दाबी रुजु अब छिटो र प्रभावकारी हुने",
-    "sent_at": "2026-11-22T17:46:39.255438+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/11/22/96350",
-    "headline": "तीन दिने कृषि यान्त्रीकरण प्रदर्शनी सम्पन्न, ४२ हजार १४९ दर्शकले गरे अवलोकन",
-    "sent_at": "2026-11-22T18:01:50.763504+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292185-2026-11-22-23-6-48",
-    "headline": "अस्ट्रेलियन डलर, युरो र पाउन्डको मूल्य थप घट्यो, बहराइन दिनार महँगियो",
-    "sent_at": "2026-11-22T23:16:18.694637+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/11/23/india-likely-to-announce-1-5-billion-package-for-nepal-air-route-deal-under-discussion",
-    "headline": "India likely to announce $1.5 billion package for Nepal, air-route deal under discussion",
-    "sent_at": "2026-11-23T00:16:17.616113+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261123060006.html",
-    "headline": "सेयर लगानीकर्ताको हातमा १७ अर्ब ३० करोड नगद लाभांश, बढ्ला आर्थिक गतिविधि?",
-    "sent_at": "2026-11-23T00:16:18.439825+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/88912",
-    "headline": "HIB upgrades its MIS, incorporating latest technology",
-    "sent_at": "2026-11-23T00:16:22.322526+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/88910",
-    "headline": "PM Shah, Dr. Jaishankar discuss trade, connectivity and cooperation",
-    "sent_at": "2026-11-23T00:16:25.322655+00:00",
-    "dup": true
-  },
-  {
     "link": "https://myrepublica.nagariknetwork.com/news/gold-demand-soars-to-40-kg-a-day-as-price-drops-rs-81700-per-tola-from-hist-21-92.html",
     "headline": "Demand for gold jumps tenfold as prices retreat from record high",
     "sent_at": "2026-11-23T00:31:37.825584+00:00"
@@ -7979,5 +7925,59 @@
     "link": "https://nepalpress.com/2026/11/30/785797/uml-lumbinis-decision-along-with-strengthening-the-party-preparations-for-local-elections-will-begin/",
     "headline": "एमाले लुम्बिनीको निर्णय : पार्टी सुदृढीकरणसँगै स्थानीय निर्वाचनको तयारीमा जुट्ने",
     "sent_at": "2026-11-30T09:02:27.018715+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100007847",
+    "headline": "प्राविधिक समस्याले १५ मिनेट ठप्प भयो नेपाल टेलिकमको सेवा",
+    "sent_at": "2026-11-30T09:32:15.028951+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/11/508790.html",
+    "headline": "दीपक भट्टको रिटमा सर्वोच्चले माग्यो बिमा सम्बन्धी मुद्दाको सक्कल मिसिल",
+    "sent_at": "2026-11-30T09:32:16.603170+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/179608/",
+    "headline": "आईपीओ निष्कासनको तयारीमा गरिमा होडिल्ङ्स, साधारण सभा पुस ५ गते",
+    "sent_at": "2026-11-30T09:32:20.323298+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/88935/62-crore-demand-to-cut-26-thousand-trees-in-daiji-chela-industrial-area",
+    "headline": "Bedkot Municipality Industrial Zone: Rs 62 Crore Demanded for Tree Cutting",
+    "sent_at": "2026-11-30T09:32:24.026385+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/30/1053148/",
+    "headline": "दैजी छेला औद्योगिक क्षेत्र : २६ हजार रुख कटान गर्न ६२ करोड माग",
+    "sent_at": "2026-11-30T09:32:27.026520+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/11/30/govt-revenue-from-telecom-sector-falls-by-rs-2-1-billion-in-five-years/",
+    "headline": "Govt revenue from telecom sector falls by Rs 2.1 billion in five years",
+    "sent_at": "2026-11-30T09:32:27.026551+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/179604/",
+    "headline": "दीपक भट्टको बन्दी प्रत्यक्षीकरण रिटमा मिसिल कागज झिकाउने सर्वोच्चको आदेश",
+    "sent_at": "2026-11-30T09:32:27.026558+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/11/508785.html",
+    "headline": "आगामी दशकभित्र विश्व अर्थतन्त्रमा उदीयमान राष्ट्रहरूको हिस्सा आधाभन्दा बढी हुने प्रक्षेपण, भारत प्रमुख लाभग्राही",
+    "sent_at": "2026-11-30T09:32:27.723718+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/179599/",
+    "headline": "एनआईसी एशिया बैंकको स्वतन्त्र सञ्चालक खतिवडाले दिए राजीनामा",
+    "sent_at": "2026-11-30T09:32:31.412300+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html",
+    "headline": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+    "sent_at": "2026-11-30T09:32:35.115612+00:00"
   }
 ]
