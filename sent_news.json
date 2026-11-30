@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/179010/",
-    "headline": "सीएनआई र भारतका लागि नेपाली राजदुतबीच नयाँ दिल्लीमा छलफल",
-    "sent_at": "2026-11-23T09:32:19.178230+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/23/1050746/",
-    "headline": "पेट्रोलियम पूर्वाधारमा नेपाल–भारत सहकार्य विस्तार, इन्धन ढुवानी खर्च ५० प्रतिशतसम्म घट्ने",
-    "sent_at": "2026-11-23T09:32:22.178428+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/87916/vcts-should-be-made-practical-and-business-friendly-mp-khadka",
-    "headline": "MP Khadka Calls for Practical, Transparent, and Business-Friendly Vehicle and Consignment Tracking System",
-    "sent_at": "2026-11-23T09:32:22.851031+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/87914/revenue-leakage-provisions-being-repealed-to-eliminate-legal-duplication",
     "headline": "Finance Ministry Proposes Repeal of Revenue Leakage Control Laws",
     "sent_at": "2026-11-23T09:32:25.851189+00:00",
@@ -7970,5 +7954,22 @@
     "link": "https://www.thahakhabar.com/detail/312793",
     "headline": "बाढीप्रभावितको पुन:स्थापना र पुन:निर्माणमा तीन तहका सरकारबीच समन्वय गरिने",
     "sent_at": "2026-11-30T16:32:08.775539+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/11/229649/",
+    "headline": "व्यावसायिक असफलतालाई अपराध नमान्ने गरी आठवटा ऐनसहित कानुन संशोधन गरिने",
+    "sent_at": "2026-11-30T17:02:08.006411+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/179697/",
+    "headline": "निजी सम्पत्तिको सुरक्षा, ४० वर्षे घरकर्जा र उद्योगलाई सहुलियतसम्मका २५ बुँदे आर्थिक सुधार सार्वजनिक",
+    "sent_at": "2026-11-30T17:02:08.006428+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/11/2068293/announcement-to-waive-certain-loans-of-rasuwa-flood-victims",
+    "headline": "रसुवा बाढी प्रभावितको निश्चित कर्जा मिनाहा गर्ने घोषणा",
+    "sent_at": "2026-11-30T17:02:08.896633+00:00"
   }
 ]
