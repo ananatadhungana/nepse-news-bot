@@ -1,56 +1,5 @@
 [
   {
-    "link": "http://english.ratopati.com/story/88048/excessive-regulation-has-increased-the-burden-on-the-economy-15-old-acts-are-being-repealed-finance-minister-wagle",
-    "headline": "Finance Minister Dr. Swarnim Wagle Calls for Legal Reforms to Facilitate Economic Activities",
-    "sent_at": "2026-11-24T07:32:31.878806+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.osnepal.com/detail/594431",
-    "headline": "जनकपुरधाम आईपुग्यो अयोध्या—जनकपुर (सरयू कमला)एक्सप्रेस रेल, यात्रुहरुको भव्य स्वागत",
-    "sent_at": "2026-11-24T07:32:31.878836+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nagariknews.nagariknetwork.com/social-affairs/farmers-excited-after-finding-a-flower-market-in-their-fields-br-43-52.html",
-    "headline": "बारीमै फूलको बजार पाएपछि किसान उत्साहित",
-    "sent_at": "2026-11-24T07:32:31.878841+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/88047/farmers-excited-after-finding-a-flower-market-in-their-fields",
-    "headline": "Farmers in Tanahun's Magde Rural Municipality Achieve Success with Marigold Cultivation",
-    "sent_at": "2026-11-24T07:32:31.878844+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230220",
-    "headline": "बारीमै फूलको बजार पाएपछि किसान उत्साहित",
-    "sent_at": "2026-11-24T07:32:31.878848+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2064347/sunkoshi-marine-diversion-contract-canceled-director-general-rajouria-admits-visit-to-prime-ministers-office",
-    "headline": "सिँचाइ विभागका महानिर्देशक रजौरियाद्वारा प्रधानमन्त्री कार्यालय गएको स्वीकार",
-    "sent_at": "2026-11-24T07:32:32.807591+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=132860",
-    "headline": "अर्थमन्त्री वाग्लेलाई एमाले सांसद कँडेलको प्रश्नः ‘समुन्नत नेपालको कार्ययोजना खोइ ?’",
-    "sent_at": "2026-11-24T08:02:22.392428+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/96817",
-    "headline": "भैरहवाका लागि १० हजार फिटमुनिको प्रवेश उचाइ आवश्यक, २१ हजारको रुटले निम्त्याउन सक्छ समस्या",
-    "sent_at": "2026-11-24T08:02:25.392587+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/507480.html",
-    "headline": "हुलास स्टिल डन्डष्ट्रिजको व्यापार १२ प्रतिशतले बढ्यो, कति गर्यो कारोबार ?",
-    "sent_at": "2026-11-24T08:02:26.042854+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/88062/mp-budha-demands-offline-option-saying-making-online-system-mandatory-in-remote-areas-will-cause-problems",
     "headline": "MP Khadak Bahadur Buda Demands Offline Option for Online Business System",
     "sent_at": "2026-11-24T08:02:30.078734+00:00"
@@ -7954,5 +7903,53 @@
     "link": "https://nepalpress.com/2026/12/01/786270/proton-e-mass-5-wins-best-entry-level-electric-vehicle-award/",
     "headline": "प्रोटोन ई.मास ५ जित्यो ‘उत्कृष्ट इन्ट्रि लेभल विद्युतीय गाडी’ अवार्ड",
     "sent_at": "2026-12-01T12:32:38.540258+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50874/",
+    "headline": "Prime Tiles Secures Indian Quality Certification",
+    "sent_at": "2026-12-01T13:02:25.654800+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/508798",
+    "headline": "प्राइम टाइल्सले पायो भारतीय आईएसआई प्रमाणीकरण",
+    "sent_at": "2026-12-01T13:02:28.654968+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/67877",
+    "headline": "अनलाइन अफरको प्रलोभनमा हजारौँ आकर्षित, लक्ष्मी सनराइजको अभियानमा ३२ हजार क्लिक",
+    "sent_at": "2026-12-01T13:02:28.655002+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231155",
+    "headline": "मधेशमा जलवायु परिवर्तन अनुकुलित सौर्य उर्जा कार्यक्रम शुभारम्भ",
+    "sent_at": "2026-12-01T13:02:29.760052+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/67868",
+    "headline": "लक्ष्मी सनराइजको सेयर मूल्य समायोजन, प्रतिकित्ता २७३.३३ रुपैयाँ कायम",
+    "sent_at": "2026-12-01T13:02:33.512309+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/bhote-koshi-flood-279-4-million-released-to-provide-relief-to-the-families-of-the-missing.html",
+    "headline": "भोटेकोशी बाढी: बेपत्ताका परिवारलाई राहत दिन २७ करोड ९४ लाख निकाशा",
+    "sent_at": "2026-12-01T13:02:37.464071+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2068819/shares-worth-rs-20-5-crore-purchased-through-margin-lending-these-are-the-companies-with-the-most-shares-purchased",
+    "headline": "मार्जिन लेन्डिङमार्फत् साढे २० करोडको सेयर खरिद, यी हुन् धेरै किनिएका कम्पनी",
+    "sent_at": "2026-12-01T13:02:40.464230+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261201173025.html",
+    "headline": "‘विदेशी लगानीकर्तालाई आकर्षित गर्न सरकारले देशभित्रका व्यवसायीको सुरक्षा गर्नुपर्छ’",
+    "sent_at": "2026-12-01T13:02:41.425275+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/nepali-teen-entrepreneur-makes-forbes-list-with-ai-startup-95-80.html",
+    "headline": "Nepali teen entrepreneur makes Forbes list with AI startup",
+    "sent_at": "2026-12-01T13:02:45.386141+00:00"
   }
 ]
