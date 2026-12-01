@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/11/228628/",
-    "headline": "बैंकिङ प्रणालीको अधिक तरलता घट्दै, अघिल्लो दिनको तुलनामा १ खर्ब २३ अर्बले कमी",
-    "sent_at": "2026-11-24T09:02:26.626061+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/11/24/why-buying-a-first-home-is-becoming-a-distant-dream-for-young-nepalis",
-    "headline": "Why buying a first home is becoming a distant dream for young Nepalis",
-    "sent_at": "2026-11-24T09:32:09.206012+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/507520.html",
-    "headline": "सेयर बजारमा १५.३९ अंकको वृद्धि, साढे ५ अर्बको कारोबार",
-    "sent_at": "2026-11-24T09:32:13.092346+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/507516.html",
-    "headline": "सुनकोशी–मरिण ठेक्का रद्द प्रकरणमा सांसदहरूले जान्न चाहे: कानुनी बाध्यता कि राजनीतिक पूर्वाग्रह ?",
-    "sent_at": "2026-11-24T09:32:17.026057+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/267926",
-    "headline": "दोहोरो अंकले बढ्यो नेप्से, साढे ५ अर्बभन्दा धेरैको सेयर किनबेच",
-    "sent_at": "2026-11-24T09:32:20.026245+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthadabali.com/2026/11/24/96424",
     "headline": "महालक्ष्मी विकास बैंकद्वारा सीताराम प्रसाई जेहेन्दार विद्यार्थी छात्रवृत्ति प्रदान",
     "sent_at": "2026-11-24T09:32:20.930080+00:00"
@@ -7948,6 +7922,36 @@
     "link": "https://bizpati.com/2026/12/229800/",
     "headline": "निजी क्षेत्रको विश्वास पुनर्स्थापना गर्न २५ बुँदे आर्थिक सुधारको प्रभावकारी कार्यान्वयन आवश्यक : अग्रवाल",
     "sent_at": "2026-12-01T14:31:59.489729+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133123",
+    "headline": "आर्थिक सुधार तथा पुनरुत्थानका २५ बुँदे घोषणा सम्बन्धमा अर्थमन्त्री डा.स्वर्णिम वाग्ले र निजी क्षेत्रबीच छलफल",
+    "sent_at": "2026-12-01T15:02:19.669373+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97104",
+    "headline": "राष्ट्रिय वाणिज्य बैंकको ‘आरबिबिएल डिबेन्चर २०८९’ नेप्सेमा सूचीकृत",
+    "sent_at": "2026-12-01T15:02:19.669396+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/china-backed-project-to-expand-solar-powered-water-irrigation-in-madhesh-18-19.html",
+    "headline": "China-backed project to expand solar-powered water, irrigation in Madhesh",
+    "sent_at": "2026-12-01T15:02:19.669401+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89108/there-are-no-roads-they-walk-6-hours-to-seek-relief",
+    "headline": "Bhote Koshi Flood Victims Face Hardship",
+    "sent_at": "2026-12-01T15:02:19.669404+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/170809",
+    "headline": "ऋण तिर्न नसक्ने र नतिर्नेलाई अब एउटै व्यवहार नहुने, ४५ दिनभित्र नयाँ मापदण्ड",
+    "sent_at": "2026-12-01T15:02:19.669407+00:00",
     "dup": true
   }
 ]
