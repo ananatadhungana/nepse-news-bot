@@ -1,28 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230108",
-    "headline": "आर्थिक स्वतन्त्रतामा बाधक कानुन हटाउँदै सरकार: कानुनमन्त्री गौतम",
-    "sent_at": "2026-11-23T11:32:48.414699+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/170499",
-    "headline": "नेपाल–भारतका ६ पूर्वाधार परियोजनामा सहकार्य, तीनको शिलान्यास",
-    "sent_at": "2026-11-23T11:32:48.414703+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/construction-of-tulsipur-ghorahi-road-resumes-after-seven-year-delay-50-22.html",
-    "headline": "Construction of Tulsipur-Ghorahi road resumes after seven-year delay",
-    "sent_at": "2026-11-23T11:32:49.223755+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/170476",
-    "headline": "नेपाल-भारत बैंकिङ सहकार्य : डिजिटल कारोबारदेखि सीमापार रेमिट्यान्ससम्म",
-    "sent_at": "2026-11-23T11:32:52.223940+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nagariknews.nagariknetwork.com/social-affairs/more-than-a-hundred-tourists-arrive-at-korala-checkpoint-daily-10-89.html",
     "headline": "कोरला नाकामा दैनिक पुग्छन् सय बढी पर्यटक",
     "sent_at": "2026-11-23T12:02:46.814530+00:00"
@@ -7954,5 +7931,28 @@
     "link": "https://gorkhapatraonline.com/news/231074",
     "headline": "राकम कर्णाली नयाँ सहर आयोजना अलपत्र",
     "sent_at": "2026-12-01T04:02:17.025059+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/292796-2026-12-1-4-15-2",
+    "headline": "ढोरपाटनबाट ११ किमि टाढा निशेलढोरमा कहिले पुग्ला बिजुली?",
+    "sent_at": "2026-12-01T04:31:51.995531+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://ictsamachar.com//story/100007850",
+    "headline": "छुट र अफरको लोभमा कति सजिलै पर्छन् नेपाली ? बैंकको प्रयोगले देखायो डिजिटल ठगीको यस्तो तथ्य",
+    "sent_at": "2026-12-01T04:31:51.995555+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89011/governments-25-point-economic-package-is-only-cosmetic-reforms-will-not-solve-structural-crisis-bhattarai",
+    "headline": "Former PM Bhattarai Comments on Government's Economic Package",
+    "sent_at": "2026-12-01T04:31:51.995559+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/01/796619/",
+    "headline": "जलवायु परिवर्तनको चपेटामा हिमाल र पदमार्ग : जोखिममा पर्यटन अर्थतन्त्र, कस्तो होला भविष्य ?",
+    "sent_at": "2026-12-01T04:31:52.952443+00:00"
   }
 ]
