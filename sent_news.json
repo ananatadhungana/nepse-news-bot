@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://arthasarokar.com/2026/11/on-tuesday-the-nepse-index-rose-by-15-39-points-with-the-market-at-2638-95-points.html",
-    "headline": "मंगलबार १५.३९ अंकले बढ्यो नेप्से परिसूचक, बजार २६३८.९५ बिन्दुमा",
-    "sent_at": "2026-11-24T10:03:35.394221+00:00",
-    "dup": true
-  },
-  {
     "link": "https://clickmandu.com/2026/11/507537.html",
     "headline": "एनएमबी बैंकलाई भिजा लिडरसिप कन्क्लेभमा दुई अवार्ड",
     "sent_at": "2026-11-24T10:03:36.175143+00:00"
@@ -7954,5 +7948,10 @@
     "headline": "दोहोरो अंकले बढ्यो नेप्से, ५ अर्बभन्दा धेरैको कारोबार",
     "sent_at": "2026-12-01T15:16:50.939498+00:00",
     "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/bfis-industrial-loans-increase-12-percent-while-capacity-utilization-falls--30-55.html",
+    "headline": "BFIs’ industrial loans increase 12 percent, while capacity utilization falls below 50 percent",
+    "sent_at": "2026-12-01T15:32:15.126101+00:00"
   }
 ]
