@@ -1,79 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/179062/",
-    "headline": "प्रि ओपन सेसनमा १.५७ अंकले बढ्यो नेप्से",
-    "sent_at": "2026-11-24T05:16:46.552116+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2064270/gold-price-increased-by-5300-in-two-days",
-    "headline": "दुई दिनमा ५ हजार ३ सय बढ्यो सुन",
-    "sent_at": "2026-11-24T05:16:46.552123+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/nepal-must-build-its-resilience-strategy-on-its-own-experience-62-33.html",
-    "headline": "‘Nepal must build its resilience strategy on its own experience’",
-    "sent_at": "2026-11-24T05:16:47.468915+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/507447.html",
-    "headline": "विक्रेताकै तथ्यांकबाट अनलाइन बजारले प्रतिस्पर्धा गर्न नपाउने, विदेशबाट भुक्तानी लिन पनि खुल्दै बाटो",
-    "sent_at": "2026-11-24T05:16:51.400882+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261124104452.html",
-    "headline": "सेयरधनीलाई सोल्टी होटलको आकर्षक लाभांश, ३६.८४ प्रतिशत प्रतिफल वितरण गर्ने",
-    "sent_at": "2026-11-24T05:16:55.317779+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/228585/",
-    "headline": "शेयर बजारका ५ ठूला अपडेट : कसले दिँदैछ लाभांश, कहाँ भयो मूल्य समायोजन ?",
-    "sent_at": "2026-11-24T05:16:59.215615+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/267875",
-    "headline": "जलविद्युत प्रवर्द्धकको फण्डा : लगानीकर्तालाई शून्य लाभांश, सेयर बेच्न हकप्रदको धन्दा",
-    "sent_at": "2026-11-24T05:17:03.140543+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/news-hk/292286-2026-11-24-5-17-39",
-    "headline": "हङकङमा नेपालीको ‘पब्लिक इन्भेस्मेन्ट ग्रुप’ लगातार लाभांश वितरण गर्न सफल",
-    "sent_at": "2026-11-24T05:31:53.316254+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179064/",
-    "headline": "कोशी प्रदेशमा एक महिनामा ६७ वटा बैंकिङ्ग कसुरका उजुरी दर्ता",
-    "sent_at": "2026-11-24T05:31:57.085961+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/228597/",
-    "headline": "सोल्टी होटलले घोषणा गर्‍यो झन्डै ३७ प्रतिशत लाभांश",
-    "sent_at": "2026-11-24T05:32:00.086140+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2064254/wind-blows-off-roofs-of-schools-and-houses-in-north-gorkha",
-    "headline": "उत्तरी गोरखामा हावाहुरीले विद्यालय र घरका छाना उडायो",
-    "sent_at": "2026-11-24T05:32:00.744917+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/11/24/783999/city-express-investment-fund-honored/",
-    "headline": "सिटी एक्सप्रेस इन्भेष्टमेन्ट फण्ड सम्मानित",
-    "sent_at": "2026-11-24T06:02:21.991256+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/manish-jha-unrest-sunkoshi-marin-diversion-project.html",
-    "headline": "Manish Jha warns of Madhesh unrest if Sunkoshi-Marin diversion project is scrapped",
-    "sent_at": "2026-11-24T06:02:25.745564+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261124113830.html",
-    "headline": "बागमती सरकारले पुनर्निर्माणमा ६ अर्ब खर्चिने, मुख्यमन्त्रीले भने- केन्द्र सरकार एक्लै नहिंडोस्",
-    "sent_at": "2026-11-24T06:02:28.745843+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthadabali.com/2026/11/24/96407",
     "headline": "विकास योजना कटौती गरेर विपद् प्रभावित क्षेत्रमा ६ अर्ब खर्चिँदै बागमती सरकार",
     "sent_at": "2026-11-24T06:02:28.745878+00:00",
@@ -7957,5 +7883,83 @@
     "link": "https://bizkhabar.com/268436",
     "headline": "सरकारले निजी क्षेत्रको मनोबल बढाउने काम गरेपनि प्रतिफल आउन सकेन : चेम्बर अध्यक्ष अग्रवाल",
     "sent_at": "2026-12-01T10:02:36.188983+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/lumbini-bikas-bank-leads-rs-2057-crore-margin-lending-turnover-on-nepse-commercial-banks-dominate-top-10-list-2026-12-01",
+    "headline": "Lumbini Bikas Bank Leads Rs 20.57 Crore Margin Lending Turnover on NEPSE; Commercial Banks Dominate Top 10 List",
+    "sent_at": "2026-12-01T10:32:38.323545+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/6-rbbl-debenture-2089-rbbd89-listed-in-nepse-2026-12-01",
+    "headline": "\"6% RBBL Debenture 2089 (RBBD89)\" Listed in NEPSE",
+    "sent_at": "2026-12-01T10:32:38.323575+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509177.html",
+    "headline": "निक्की र भारतका लागि नेपाली राजदूत पाण्डेबीच अन्तर्क्रिया: ऊर्जा, पारवहन र लगानी सहजीकरणमा जोड",
+    "sent_at": "2026-12-01T10:32:39.357442+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261201160812.html",
+    "headline": "मझिमटार-शक्तिखोर सुरुङमार्ग र मिश्रित शहर बनाउने योजना प्रस्ताव, लागत अढाइ खर्ब",
+    "sent_at": "2026-12-01T10:32:43.317508+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/01/96706",
+    "headline": "६ प्रतिशत ब्याज दिने RBBL ऋणपत्र नेप्सेमा, कहिलेदेखि खुल्छ कारोबार ?",
+    "sent_at": "2026-12-01T10:32:46.317659+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89078/investors-have-to-think-a-thousand-times-before-investing-in-new-businesses-shah",
+    "headline": "Confederation of Nepalese Industries Vice President: Investors Must Think Thousands of Times Before Investing in New Businesses in Nepal",
+    "sent_at": "2026-12-01T10:32:46.317685+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/nepal-receives-1-12-million-tourists.html",
+    "headline": "Nepal receives 1.12 million tourists in 11 months despite floods",
+    "sent_at": "2026-12-01T10:32:46.317691+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89077/government-should-be-serious-about-restoring-the-trust-of-the-private-sector-kamlesh-agrawal",
+    "headline": "Nepal Chamber of Commerce President Highlights Key Economic Challenges",
+    "sent_at": "2026-12-01T10:32:47.313657+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261201155228.html",
+    "headline": "जापानमा बसोबास गर्नेलाई नयाँ सुविधा, जेएमईमार्फत रेमिटेन्स पठाउन एटीएमबाट नगद जम्मा",
+    "sent_at": "2026-12-01T10:32:50.313818+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/170790",
+    "headline": "प्रभु बैंकको नयाँ डिजिटल सुविधा, अब मोबाइलबाटै भर्चुअल क्रेडिट कार्ड",
+    "sent_at": "2026-12-01T10:32:51.343944+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2068636/labor-service-and-returnee-connect-launched-to-connect-local-workers-and-those-returning-from-foreign-employment",
+    "headline": "वैदेशिक रोजगारीबाट फर्केका र स्थानीय श्रमिकलाई जोड्न ‘श्रम सेवा’ र ‘रिटर्नी कनेक्ट’ सञ्चालनमा",
+    "sent_at": "2026-12-01T10:32:54.344091+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/01/monetary-policy-review-unveiled-five-new-measures-introduced/",
+    "headline": "Monetary Policy Review unveiled, five new measures introduced",
+    "sent_at": "2026-12-01T10:32:54.344116+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/bailey-bridge-comes-into-operation-in-sarkegad.html",
+    "headline": "Bailey Bridge comes into operation in Sarkegad",
+    "sent_at": "2026-12-01T10:32:55.084223+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/01/786079/indias-2-5-trillion-rupee-debt-is-in-indian-rupees-will-nepal-benefit-or-lose-from-abandoning-the-dollar/",
+    "headline": "भारतको पौने २ खर्ब ऋण भारुमै : डलर छाड्दा नेपाललाई फाइदा कि घाटा ?",
+    "sent_at": "2026-12-01T10:32:59.062983+00:00"
   }
 ]
