@@ -1,46 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=132836",
-    "headline": "१६५ कम्पनी घट्दा वाणिज्य बैंकहरूको भरमा जोगियो नेप्से,  इन्ट्राडेमा ‘भी–सेप’ रिकभरी",
-    "sent_at": "2026-11-23T11:32:44.580717+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/11/23/783841/softy-hygiene-receives-the-best-taxpayer-award-for-the-second-time/",
-    "headline": "सफ्टी हाइजिनले पायो दोस्रो पटक उत्कृष्ट करदाता सम्मान",
-    "sent_at": "2026-11-23T11:32:45.414130+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/507281.html",
-    "headline": "नेपाल-भारतबीचको सहमति कार्यान्वयनका लागि उच्चस्तरीय अनुगमन समूह सक्रिय पारिने",
-    "sent_at": "2026-11-23T11:32:48.414290+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/312429",
-    "headline": "मनकामना केबलकार दुई करोड १२ लाखले चढे",
-    "sent_at": "2026-11-23T11:32:48.414323+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://kathmandupress.com/detail/132404",
-    "headline": "अयोध्या–जनकपुरधाम रेल सञ्चालन हुनु ठूलो अवसर हो : सांसद झा",
-    "sent_at": "2026-11-23T11:32:48.414328+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/87947/nepal-telecoms-international-calls-will-now-have-a-60-second-pulse-rate",
-    "headline": "Nepal Telecom Modifies International Call Pulse Duration",
-    "sent_at": "2026-11-23T11:32:48.414333+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261123170441.html",
-    "headline": "ऊर्जा क्षेत्रको कामप्रति बालेन र मोदी सन्तुष्ट, परियोजना छिटो सम्पन्न हुने सुनिश्चित गर्न सहमत",
-    "sent_at": "2026-11-23T11:32:48.414336+00:00",
-    "dup": true
-  },
-  {
     "link": "https://english.onlinekhabar.com/implementation-of-agreements-monitoring.html",
     "headline": "Nepal, India to activate high-level mechanism to monitor implementation of agreements",
     "sent_at": "2026-11-23T11:32:48.414340+00:00",
@@ -7970,5 +7929,41 @@
     "headline": "उठ्न सकेन हेटौँडा सिमेन्ट उद्योग",
     "sent_at": "2026-12-01T02:02:12.368168+00:00",
     "dup": true
+  },
+  {
+    "link": "https://kathmandupress.com/detail/132495",
+    "headline": "नारायणगढ–मुग्लिन खण्ड दैनिक ५ घण्टा बन्द",
+    "sent_at": "2026-12-01T02:32:21.474397+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/229682/",
+    "headline": "वार्षिक ३४५ रुपैयाँमै वन्यजन्तु जोखिम बीमा, १० लाखसम्मको दुर्घटना सुरक्षा",
+    "sent_at": "2026-12-01T02:32:25.475017+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/water-jar-embossing-standards.html",
+    "headline": "Nearly six months after deadline, water jar embossing standards remain unenforced",
+    "sent_at": "2026-12-01T02:32:29.469847+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/508675.html",
+    "headline": "जलवायु विपदको मारमा यातायात पूर्वाधार: त्रुटिपूर्ण डिजाइन कि निर्माण शैलीको कमजोरी ?",
+    "sent_at": "2026-12-01T02:32:33.482181+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509001.html",
+    "headline": "नेपाल–युरोप व्यापार ५० करोड युरोभन्दा कम, लगानी र निर्यात बढाउन लक्जेम्बर्गमा जुटे व्यवसायी",
+    "sent_at": "2026-12-01T02:32:36.482340+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/01/796734/",
+    "headline": "भोटेकोशी र गोरखा विपद् : प्राकृतिक कि मानवीय लापरबाही ?",
+    "sent_at": "2026-12-01T02:32:37.485534+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/01/796494/",
+    "headline": "नेपालका प्रमुख प्राकृतिक विपद् : इतिहासदेखि वर्तमानसम्म",
+    "sent_at": "2026-12-01T02:32:41.600734+00:00"
   }
 ]
