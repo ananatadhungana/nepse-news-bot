@@ -1,37 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/11/2064713/capacity-utilization-of-industries-has-decreased-further",
-    "headline": "झनै घट्यो उद्योगहरूको क्षमता उपयोग",
-    "sent_at": "2026-11-24T14:32:33.083584+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261124194807.html",
-    "headline": "वैदेशिक रोजगारीमा जानेमध्ये २४ प्रतिशत कामदार अदक्ष,  उच्च सीपयुक्त ०.१३ प्रतिशत",
-    "sent_at": "2026-11-24T14:32:36.810606+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/11/24/784098/the-suffering-of-karnali-bank-victims-some-are-taking-out-loans-to-pay-their-salaries-others-are-taking-medication-for-depression/",
-    "headline": "कर्णाली बैंकका पीडितको व्यथा- कोही ऋण काढेर तलब खुवाउँदै, कोही डिप्रेसनको दबाइ खाँदै",
-    "sent_at": "2026-11-24T14:32:40.789432+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2064730/kanchanpur-farmers-in-trouble-due-to-delay-in-paddy-procurement",
-    "headline": "धान खरिदमा ढिलाइ हुँदा कञ्चनपुरका किसान समस्यामा",
-    "sent_at": "2026-11-24T15:17:08.207366+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2064719/sugarcane-price-dispute-government-claims-it-has-dropped-to-rs-670-farmers-insist-on-rs-1025",
-    "headline": "उखु मूल्य विवाद : ६७० मा झरेको सरकारको दाबी, १०२५ कै अडानमा किसान",
-    "sent_at": "2026-11-24T15:17:11.207576+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/pac-gives-govt-a-week-to-explain-sunkoshi-marin-contract-cancellation-82-64.html",
-    "headline": "PAC gives govt a week to explain Sunkoshi-Marin contract cancellation",
-    "sent_at": "2026-11-24T15:17:11.207605+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthakhabar.com/2026/11/24/134962/",
     "headline": "मधेश प्रदेशको विजयी सुरुवात",
     "sent_at": "2026-11-24T15:17:11.896866+00:00"
@@ -7953,5 +7921,37 @@
     "link": "https://arthakhabar.com/2026/12/02/138083/",
     "headline": "नेपाल–भारत सम्बन्धमा नयाँ मोड, सन्धि पुनरावलोकनदेखि सीमा विवादसम्म छलफल",
     "sent_at": "2026-12-02T04:02:13.647796+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/siddhartha-capital-ordered-to-refund-rs-3265-lakh-charged-to-mutual-fund-schemes-2026-12-02",
+    "headline": "Siddhartha Capital Ordered to Refund Rs. 32.65 Lakh Charged to Mutual Fund Schemes",
+    "sent_at": "2026-12-02T04:31:43.989218+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/179834/",
+    "headline": "‘उदयपुर सिमेन्ट सञ्चालनमा प्रधानमन्त्रीको विशेष चासो छ’",
+    "sent_at": "2026-12-02T04:31:44.672842+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509319.html",
+    "headline": "‘उदयपुर सिमेन्ट सञ्चालनमा प्रधानमन्त्रीको विशेष चासो छ’",
+    "sent_at": "2026-12-02T04:31:47.673185+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/229880/",
+    "headline": "सडक निर्माण अलपत्र पार्ने दुई कम्पनीबाट ७२ करोड ५४ लाख असुल गरिँदै",
+    "sent_at": "2026-12-02T04:31:48.335564+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/warren-buffett-investment-patience.html",
+    "headline": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+    "sent_at": "2026-12-02T04:31:51.995062+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261202100016.html",
+    "headline": "कृषि अनुदानको प्रलोभनमा पारेर ५ करोड ८० लाख रुपैयाँ ठगी, आरोपित चार जना पक्राउ",
+    "sent_at": "2026-12-02T04:31:55.652009+00:00"
   }
 ]
