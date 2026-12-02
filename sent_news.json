@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://theannapurnaexpress.com/story/69048",
-    "headline": "Hybrid rice project yields 6.860 tons per hectare in Nepal",
-    "sent_at": "2026-11-25T04:32:09.187478+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/228767/",
-    "headline": "भाखा नाघेको कर्जा व्यवस्थापनमा नाडेप लघुवित्तको जोड, पोखरामा समीक्षा गोष्ठी सम्पन्न",
-    "sent_at": "2026-11-25T04:32:13.078423+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/507616.html",
-    "headline": "सुनको मूल्य गिरावटले ऋणीमाथि दबाब, बैंकहरूले थाले ‘मार्जिन कल’",
-    "sent_at": "2026-11-25T04:32:16.972905+00:00"
-  },
-  {
-    "link": "https://nagariknews.nagariknetwork.com/social-affairs/ministry-of-labor-directs-28-establishments-to-inspect-implement-minimum-wage-and-ssf-br-65-53.html",
-    "headline": "श्रम मन्त्रालयले गर्‍यो २८ वटा प्रतिष्ठानमा निरीक्षण, न्यूनतम पारिश्रमिक र एसएसएफ लागू गराउन निर्देशन",
-    "sent_at": "2026-11-25T04:32:20.696315+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508238",
-    "headline": "दुई किलो ३४८ ग्राम सुनसहित विमानस्थलबाट दुई चिनियाँ महिला पक्राउ",
-    "sent_at": "2026-11-25T04:32:24.580230+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261125095652.html",
-    "headline": "विमानस्थलबाट दुई चिनियाँ महिला पक्राउ, सुनजस्तो देखिने पदार्थ बरामद",
-    "sent_at": "2026-11-25T04:32:27.580383+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/11/228754/",
     "headline": "५० दिने मुभिङ एभरेजमा बजारको बलियो सपोर्ट, अबको सम्भावना कस्तो ?",
     "sent_at": "2026-11-25T04:32:28.480090+00:00"
@@ -7960,5 +7929,39 @@
     "link": "https://clickmandu.com/2026/12/507870.html",
     "headline": "दुर्घटनाले बढायो डरः ईभी हो भन्ने थाहा पाएपछि यात्रु भन्न थाले, ‘नाईं म त जान्नँ’",
     "sent_at": "2026-12-02T08:02:40.067268+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133135",
+    "headline": "वारेन बफेटको शेयर बजार यात्रा: सामान्य लगानीकर्तादेखि विश्वकै सफल लगानीकर्तासम्म",
+    "sent_at": "2026-12-02T08:31:57.534627+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97125",
+    "headline": "वारेन बफेटका दुई सूत्र, जुन आज पनि उत्तिकै सान्दर्भिक छन्",
+    "sent_at": "2026-12-02T08:31:57.534652+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalitimes.com/rebuilding-differently-after-the-nepal-flood",
+    "headline": "Rebuilding differently after the Nepal flood",
+    "sent_at": "2026-12-02T08:31:58.454395+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/170843",
+    "headline": "बैंकिङसहित अत्यावश्यक सेवाको साइबर सुरक्षामा ओपनएआईको २.५ करोड डलर सहयोग",
+    "sent_at": "2026-12-02T08:32:02.388557+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/02/96745",
+    "headline": "विश्वप्रसिद्ध लगानीकर्ता बफेट सस्तो सेयर होइन, उत्कृष्ट कम्पनी रोज्थे, सफल लगानीका ५ सूत्र",
+    "sent_at": "2026-12-02T08:32:05.388720+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/govt-calls-for-startup-loan-proposals-74-29.html",
+    "headline": "Govt calls for startup loan proposals",
+    "sent_at": "2026-12-02T08:32:05.388751+00:00",
+    "dup": true
   }
 ]
