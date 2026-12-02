@@ -1,33 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/170543",
-    "headline": "१५ लाखको बीमा दाबीमा नेपाल लाइफको अडान, बीमितको प्रश्न– ‘बीमा गरेर के फाइदा ?’",
-    "sent_at": "2026-11-24T11:02:04.285610+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/sunkoshi-marin-tender-cancellation.html",
-    "headline": "Sunkoshi-Marin tender cancellation draws scrutiny over legal, financial questions",
-    "sent_at": "2026-11-24T11:02:07.285748+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508192",
-    "headline": "माछापुच्छ्रे बैंक र रिज रेमिटबीच विप्रेषण सम्झौता",
-    "sent_at": "2026-11-24T11:02:07.285778+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/11/228676/",
-    "headline": "५० लाख पर्यटक भित्र्याउने लक्ष्य लिन सुझाव, पोखरा र भैरहवा विमानस्थलको उपयोगमा जोड",
-    "sent_at": "2026-11-24T11:02:12.427611+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261124160839.html",
-    "headline": "बालेनको दिल्ली भ्रमणमा घोषणा भएका भारतीय सहयोगप्रति नेपाल–भारत उद्योग वाणिज्य संघको स्वागत",
-    "sent_at": "2026-11-24T11:02:15.427751+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthadabali.com/2026/11/24/96429",
     "headline": "लिपिङ खोला जलविद्युत् आयोजना केन्द्रीय प्रसारण लाइनमा जोडियो, आइपिओ निष्कासनको तयारी",
     "sent_at": "2026-11-24T11:02:16.190421+00:00"
@@ -7951,5 +7923,31 @@
     "link": "https://risingnepaldaily.com/news/89255",
     "headline": "Phurke Khola bridge to open for traffic from today",
     "sent_at": "2026-12-02T00:31:49.276818+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231183",
+    "headline": "बैङ्क पुग्न बास बस्नैपर्ने बाध्यता",
+    "sent_at": "2026-12-02T01:02:07.990298+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231180",
+    "headline": "‘सुधारका कार्यक्रम समयमै कार्यान्वयनमा जान्छ’",
+    "sent_at": "2026-12-02T01:02:11.865592+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261202063003.html",
+    "headline": "सेयर बजारमा म्युचुअल फण्डको लगानी ७०.३९ अर्ब, ६० मध्ये कुनको ब्यालेन्स सिट कस्तो?",
+    "sent_at": "2026-12-02T01:02:15.778182+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231179",
+    "headline": "अघि बढ्यो नेपाल–भारत दूरदृष्टि दस्ताबेज",
+    "sent_at": "2026-12-02T01:02:19.891501+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/nepals-new-envoy-to-india-calls-for-faster-hydropower-projects-stronger-tra-36-77.html",
+    "headline": "Nepal’s new envoy to India calls for faster hydropower projects, stronger transmission links",
+    "sent_at": "2026-12-02T01:02:22.891696+00:00",
+    "dup": true
   }
 ]
