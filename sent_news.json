@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/11/25/784404/nepse-general-index-increases-170-companies-shares-increase-101-companies-shares-decrease/",
-    "headline": "नेप्से सामान्य अंकले वृद्धि- १७० कम्पनीको शेयर बढ्दा १०१ कम्पनीको घट्यो",
-    "sent_at": "2026-11-25T10:33:14.153007+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88234/new-fdi-can-be-brought-in-if-old-indian-investments-are-documented-dhakal",
-    "headline": "Chandra Prasad Dhakal Urges Government to Resolve Issues with Old Foreign Investments",
-    "sent_at": "2026-11-25T10:33:17.859907+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/economy/403360",
-    "headline": "उपभोग बढ्यो कि मूल्यवृद्धि र कर नीतिले राजस्व उकास्यो?",
-    "sent_at": "2026-11-25T10:33:21.584080+00:00"
-  },
-  {
     "link": "https://nepalkhabar.com/economy/292406-2026-11-25-10-55-27",
     "headline": "सबैभन्दा बढी आयकर तिर्नेमा बीवाईडी बिक्रेता साइमेक्स इन्क दोस्रो, कर कार्यालयले गर्यो सम्मान",
     "sent_at": "2026-11-25T11:02:47.011146+00:00"
@@ -7970,5 +7955,22 @@
     "headline": "Rising airfares leave Resunga Airport struggling to attract passengers",
     "sent_at": "2026-12-02T16:02:36.819196+00:00",
     "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89278/10-news-at-10",
+    "headline": "Supreme Court Forms Constitutional Bench, Madhav Nepal Corruption Case Adjourned, VAT on Electricity Removed",
+    "sent_at": "2026-12-02T16:24:51.685964+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89295",
+    "headline": "BFIN concludes its 8th AGM",
+    "sent_at": "2026-12-02T16:24:51.685985+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2069624/kodali-ventures-receives-rs-25-million-investment-from-shark-tank-nepal",
+    "headline": "कोदाली भेन्चरले पायो शार्क ट्यांक नेपालबाट साढे दुई करोड लगानी",
+    "sent_at": "2026-12-02T16:24:52.585304+00:00"
   }
 ]
