@@ -1,16 +1,5 @@
 [
   {
-    "link": "http://english.ratopati.com/story/88235/a-clear-investment-policy-is-necessary-to-mobilize-billions-of-rupees-from-the-citizen-investment-fund-mps",
-    "headline": "Lawmakers Demand Clear Policy for Investment Fund",
-    "sent_at": "2026-11-25T10:33:10.425137+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/11/progress-beyond-target-in-controlling-electricity-leakage/",
-    "headline": "विद्युत् चुहावट नियन्त्रणमा ‘लक्ष्यभन्दा बढी प्रगति’",
-    "sent_at": "2026-11-25T10:33:13.425325+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalpress.com/2026/11/25/784404/nepse-general-index-increases-170-companies-shares-increase-101-companies-shares-decrease/",
     "headline": "नेप्से सामान्य अंकले वृद्धि- १७० कम्पनीको शेयर बढ्दा १०१ कम्पनीको घट्यो",
     "sent_at": "2026-11-25T10:33:14.153007+00:00"
@@ -7968,6 +7957,18 @@
     "link": "https://myrepublica.nagariknetwork.com/news/nea-opens-tender-to-sell-400-mw-of-electricity-during-monsoon-minimum-rate--48-44.html",
     "headline": "NEA opens tender to sell 400 MW of electricity during monsoon; minimum rate is fixed at INR 5.45 per unit",
     "sent_at": "2026-12-02T15:32:03.568259+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/292938-2026-12-2-15-51-31",
+    "headline": "पुँजी बजारमा तीन महिनामै आयो ६ नीति र १६ अवधारणापत्र, त्रसित लगानीकर्ताको मनोबल भने उस्तै",
+    "sent_at": "2026-12-02T16:02:36.819177+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/rising-airfares-leave-resunga-airport-struggling-to-attract-passengers-38-82.html",
+    "headline": "Rising airfares leave Resunga Airport struggling to attract passengers",
+    "sent_at": "2026-12-02T16:02:36.819196+00:00",
     "dup": true
   }
 ]
