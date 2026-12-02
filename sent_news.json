@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/11/228687/",
-    "headline": "पोखरामा शाओमीको एक्सक्लुसिभ स्टोर सञ्चालनमा",
-    "sent_at": "2026-11-24T11:34:43.016179+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/267934",
-    "headline": "सार्वजनिक लेखा समितिको प्राधिकरणलाई निर्देशन, डिजिटल संचार संजालसम्बन्धी कागजात ७ दिनभित्र पेश गर्नु",
-    "sent_at": "2026-11-24T11:34:46.928634+00:00"
-  },
-  {
-    "link": "https://www.bbc.com/nepali/articles/crx2073kpp8do?at_medium=RSS&at_campaign=rss",
-    "headline": "भैरहवा हवाई प्रवेशबिन्दु नेपालका लागि किन महत्त्वपूर्ण, अब कसरी कार्यान्वयन होला",
-    "sent_at": "2026-11-24T11:34:49.928862+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/88092/a-dream-i-had-18-years-ago-is-finally-coming-true",
-    "headline": "Jalpa Devi Cable Car Nears Completion in Kailali",
-    "sent_at": "2026-11-24T11:34:49.928894+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/11/228682/",
-    "headline": "भारत भ्रमणका समझदारीबाट भारतीय पर्यटकको संख्या दोब्बर बनाउन सकिने व्यवसायीको दाबी",
-    "sent_at": "2026-11-24T11:34:50.881583+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292326-2026-11-24-11-48-2",
-    "headline": "बैंक–वित्तमा बढ्न थाल्यो कर्जाको माग, निजी क्षेत्रतर्फ ३.१ प्रतिशत वृद्धि",
-    "sent_at": "2026-11-24T12:02:25.584237+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/11/24/nepal-to-import-20-000-tonnes-of-dap-fertiliser-within-a-week",
-    "headline": "Nepal to import 20,000 tonnes of DAP fertiliser within a week",
-    "sent_at": "2026-11-24T12:02:29.553919+00:00"
-  },
-  {
     "link": "https://arthadabali.com/2026/11/24/96440",
     "headline": "वर्षौंदेखि फोहोर व्यवस्थापनको समस्याले ग्रस्त सिद्धार्थनगरमा निजी कम्पनीलाई जिम्मेवारी",
     "sent_at": "2026-11-24T12:02:33.587894+00:00"
@@ -7953,5 +7916,41 @@
     "link": "https://clickmandu.com/2026/12/509280.html",
     "headline": "बजारमा माग छ, बेत छैन : बन्द हुने अवस्थामा चौधरीको हस्तकला उद्योग",
     "sent_at": "2026-12-02T01:33:58.938409+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509300.html",
+    "headline": "एनआरएन नागरिकता कागजमै सीमित, पूर्ण कार्यान्वयन गर्न कुल आचार्यको माग",
+    "sent_at": "2026-12-02T02:02:13.769068+00:00"
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/231199",
+    "headline": "समृद्धिमा मानव पुँजी",
+    "sent_at": "2026-12-02T02:02:17.415045+00:00"
+  },
+  {
+    "link": "https://www.osnepal.com/detail/594838",
+    "headline": "नेपालमा विद्युत् उत्पादन र प्रसारण पूर्वाधारमा भारतीय लगानी बढाउन सुझाव",
+    "sent_at": "2026-12-02T02:02:21.116308+00:00"
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/231194",
+    "headline": "नदीजन्य विपद् न्यूनीकरणमा सामूहिक पहल",
+    "sent_at": "2026-12-02T02:02:24.781422+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/02/786370/rice-production-in-arghakhanchi-drops-by-20-percent/",
+    "headline": "अर्घाखाँचीमा धान उत्पादन २० प्रतिशत ह्रास",
+    "sent_at": "2026-12-02T02:02:28.421880+00:00"
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/02/138016/",
+    "headline": "नेपालमा विद्युत् उत्पादन र प्रसारण पूर्वाधारमा भारतीय लगानी बढाउन सुझाव",
+    "sent_at": "2026-12-02T02:02:31.422063+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2069008/stock-market-king-warren-buffett-teaches-6-key-principles-of-investing",
+    "headline": "शेयर बजारका बादशाह वारेन बफेट : सिकाए लगानीका ६ मुख्य सूत्र",
+    "sent_at": "2026-12-02T02:02:32.124046+00:00"
   }
 ]
