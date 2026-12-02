@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://arthakhabar.com/2026/11/24/134962/",
-    "headline": "मधेश प्रदेशको विजयी सुरुवात",
-    "sent_at": "2026-11-24T15:17:11.896866+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261124211706.html",
-    "headline": "वित्तीय अपराधमा ‘मनी म्युल’को जालो, निर्दोष पक्राउ पर्दा योजनाकार उम्किने जोखिम",
-    "sent_at": "2026-11-24T15:33:50.553711+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/11/banks-loan-investment-in-the-energy-sector-increased-by-18-18-percent/",
-    "headline": "ऊर्जा क्षेत्रमा बैंकको ऋण लगानी १८.१८ प्रतिशतले बढ्यो",
-    "sent_at": "2026-11-24T15:33:54.422090+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/tourism/403293",
-    "headline": "पोखरा अन्तर्राष्ट्रिय विमानस्थल सफल बनाउन बुद्ध एयरका अध्यक्ष बस्नेतका ५ सर्त",
-    "sent_at": "2026-11-24T15:33:57.422481+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/67387",
-    "headline": "भोटेकोशी बाढीपछि उद्धारमा त्रिशूली जलविद्युतको ७२.९४ लाख खर्च",
-    "sent_at": "2026-11-24T15:33:58.073473+00:00"
-  },
-  {
     "link": "https://nagariknews.nagariknetwork.com/politics/discussion-on-integrating-the-provident-fund-social-security-fund-and-health-insurance-systems-70-79.html",
     "headline": "सञ्चय कोष, सामाजिक सुरक्षा कोष र स्वास्थ्य बीमाको प्रणाली एकीकृत गर्नेबारे छलफल",
     "sent_at": "2026-11-24T16:02:18.325804+00:00"
@@ -7953,5 +7927,34 @@
     "link": "https://bizmandu.com/content/20261202100016.html",
     "headline": "कृषि अनुदानको प्रलोभनमा पारेर ५ करोड ८० लाख रुपैयाँ ठगी, आरोपित चार जना पक्राउ",
     "sent_at": "2026-12-02T04:31:55.652009+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/reliance-spinning-mills-to-increase-production-capacity-by-3409-metric-tonnes-per-day-2026-12-02",
+    "headline": "Reliance Spinning Mills to Increase Production Capacity by 34.09 Metric Tonnes per Day",
+    "sent_at": "2026-12-02T05:01:54.748344+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133125",
+    "headline": "वारेन बफेटबाट लगानीकर्ताले सिक्नु पर्ने सूत्रहरु",
+    "sent_at": "2026-12-02T05:01:54.748362+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/229889/",
+    "headline": "पुँजीबजार बिहानी अपडेट : लाभांश घोषणादेखि सुरक्षित गर्ने अन्तिम दिनसम्म",
+    "sent_at": "2026-12-02T05:01:55.528239+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509323.html",
+    "headline": "लिने होइन बिनाधितो २० लाखसम्म स्टार्टअप कर्जा ? खुल्यो आवेदन",
+    "sent_at": "2026-12-02T05:01:58.528386+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/old-stockbrokers-retain-nepse-earning.html",
+    "headline": "Old stockbrokers retain 75% of Nepal’s share market as new firms struggle to gain ground",
+    "sent_at": "2026-12-02T05:01:58.528415+00:00",
+    "dup": true
   }
 ]
