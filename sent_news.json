@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261126171601.html",
-    "headline": "माछापुच्छ्रे बैंक सम्मानित, लगातार तेस्रो वर्ष ‘पीओएस एक्वायरिङ बिजनेस’ अवार्ड",
-    "sent_at": "2026-11-26T11:47:14.150365+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2065796/nepals-industries-are-running-at-half-capacity",
-    "headline": "आधा क्षमतामा चलिरहेका छन् नेपालका उद्योग",
-    "sent_at": "2026-11-26T11:47:18.024751+00:00"
-  },
-  {
     "link": "https://www.setopati.com/kinmel/economy/403443",
     "headline": "डलर ६ महिनायताकै सस्तो, कहाँ हुन्छ लाभ?",
     "sent_at": "2026-11-26T11:47:21.024924+00:00",
@@ -7981,6 +7971,17 @@
     "link": "https://myrepublica.nagariknetwork.com/news/govt-asks-civil-servants-to-control-fuel-consumption-and-regulate-foreign-v-59-44.html",
     "headline": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
     "sent_at": "2026-12-03T17:03:14.387693+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97193",
+    "headline": "महिन्द्राका एसयूभी र विद्युतीय गाडीको मूल्य ३.५ प्रतिशतसम्म बढ्ने",
+    "sent_at": "2026-12-03T17:32:10.768533+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97192",
+    "headline": "फ्री फ्लोट सेयरमा आधारित नयाँ सूचकाङ्क मंसिरभित्र ल्याउने नेप्सेको तयारी",
+    "sent_at": "2026-12-03T17:32:13.768773+00:00",
     "dup": true
   }
 ]
