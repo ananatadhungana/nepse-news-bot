@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/kinmel/banking/403398",
-    "headline": "सेयर बजार सुस्ताउँदा पनि बैंकमा आकर्षण, किन?",
-    "sent_at": "2026-11-26T04:02:33.602515+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/himalayan-laghubitta-unveils-book-closure-date-for-its-5-dividend-calls-agm-on-poush-08-2026-11-26",
-    "headline": "Himalayan Laghubitta Unveils Book Closure Date for its 5% Dividend; Calls AGM on Poush 08",
-    "sent_at": "2026-11-26T04:33:00.723979+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230440",
-    "headline": "चिया बिक्री नहुँदा  झाडी बन्दै बगान",
-    "sent_at": "2026-11-26T04:33:03.724156+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/11/229005/",
-    "headline": "घट्दो ब्याजदरको प्रभाव : बैंकिङ समूहमा देखियो सुधार, दुई वर्षकै उच्च विन्दुमा परिसूचक",
-    "sent_at": "2026-11-26T04:33:04.388175+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89048",
-    "headline": "Exports grow, but monthly earnings slump",
-    "sent_at": "2026-11-26T04:33:08.035544+00:00"
-  },
-  {
     "link": "https://myrepublica.nagariknetwork.com/news/nepal-invites-concept-notes-for-216m-loss-and-damage-recovery-programme-82-34.html",
     "headline": "Nepal invites concept notes for $21.6m loss-and-damage recovery programme",
     "sent_at": "2026-11-26T04:33:11.035761+00:00",
@@ -7985,5 +7959,32 @@
     "link": "https://clickmandu.com/2026/12/509688.html",
     "headline": "बढ्दो मुद्रास्फीति नियन्त्रण गर्न भारतको केन्द्रीय बैंकले शुक्रबार पुनः ब्याजदर बढाउने अपेक्षा",
     "sent_at": "2026-12-03T08:02:42.685238+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/170899",
+    "headline": "राष्ट्रिय बीमा कम्पनीले खोल्यो करारमा जागिर, कुन पदमा कति माग ?",
+    "sent_at": "2026-12-03T08:32:12.748331+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/268619",
+    "headline": "लक्ष्मी ग्रुपद्वारा बहुप्रतिष्ठित ब्रान्डहरूको प्रदर्शनी लक्सपिरियन्स २०२६ आयोजना हुने",
+    "sent_at": "2026-12-03T08:32:16.546058+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/03/96784",
+    "headline": "गणपूरक संख्या नपुग्दा रोकिएको बलेफी हाइड्रोपावरको साधारणसभा पुनः आह्वान",
+    "sent_at": "2026-12-03T08:32:20.342535+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/268596",
+    "headline": "सुनको मूल्य प्रतितोलामा ५४ सयको वृद्धि, चाँदी पनि बढ्यो",
+    "sent_at": "2026-12-03T08:32:23.342726+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/268595",
+    "headline": "समस्याग्रस्त नेपाल सेयर मार्केट्सको व्यवस्थापनका लागि दरखास्त आह्वान, मासिक पारिश्रमिक एक लाखभन्दा बढी",
+    "sent_at": "2026-12-03T08:32:23.342759+00:00",
+    "dup": true
   }
 ]
