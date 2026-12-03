@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://arthadabali.com/2026/11/26/96524",
-    "headline": "टाँडीमा Ather को १७औँ एक्सपेरियन्स सेन्टर, स्कुटर खरिदमा एक लाखसम्म क्यासब्याक",
-    "sent_at": "2026-11-26T11:47:06.355673+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88398/new-legal-arrangements-to-streamline-industry-registration-and-operations-in-birgunj-ranging-from-tax-exemptions-to-grants-for-industrialists",
-    "headline": "Birgunj Metropolitan City Implements New Law for Local Industries",
-    "sent_at": "2026-11-26T11:47:10.256607+00:00"
-  },
-  {
     "link": "https://bizmandu.com/content/20261126171601.html",
     "headline": "माछापुच्छ्रे बैंक सम्मानित, लगातार तेस्रो वर्ष ‘पीओएस एक्वायरिङ बिजनेस’ अवार्ड",
     "sent_at": "2026-11-26T11:47:14.150365+00:00"
@@ -7981,5 +7971,16 @@
     "link": "https://nepalitimes.com/hetaudadhalkebar",
     "headline": "Hetauda–Dhalkebar",
     "sent_at": "2026-12-03T16:32:42.542622+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/03/787024/nepali-potato-french-fries-now-available-in-australia/",
+    "headline": "नेपाली आलुको फ्रेन्च फ्राइज अब अस्ट्रेलियामा पनि",
+    "sent_at": "2026-12-03T17:03:11.387552+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/govt-asks-civil-servants-to-control-fuel-consumption-and-regulate-foreign-v-59-44.html",
+    "headline": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
+    "sent_at": "2026-12-03T17:03:14.387693+00:00",
+    "dup": true
   }
 ]
