@@ -1,46 +1,5 @@
 [
   {
-    "link": "https://nagariknews.nagariknetwork.com/social-affairs/four-glacial-lakes-at-high-risk-br-95-57.html",
-    "headline": "चार हिमताल उच्च जोखिममा",
-    "sent_at": "2026-11-26T05:02:40.959944+00:00"
-  },
-  {
-    "link": "https://nagariknews.nagariknetwork.com/economy/on-site-inspection-of-kaligandaki-corridor-and-korala-border-emphasis-on-prioritizing-dry-port-construction-br-55-62.html",
-    "headline": "कालिगण्डकी करिडोर र कोरला नाकाको स्थलगत निरीक्षण, सुख्खा बन्दरगाह निर्माणलाई प्राथमिकता दिन जोड",
-    "sent_at": "2026-11-26T05:02:44.828210+00:00"
-  },
-  {
-    "link": "https://arthakhabar.com/2026/11/26/135578/",
-    "headline": "मधेशका खेतमा धान भित्र्याउने चटारो, किसानलाई भ्याइनभ्याइ !",
-    "sent_at": "2026-11-26T05:02:48.749254+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/gold-price-reaches-242800-silver-at-rs-3075-per-tola-2026-11-26",
-    "headline": "Gold Price Reaches 242,800; Silver at Rs. 3075 Per Tola",
-    "sent_at": "2026-11-26T05:33:10.870827+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/muktinath-bikas-bank-sign-mou-with-nepal-manipal-hospital-for-healthcare-and-banking-discounts-2026-11-26",
-    "headline": "Muktinath Bikas Bank Sign MoU with Nepal Manipal Hospital for Healthcare and Banking Discounts",
-    "sent_at": "2026-11-26T05:33:14.520224+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=132919",
-    "headline": "प्रि ओपन सेसन अपडेटः ३ अंक बढ्यो नेप्से",
-    "sent_at": "2026-11-26T05:33:18.164587+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88318/non-banking-assets-laws-and-challenges",
-    "headline": "Non-Banking Assets Pose Growing Risk to Nepal's Financial Sector",
-    "sent_at": "2026-11-26T05:33:21.848302+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179287/",
-    "headline": "प्रि ओपन सेसनमा ३.११ अंकले बढ्यो नेप्से",
-    "sent_at": "2026-11-26T05:33:24.848439+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/11/229025/",
     "headline": "नेप्सेको कारबाहीमा मनि वर्ल्ड सेक्युरिटिज,  कारोबार रोक्का",
     "sent_at": "2026-11-26T05:33:25.504234+00:00"
@@ -7985,5 +7944,47 @@
     "link": "https://himalpress.com/2026/12/demand-to-abolish-sunday-holiday/",
     "headline": "आइतबारको बिदा खारेज गर्न माग",
     "sent_at": "2026-12-03T09:02:38.736605+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/292986-2026-12-3-9-29-56",
+    "headline": "‘पारस्परिकता, पूर्वानुमानयोग्यता र मुनाफाप्रदान सफल साझेदारीका तीन आधारस्तम्भ हुन् भारत–नेपाल’",
+    "sent_at": "2026-12-03T09:32:09.214507+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50891/",
+    "headline": "Property Transaction Revenue Rises by Rs 6.38 Billion as Capital Gains Tax Collection Doubles",
+    "sent_at": "2026-12-03T09:32:12.214667+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231411",
+    "headline": "धनगढीमा अत्याधुनिक सुविधासहित चारतारे होटेल सञ्चालनमा",
+    "sent_at": "2026-12-03T09:32:13.314393+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/268626",
+    "headline": "नेप्सेमा ६.७० अंकको गिरावट, कारोबार रकम पनि घट्यो",
+    "sent_at": "2026-12-03T09:32:17.338209+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261203145800.html",
+    "headline": "आर्थिक सुधारका सर्त पूरा नभए पनि श्रीलंकालाई आईएमएफले दियो ३४ करोड डलर ऋण",
+    "sent_at": "2026-12-03T09:32:21.369632+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/152507/",
+    "headline": "भाेटेकाेशी बाढीमा बेपत्ता ३,९१५ जनाकाे मृत्युः बिपद् प्राधिकरण",
+    "sent_at": "2026-12-03T09:32:24.369783+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalitimes.com/economic-strategy",
+    "headline": "Economic strategy",
+    "sent_at": "2026-12-03T09:32:25.431919+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/89387/government-focused-on-dialogue-to-resolve-problems-of-businessmen-minister-sah",
+    "headline": "Industry Minister Deepak Kumar Shah Emphasizes Problem Solving Through Dialogue",
+    "sent_at": "2026-12-03T09:32:29.228173+00:00"
   }
 ]
