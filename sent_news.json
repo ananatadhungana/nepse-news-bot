@@ -1,46 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230603",
-    "headline": "बगैँचाभरि सुन्तला, किसानलाई बजारको चिन्ता",
-    "sent_at": "2026-11-27T07:32:32.402838+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127125416.html",
-    "headline": "टाइगर टप्स बन्द भएपछि दुई रिसोर्ट चलाइरहेका ज्याक, ‘रातकै हजार डलरमा बेच्न सकिन्छ’",
-    "sent_at": "2026-11-27T07:32:37.005674+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292544-2026-11-27-7-36-11",
-    "headline": "टेलिकमको २५ प्रतिशत सेयर बेच्न सांसद खड्काको संयोजकत्वमा समिति गठन, पुस मसान्तमा प्रतिवेदन बुझाउने",
-    "sent_at": "2026-11-27T08:02:24.113762+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/nepals-edible-oil-industry-gets-access-to-indias-kandla-port-2026-11-27",
-    "headline": "Nepal’s Edible Oil Industry Gets Access to India’s Kandla Port",
-    "sent_at": "2026-11-27T08:02:27.927950+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/152174/",
-    "headline": "स्रोत नखुलेको १६ लाख रुपैयाँ र ६७ हजार युआनसहित दुई चिनियाँ नागरिक पक्राउ",
-    "sent_at": "2026-11-27T08:02:31.741049+00:00"
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/11/27/new-air-route-paves-way-for-bhairahawa-pokhara-airports-operation/",
-    "headline": "New air route paves way for Bhairahawa, Pokhara airports’ operation",
-    "sent_at": "2026-11-27T08:02:34.741199+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/152167/",
-    "headline": "नीतिगत भ्रष्टाचारका प्रमुख काण्ड र नियन्त्रणका उपाय",
-    "sent_at": "2026-11-27T08:02:35.347033+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508210.html",
-    "headline": "विज्ञान प्रविधि मन्त्री महावीर पुनको राजीनामा माग्दै कर्मचारी आन्दोलित",
-    "sent_at": "2026-11-27T08:02:39.117384+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/11/2066212/nast-employees-protest-against-ordinance-demand-minister-mahavir-puns-resignation",
     "headline": "अध्यादेशको विरोध गर्दै नास्टका कर्मचारी आन्दोलित, मन्त्री महावीर पुनको राजीनामा माग",
     "sent_at": "2026-11-27T08:02:42.117546+00:00",
@@ -7988,5 +7947,47 @@
     "link": "https://www.myrepublica.nagariknetwork.com/news/job-creation-and-private-investment-growth-key-to-govt-success-nc-general-s-35-65.html",
     "headline": "Job creation and private investment growth key to govt success: NC General Secy Rana",
     "sent_at": "2026-12-04T10:03:23.004895+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50907/",
+    "headline": "NRN citizens may get same business and investment rights as Nepalis",
+    "sent_at": "2026-12-04T10:32:20.311536+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50906/",
+    "headline": "NEPSE sheds 16.16 points on week's final trading day",
+    "sent_at": "2026-12-04T10:32:23.311694+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/icfc-finance-introduces-n-tag-service-across-all-branches-2026-12-04",
+    "headline": "ICFC Finance Introduces N-Tag Service Across All Branches",
+    "sent_at": "2026-12-04T10:32:24.115199+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/opinion/404001",
+    "headline": "'सम्भावनाले उत्साहित बनाउँछ, लगानीको वातावरणले तर्साउँछ'",
+    "sent_at": "2026-12-04T10:32:27.805642+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/04/96832",
+    "headline": "आईपीओ भर्न बैंकको एप नै पर्याप्त, माछापुच्छ्रे बैंकले थप्यो नयाँ सुविधा",
+    "sent_at": "2026-12-04T10:32:31.530129+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230416/",
+    "headline": "दोहोरो अंकले घट्यो नेप्से, झन्डै साढे ४ अर्बको कारोबार",
+    "sent_at": "2026-12-04T10:32:34.530286+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89534/plans-for-1100-meter-ascent-ropeway-and-funicular-at-2100-meter-altitude-chimkeshwari",
+    "headline": "Infrastructure Development and Tourism Promotion Underway in Chhimkeshwori and Budhi Devi Areas of Tanahun",
+    "sent_at": "2026-12-04T10:32:35.270899+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261204154721.html",
+    "headline": "निजगढ विमानस्थल, दाउन्ने सुरुङमार्ग र शक्तिखोर पार्कमा लगानीकर्ताको चासो, बालेन र गडकरी आकर्षण",
+    "sent_at": "2026-12-04T10:32:38.986830+00:00"
   }
 ]
