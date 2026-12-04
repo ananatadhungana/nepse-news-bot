@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/11/229212/",
-    "headline": "नेपाल बैंकर्स संघको ४०औँ साधारणसभा आज,नेतृत्व परिवर्तन हुँदै",
-    "sent_at": "2026-11-27T08:32:12.853648+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2066172/mango-price-increases-by-rs-165-per-kilo",
-    "headline": "किलोमै १६५ रुपैयाँ बढ्यो अम्बाको मूल्य",
-    "sent_at": "2026-11-27T08:32:15.853810+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127105519.html",
-    "headline": "सुनको भाउ तोलामा ३३०० रुपैयाँ बढ्यो, चाँदीको भाउ पनि उकालो, कति पुग्यो?",
-    "sent_at": "2026-11-27T08:32:15.853845+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthasarokar.com/2026/11/the-price-of-gold-rose-by-3300-rupees-per-tola.html",
-    "headline": "सुनको मूल्य प्रतितोला ३ हजार ३ सय रुपैयाँले बढ्यो",
-    "sent_at": "2026-11-27T08:32:15.853849+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127104628.html",
-    "headline": "गोरखकाली रबर उद्योग संचालनका लागि ‘अपरेसन लिज मोडल’ सिफारिस",
-    "sent_at": "2026-11-27T08:32:16.584628+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2065955/the-great-crisis-shown-by-the-thulaggi-glacier",
-    "headline": "ठुलागी हिमतालले देखाएको ठूलो संकट",
-    "sent_at": "2026-11-27T08:32:20.529362+00:00"
-  },
-  {
-    "link": "https://arthasarokar.com/2026/11/historic-agreement-with-india-on-air-routes-the-path-is-opening-for-the-operation-of-bhairahawa-and-pokhara-airports-and-the-technical-team-has-started-work.html",
-    "headline": "हवाई रुटमा ऐतिहासिक सहमतिः भैरहवा र पोखरा विमानस्थल सञ्चालनको बाटो खुल्दै, प्राविधिक टोलीले थाल्यो काम !",
-    "sent_at": "2026-11-27T08:32:23.529550+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalkhabar.com/economy/292549-2026-11-27-8-47-38",
     "headline": "उपसमितिले बुझायो गोरखकाली रबर उद्योगको पुनरुत्थान तथा व्यवस्थापनसम्बन्धी अध्ययन प्रतिवेदन",
     "sent_at": "2026-11-27T09:02:31.609200+00:00"
@@ -7986,5 +7947,41 @@
     "link": "https://baahrakhari.com/detail/509055",
     "headline": "नोट छाप्न राखिने धितो बढेर वर्षमै साढे ७ खर्ब नाघ्यो",
     "sent_at": "2026-12-04T11:03:16.654180+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230430/",
+    "headline": "बुक बिल्डिङबाट आईपीओ ल्याउँदै नेपाल सेरामिक, टायल उद्योगमा पायो हालसम्मकै उच्च रेटिङ",
+    "sent_at": "2026-12-04T11:32:26.987529+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261204170729.html",
+    "headline": "माछापुच्छ्रे बैंकको मोबाइल बैंकिङबाटै आइपीओ भर्न सकिने, छुट्टै एप प्रयोग गर्नु नपर्ने",
+    "sent_at": "2026-12-04T11:32:29.987767+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2070669/banks-and-financial-institutions-can-increase-capital-through-rights-shares",
+    "headline": "बैंक तथा वित्तीय संस्थाले हकप्रद सेयर मार्फत् पूँजी बढाउन सक्ने",
+    "sent_at": "2026-12-04T11:32:30.894768+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231554",
+    "headline": "सरकारले नीतिगत सुधार र डिजिटल प्रणालीलाई थप प्रभावकारी बनाउँदै",
+    "sent_at": "2026-12-04T11:32:34.658261+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509063",
+    "headline": "स्टार्टअपका लागि खुल्यो सहुलियतपूर्ण कर्जा,यस्ता छन् मापदण्ड",
+    "sent_at": "2026-12-04T11:32:38.575159+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231548",
+    "headline": "ई–जीपीमा आठ हजारभन्दा बढी बोलपत्रदाता आबद्ध",
+    "sent_at": "2026-12-04T11:32:42.576711+00:00"
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148212",
+    "headline": "प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा १८ अर्ब ८३ करोड रुपैयाँ जम्मा",
+    "sent_at": "2026-12-04T11:32:46.485605+00:00"
   }
 ]
