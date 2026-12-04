@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/96917",
-    "headline": "अनुदानको मलमा अनियमितता, कृषि भण्डारलाई २ लाख जरिवाना",
-    "sent_at": "2026-11-26T13:02:31.014747+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/96915",
-    "headline": "भोटेकोशी बाढीमा ७८२ जना मानवीय क्षति, ६७६ अझै बेपत्ता",
-    "sent_at": "2026-11-26T13:02:34.752347+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261126184529.html",
-    "headline": "भोटेकोशी बाढीमा कन्टेनर र ट्रक बिलाउँदा डेढ अर्ब स्वाहा, नयाँ किन्न भन्सार/अन्तःशुल्क छुटको सिफारिस",
-    "sent_at": "2026-11-26T13:02:38.748353+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/67603",
-    "headline": "रङ्गशाला निर्माणका लागि एनपीएल फ्रेन्चाइजसँग सहकार्य गर्न सरकार तयार",
-    "sent_at": "2026-11-26T13:02:42.675766+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2065911/presidents-chure-tarai-madhes-conservation-development-committee-dissolved-16-billion-spent-in-12-years",
-    "headline": "राष्ट्रपति चुरे तराई मधेस संरक्षण विकास समिति विघटन, १२ वर्षमा १६ अर्ब खर्च",
-    "sent_at": "2026-11-26T13:02:46.603062+00:00"
-  },
-  {
     "link": "https://nagariknews.nagariknetwork.com/social-affairs/paragliding-is-gaining-popularity-81-87.html",
     "headline": "‘पोखरा घुम्न आएका २० प्रतिशत पर्यटकले प्याराग्लाडिङ गर्छन्’",
     "sent_at": "2026-11-26T13:02:50.368340+00:00"
@@ -7984,6 +7959,32 @@
     "link": "https://rajdhanidaily.com/id/152545/",
     "headline": "संसद् छलेर फेरि अर्को अध्यादेशको तयारी : जग्गा बिक्री, सट्टापट्टा, लिज र धितोका विकल्प समेटिँदै",
     "sent_at": "2026-12-04T01:14:53.881698+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/04/legal-uncertainty-grounds-nepal-asset-probe",
+    "headline": "Legal uncertainty grounds Nepal asset probe",
+    "sent_at": "2026-12-04T01:31:54.041550+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/04/100-days-of-flood-government-neither-builds-homes-nor-allows-organisations-to-do-so",
+    "headline": "100 days of flood: Government neither builds homes nor allows organisations to do so",
+    "sent_at": "2026-12-04T01:31:57.745111+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231464",
+    "headline": "महको माग बढ्यो, उत्पादन घट्ने चिन्ता",
+    "sent_at": "2026-12-04T01:32:01.447359+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509853.html",
+    "headline": "औषधिदेखि सडक निर्माणसम्मका १० कम्पनी कालोसूचीमा, एउटै कम्पनी ३ वर्ष प्रतिबन्धित",
+    "sent_at": "2026-12-04T01:32:05.336385+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/investment-summit-next-projects.html",
+    "headline": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
+    "sent_at": "2026-12-04T01:32:08.336687+00:00",
     "dup": true
   }
 ]
