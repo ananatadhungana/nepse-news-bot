@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230515",
-    "headline": "मन्त्रालयको लक्ष्य र नीतिगत सुुधार सँगसँगै अगाडि बढाएको छौँ :  मन्त्री रावल",
-    "sent_at": "2026-11-26T13:32:26.932635+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/67620",
-    "headline": "बाढीपीडितको पुनःस्थापनामा नेपाल-भारतले सहकार्य गर्ने",
-    "sent_at": "2026-11-26T13:32:30.691229+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2065929/preparations-for-6-billion-budget-cut-in-bagmati-to-be-spent-on-post-disaster-reconstruction-and-rehabilitation",
-    "headline": "बागमतीमा ६ अर्ब बजेट कटौतीको तयारी, विपद्पछिको पुननिर्माण र पुन:स्थापनामा खर्चिने",
-    "sent_at": "2026-11-26T13:32:34.482043+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292497-2026-11-26-13-38-58",
-    "headline": "भोटेकोसी बाढीमा ४०९ गाडी बगे, एक अर्ब ४० करोडको क्षति",
-    "sent_at": "2026-11-26T14:02:54.637979+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/11/26/nepal-s-hopes-of-tapping-dailekh-s-gas-recede-as-project-stalls",
-    "headline": "Nepal’s hopes of tapping Dailekh’s gas recede as project stalls",
-    "sent_at": "2026-11-26T14:02:58.676757+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/11/229124/",
     "headline": "सेयर बेचेपछि ईडीआईएस गर्न बिर्सिँदा लगानीकर्ताको करोडौं रकम क्लोजआउटमा",
     "sent_at": "2026-11-26T14:03:02.384399+00:00"
@@ -7985,5 +7960,35 @@
     "link": "https://bizpati.com/2026/12/230232/",
     "headline": "अमेरिकी डलरसहित १२ विदेशी मुद्राको मूल्य घट्यो, कुन मुद्राको विनिमयदर कति ?",
     "sent_at": "2026-12-04T02:02:24.281891+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97195",
+    "headline": "हिम पर्वत हाइड्रोपावरको आईपीओ आजदेखि खुला, सर्वसाधारणका लागि ३४ लाख कित्ता शेयर",
+    "sent_at": "2026-12-04T02:31:41.972902+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://himalpress.com/2026/12/paddy-production-in-dang-increased-by-6729-metric-tons-this-year/",
+    "headline": "दाङमा वर्ष बर्खे धान छ हजार ७२९ मेट्रिक टनले बढ्यो",
+    "sent_at": "2026-12-04T02:31:41.972921+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230245/",
+    "headline": "२१ अर्बको बीमा दाबीमा डेढ अर्ब मात्रै भुक्तानी, बीमा नगरिएको सम्पत्तिको दायित्व लिन नसकिने",
+    "sent_at": "2026-12-04T02:31:41.972925+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/04/787048/samsung-brings-the-worlds-first-micro-rgb-tv-and-oled-tv-series-to-nepal/",
+    "headline": "सामसङले नेपालमा ल्याए विश्वकै पहिलो Micro RGB TV र OLED TV सिरिज",
+    "sent_at": "2026-12-04T02:31:41.972927+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261204073107.html",
+    "headline": "शनिबार र आइतबार काठमाडौं र ललितपुरमा ६ घण्टा विद्युत जाने, कता कता हुँदैछ ‘सटडाउन’?",
+    "sent_at": "2026-12-04T02:31:41.972929+00:00",
+    "dup": true
   }
 ]
