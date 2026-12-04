@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261126180441.html",
-    "headline": "भोटेकोशी बाढी प्रभावित क्षेत्रमा परियोजना चलाउन प्रस्ताव माग, मंसिर २० सम्म पेस गर्नुपर्ने",
-    "sent_at": "2026-11-26T12:32:37.861869+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/11/26/796035/",
-    "headline": "नबिल एसएसईको पाँच वर्ष : ३१८ उद्यम स्थापना, १९ हजारभन्दा बढी रोजगारी सिर्जना",
-    "sent_at": "2026-11-26T12:32:41.548472+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/politics/403460",
-    "headline": "प्रधानमन्त्री र राष्ट्रपति 'वान टू वान' संवाद नहुँदा ३ अध्यादेश होल्ड भएका हुन्?",
-    "sent_at": "2026-11-26T12:32:45.250524+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2065857/krishna-prasad-rijal-elected-unopposed-as-president-of-melan-for-the-fourth-time",
-    "headline": "मेलानको अध्यक्षमा कृष्णप्रसाद रिजाल चौथोपटक निर्विरोध निर्वाचित",
-    "sent_at": "2026-11-26T12:32:49.220621+00:00"
-  },
-  {
     "link": "https://nepalipaisa.com/news-detail/96917",
     "headline": "अनुदानको मलमा अनियमितता, कृषि भण्डारलाई २ लाख जरिवाना",
     "sent_at": "2026-11-26T13:02:31.014747+00:00"
@@ -7983,5 +7963,27 @@
     "link": "https://nepalpress.com/2026/12/04/784994/the-intersection-and-ideological-direction-of-nepali-economics-and-politics-neocolonial-crony-capitalism/",
     "headline": "नेपाली अर्थ–राजनीतिको चिरफार र वैचारिक दिशा : ‘नवऔपनिवेशिक दलाल पुँजीवाद’",
     "sent_at": "2026-12-04T00:53:22.527785+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/312949",
+    "headline": "किसानलाई राहत, बिचौलियालाई झट्का !",
+    "sent_at": "2026-12-04T01:14:47.172234+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/04/1054397/",
+    "headline": "दाङमा बढ्यो धानको उत्पादन",
+    "sent_at": "2026-12-04T01:14:50.881462+00:00"
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/231461",
+    "headline": "धानको मूल्य बढ्दा किसानलाई राहत",
+    "sent_at": "2026-12-04T01:14:53.881639+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/152545/",
+    "headline": "संसद् छलेर फेरि अर्को अध्यादेशको तयारी : जग्गा बिक्री, सट्टापट्टा, लिज र धितोका विकल्प समेटिँदै",
+    "sent_at": "2026-12-04T01:14:53.881698+00:00",
+    "dup": true
   }
 ]
