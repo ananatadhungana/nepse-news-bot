@@ -1,51 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/kinmel/banking/403462",
-    "headline": "कस्तो छ बिहीबारदेखि आइपिओ खुलेको यो कम्पनी?",
-    "sent_at": "2026-11-27T04:02:05.749723+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127093116.html",
-    "headline": "स्वर्णिमले आयकरको सीमा हेरफेर गरेको असर ढुकुटीमा, पारिश्रमिक कर चार महिनामा १.१२ अर्ब गुम्यो",
-    "sent_at": "2026-11-27T04:02:06.620883+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88459/global-ime-bank-honored-with-two-visa-awards",
-    "headline": "Global IME Bank Honored by Visa International in Two Categories",
-    "sent_at": "2026-11-27T04:02:10.528743+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/268132",
-    "headline": "बैंकिङ प्रणालीमा अधिक तरलता कायमै : २ महिनाको लागि ४० अर्ब तान्दै राष्ट्र बैंक",
-    "sent_at": "2026-11-27T04:31:59.369103+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/268129",
-    "headline": "बागलुङको पर्यटकीय क्षेत्र ढोरपाटनमा पुग्यो राष्ट्रिय प्रसारण लाइन, १३ वितरण ट्रान्सफर्मर चार्ज",
-    "sent_at": "2026-11-27T04:32:03.261730+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69102",
-    "headline": "UK–Nepal Business Forum 2026 strengthens bilateral trade, investment and innovation ties",
-    "sent_at": "2026-11-27T05:02:14.002490+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/gold-price-rises-by-3300-in-tola-silver-by-rs-120-2026-11-27",
-    "headline": "Gold Price Rises by 3300 in Tola; Silver by Rs. 120",
-    "sent_at": "2026-11-27T05:02:17.888759+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/bimal-khanal-appointed-ceo-of-upakar-laghubitta-bittiya-sanstha-limited-2026-11-27",
-    "headline": "Bimal Khanal Appointed CEO of Upakar Laghubitta Bittiya Sanstha Limited",
-    "sent_at": "2026-11-27T05:02:21.778624+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/chhimek-laghubitta-calls-agm-on-poush-06-to-endorse-25-dividend-book-closure-on-mangsir-22-2026-11-27",
-    "headline": "Chhimek Laghubitta Calls AGM on Poush 06 to Endorse 25% Dividend; Book Closure on Mangsir 22",
-    "sent_at": "2026-11-27T05:02:25.777412+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=132962",
     "headline": "राष्ट्र बैंकले बैंकिङ प्रणालीबाट ४० अर्ब रुपैयाँ खिच्दै, आज दिउँसो २ बजेसम्म बोलकबोल",
     "sent_at": "2026-11-27T05:02:29.659943+00:00"
@@ -7986,5 +7940,53 @@
     "link": "https://www.setopati.com/kinmel/economy/403975",
     "headline": "विद्युतीय गाडीको आयातमा असाधारण उछाल, चार महिनामै भित्रिए २० अर्बका कार",
     "sent_at": "2026-12-04T07:02:56.434343+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509990.html",
+    "headline": "आक्रामक मौद्रिक कडाइको अनुमान र क्रिप्टो बजारको गिरावटले अमेरिकी डलर २१ महिनाकै उच्च बिन्दुमा",
+    "sent_at": "2026-12-04T07:32:30.113516+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230358/",
+    "headline": "ब्रोकर कम्पनीमार्फत एकै दिन ४१ करोडको मार्जिन कर्जा, यी हुन् पाँच ठूला कम्पनी",
+    "sent_at": "2026-12-04T07:32:33.870156+00:00"
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148206",
+    "headline": "विद्युतीय चुल्हो आयातमा चार महिनामै ५८ करोड ७७ लाख खर्च",
+    "sent_at": "2026-12-04T07:32:37.616935+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509983.html",
+    "headline": "आईसीएफसी फाइनान्समार्फत नागढुङ्गा–सिस्नेखोला सुरुङमार्ग प्रयोगका लागि एन-ट्याग उपलब्ध",
+    "sent_at": "2026-12-04T07:32:41.363845+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/04/787127/electric-stoves-worth-587-7-million-entered-nepal-in-four-months-many-from-china/",
+    "headline": "चार महिनामा ५८ करोड ७७ लाखको विद्युतीय चुल्हो नेपाल भित्रियो, चीनबाट धेरै",
+    "sent_at": "2026-12-04T07:32:44.364046+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230351/",
+    "headline": "विद्युतीय चुलोको आयात खर्च ३५४ प्रतिशतले बढ्यो, चार महिनामै बाहिरियो ५८ करोड",
+    "sent_at": "2026-12-04T07:32:44.364127+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/221570/",
+    "headline": "उद्योगी–व्यवसायीलाई उद्योगमन्त्रीको आश्वासन, सबै समस्या सरकारले समाधान गर्छ",
+    "sent_at": "2026-12-04T07:32:45.124591+00:00"
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/04/138943/",
+    "headline": "विद्युतीय चुल्हो आयातमा चार महिनामै ५८ करोड ७७ लाख खर्च",
+    "sent_at": "2026-12-04T07:32:48.124764+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/the-tenure-of-the-most-controversial-ceo-in-citizens-banks-history-is-coming-to-an-end-a-new-ceo-was-appointed-and-the-selection-committee-was-making-a-drama.html",
+    "headline": "सिटिजन्स बैंकमा इतिहासमै सबैभन्दा विवादित सिइओको कार्यकाल सकिँदै, नयाँ सिइओ फिक्स गरेर छनोट समितिको ‘नाटक’ !",
+    "sent_at": "2026-12-04T07:32:48.872971+00:00"
   }
 ]
