@@ -1,41 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/economy/292549-2026-11-27-8-47-38",
-    "headline": "उपसमितिले बुझायो गोरखकाली रबर उद्योगको पुनरुत्थान तथा व्यवस्थापनसम्बन्धी अध्ययन प्रतिवेदन",
-    "sent_at": "2026-11-27T09:02:31.609200+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69114",
-    "headline": "Israeli IT and AI delegation visits Nepal to explore technology partnerships",
-    "sent_at": "2026-11-27T09:02:35.415870+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=132983",
-    "headline": "निर्यात अनुदानको विकल्पमा उत्पादनमा आधारित प्रोत्साहन, उद्योगले ८० लाखसम्म पाउने, २२ समूहका वस्तु समेटिए",
-    "sent_at": "2026-11-27T09:02:39.216973+00:00"
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148028",
-    "headline": "चालू आवको तीन महिनामा निर्जीवन बीमा कम्पनीको दाबी बक्यौता ११ अर्ब ७० करोड",
-    "sent_at": "2026-11-27T09:02:42.984955+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/11/27/96553",
-    "headline": "महाकालीको मोटरेबल पुल सञ्चालनमा, स्थानियमा उत्साह २४ सै घण्टा पुल सञ्चालनको माग",
-    "sent_at": "2026-11-27T09:02:46.745525+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88524/nepal-bank-launches-virtual-credit-card",
-    "headline": "Nepal Bank and PhonePe Sign Agreement for Virtual Credit Card Service",
-    "sent_at": "2026-11-27T09:02:50.500881+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/96948",
-    "headline": "सातालाई नेप्सेको नकारात्मक बिदाइ",
-    "sent_at": "2026-11-27T09:32:10.989541+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bankingsamachar.com/news/179459/",
     "headline": "नेप्सेमा झिनो अंकको गिरावट, कारोबार रकम ४ अर्बमा झर्याे",
     "sent_at": "2026-11-27T09:32:11.960205+00:00"
@@ -7983,5 +7947,41 @@
     "link": "https://nepalsamaya.com/detail/148212",
     "headline": "प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा १८ अर्ब ८३ करोड रुपैयाँ जम्मा",
     "sent_at": "2026-12-04T11:32:46.485605+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133239",
+    "headline": "बैंकहरूले गाभे १५० शाखा, एनआईसी एसियाले मात्रै समायोजन गर्दै ४४ शाखा",
+    "sent_at": "2026-12-04T12:02:18.627683+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/268713",
+    "headline": "पहेँलो सुनको कालो व्यापार, मूल्य बढ्दा किन्न पाइन्छ घट्दा पाइन्न किन ?",
+    "sent_at": "2026-12-04T12:02:22.218945+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/medical/404018",
+    "headline": "फास्ट ट्रयाकको खोकना विवाद टुंग्याउन योजना आयोग सक्रिय, चोभारबाट सडक लैजाने विकल्पमा छलफल",
+    "sent_at": "2026-12-04T12:02:26.025005+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261204173957.html",
+    "headline": "नयाँ धान भित्रिए पनि घटेन चामलको भाउ, भारतमा मूल्य बढ्दा नेपाली बजार प्रभावित",
+    "sent_at": "2026-12-04T12:02:29.802102+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230444/",
+    "headline": "परिवहन बीमासम्बन्धी नयाँ निर्देशन ल्याउँदै प्राधिकरण, १८ वर्ष पुरानो निर्देशिका खारेज गर्ने प्रस्ताव",
+    "sent_at": "2026-12-04T12:02:32.802245+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/04/96839",
+    "headline": "निजी क्षेत्र नाफा आर्जन गर्ने समूह नभई पुँजी निर्माणको संवाहक",
+    "sent_at": "2026-12-04T12:02:33.572723+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2070704/collaboration-between-ime-and-sendspend-nepali-freelancers-will-be-able-to-easily-receive-payments-from-abroad",
+    "headline": "आईएमई र सेन्डस्पेन्डबीच सहकार्य, नेपाली फ्रिल्यान्सरले विदेशबाट सहजै भुक्तानी पाउने",
+    "sent_at": "2026-12-04T12:02:37.374780+00:00"
   }
 ]
