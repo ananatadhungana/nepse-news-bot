@@ -1,49 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/11/229151/",
-    "headline": "एक अर्ब ६९ करोडको विदेशी मुद्रा अपचलन प्रकरणमा पूर्वसचिव एकनारायण अर्याल पक्राउ",
-    "sent_at": "2026-11-27T02:02:11.730277+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/229149/",
-    "headline": "अमेरिकी डलरसहित २१ विदेशी मुद्राको मूल्य बढ्यो, कुन मुद्राको विनिमयदर कति ?",
-    "sent_at": "2026-11-27T02:02:14.730431+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/67691",
-    "headline": "नागढुङ्गा सुरुङमार्गको एन–ट्याग अब सानिमा बैंकका सबै शाखामा उपलब्ध",
-    "sent_at": "2026-11-27T02:02:14.730467+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/67679",
-    "headline": "मुक्तिनाथ बैंकका ग्राहकलाई मणिपाल अस्पतालमा २० प्रतिशतसम्म छुट",
-    "sent_at": "2026-11-27T02:02:14.730476+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nagariknews.nagariknetwork.com/economy/the-country-s-debt-is-3-trillion-50-80.html",
-    "headline": "देशको ऋण ३० खर्ब",
-    "sent_at": "2026-11-27T02:02:15.571574+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88439/rahughat-hydropower-project-in-production-phase-after-a-decade-and-a-half-of-construction",
-    "headline": "Rahughat Hydropower Project Begins Commercial Production After 15 Years",
-    "sent_at": "2026-11-27T02:02:18.571752+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230534",
-    "headline": "सीमामा कडाइले स्वदेशी तरकारीलाई सहज",
-    "sent_at": "2026-11-27T02:02:19.529832+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127064738.html",
-    "headline": "अनुगमन प्रणालीलाई चुनौती : एउटै ऋणी, अनेक बैंक, कसरी हेर्ने वास्तविक कारोबार?",
-    "sent_at": "2026-11-27T02:02:23.380381+00:00"
-  },
-  {
     "link": "https://kathmandupost.com/money/2026/11/27/telecom-regulator-and-operators-face-minister-s-ire-over-poor-service",
     "headline": "Telecom regulator and operators face minister’s ire over poor service",
     "sent_at": "2026-11-27T02:31:49.613949+00:00",
@@ -7987,5 +7943,47 @@
     "link": "https://bankingkhabar.com/archives/170944",
     "headline": "ऋण तिरिसक्नुभयो, तर धितो अझै बैंकमै ? यस्तो छ फुकुवा प्रक्रिया",
     "sent_at": "2026-12-04T05:32:34.728797+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69306",
+    "headline": "Birgunj Customs sees exports worth Rs 54.15 billion in first four months of current fiscal year",
+    "sent_at": "2026-12-04T06:02:42.716930+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133212",
+    "headline": "राष्ट्र बैंकले ३० अर्ब रुपैयाँको ऋणपत्र निष्कासन गर्दै",
+    "sent_at": "2026-12-04T06:02:46.628825+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133213",
+    "headline": "प्रि ओपन सेसन अपडेटः ४ अंक घट्यो नेप्से",
+    "sent_at": "2026-12-04T06:02:50.540748+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97187",
+    "headline": "नेप्सेमा नयाँ बेन्चमार्क इन्डेक्स, लगानीकर्तालाई हुनेछन् यस्ता फाइदा",
+    "sent_at": "2026-12-04T06:02:54.440732+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/152560/",
+    "headline": "सुन प्रतितोला १३०० र चाँदी १०५ रुपैयाँले बढ्यो",
+    "sent_at": "2026-12-04T06:02:57.440915+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/energy-minister-approves-roadmap-to-transform-dhm-65-92.html",
+    "headline": "Energy minister approves roadmap to transform DHM",
+    "sent_at": "2026-12-04T06:02:58.212874+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2070450/gold-price-increases-by-rs-1300-per-tola-silver-price-decreases",
+    "headline": "तोलामा १३ सय रुपैयाँ बढ्यो सुन, घट्यो चाँदी",
+    "sent_at": "2026-12-04T06:03:01.213054+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/ministry-steps-up-preparations-to-revise-milk-prices-42-13.html",
+    "headline": "Ministry steps up preparations to revise milk prices",
+    "sent_at": "2026-12-04T06:03:02.113253+00:00"
   }
 ]
