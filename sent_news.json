@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://english.onlinekhabar.com/gold-price-rises-by-rs-3300-per-tola.html",
-    "headline": "Gold price rises by Rs 3,300 per tola",
-    "sent_at": "2026-11-27T05:32:05.880401+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizkhabar.com/268146",
-    "headline": "१० लघुवित्तको लाभांश घोषणा : आठको सेयर खरिद गर्नेले अझै पाउछन् प्रतिफल, कुनको कति ?",
-    "sent_at": "2026-11-27T05:32:06.551569+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/11/27/784915/global-ime-bank-honored-in-two-categories-by-visa-international/",
-    "headline": "भिसा इन्टरनेशनलको दुई विधाबाट ग्लोबल आइएमई बैंक सम्मानित",
-    "sent_at": "2026-11-27T05:32:10.353759+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2066169/gold-price-increases-by-rs-3300-per-tola",
-    "headline": "प्रतितोला ३३ सय रुपैयाँ बढ्यो सुन",
-    "sent_at": "2026-11-27T05:32:13.353926+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127110544.html",
-    "headline": "सरकारले नेपाल टेलिकमको सेयर स्वामित्व घटाउँदै, अध्ययनका लागि उपसमिति गठन",
-    "sent_at": "2026-11-27T05:32:14.137476+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292529-2026-11-27-6-0-46",
-    "headline": "चांगान नेभो क्यू०५ आगामी साता बुटवल र इटहरीमा सार्वजनिक हुँदै",
-    "sent_at": "2026-11-27T06:02:22.688642+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292526-2026-11-27-5-33-53",
-    "headline": "ऊर्जा क्षेत्रमा साझेदारी विस्तारको संकेत, निर्वाण चौधरी र टाटा पावर सीईओले गरे मन्त्री श्रेष्ठसँग भेट",
-    "sent_at": "2026-11-27T06:02:26.594576+00:00"
-  },
-  {
     "link": "https://www.sharesansar.com/newsdetail/central-bank-to-absorb-40-billion-from-bfis-today-2026-11-27",
     "headline": "Central Bank to Absorb 40 Billion from BFI's Today",
     "sent_at": "2026-11-27T06:02:29.594732+00:00",
@@ -7987,5 +7950,41 @@
     "link": "https://clickmandu.com/2026/12/509800.html",
     "headline": "८ घण्टाको यात्रालाई ५७ मिनेटमा झार्ने २ खर्बको चन्द्रागिरी–चितवन एक्सप्रेसवे शोकेसमा, हाइब्रिड एन्युटी मोडलमा बनाइने",
     "sent_at": "2026-12-04T08:03:00.406543+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293048-2026-12-4-8-16-30",
+    "headline": "नेपाल टेलिकमको एन्टेना खरिद ठेक्कामा भारत र चीनलाई निषेध गरिएपछि आपत्ति जनाउँदै बेइजिङले पठायो पत्र",
+    "sent_at": "2026-12-04T08:32:23.213729+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50904/",
+    "headline": "Kathmandu Fintech to host conference on non-performing loan recovery",
+    "sent_at": "2026-12-04T08:32:27.153747+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261204140808.html",
+    "headline": "नेपाल औषधि लिमिटेडको महाप्रबन्धकमा थापा, सुवेदी र बरालको नाम सिफारिस",
+    "sent_at": "2026-12-04T08:32:31.207753+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/04/96820",
+    "headline": "मध्यपूर्वको समुद्रमा आक्रमणको लहर, ४ व्यापारिक जहाज निशानामा",
+    "sent_at": "2026-12-04T08:32:35.338400+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230379/",
+    "headline": "मध्यपूर्वमा चार व्यापारिक पानीजहाजमाथि आक्रमण, तेल ढुवानीमा उच्च जोखिम",
+    "sent_at": "2026-12-04T08:32:38.338571+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89513/businessmen-should-take-the-lead-to-prevent-fraud-and-irregularities-pitambar-ghimire",
+    "headline": "Joint Secretary Pitamבר Ghimire Urges Foreign Employment Entrepreneurs Association to Launch Purification Campaign",
+    "sent_at": "2026-12-04T08:32:39.266148+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/510016.html",
+    "headline": "स्पार्क अटोमोटिभको व्यापार ७२ प्रतिशतले बढ्यो, कति गऱ्यो कारोबार?",
+    "sent_at": "2026-12-04T08:32:43.144922+00:00"
   }
 ]
