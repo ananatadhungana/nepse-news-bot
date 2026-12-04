@@ -1,46 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230538",
-    "headline": "सुन्तला उत्पादन वृद्धि",
-    "sent_at": "2026-11-27T01:31:50.973685+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230537",
-    "headline": "योगदानकर्ताको अर्बौं रकम लगानीको पर्खाइमा",
-    "sent_at": "2026-11-27T01:31:54.696852+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/cib-get-missing-file-malaysia-scam.html",
-    "headline": "CIB gets missing file as investigation into Malaysia worker-fee scam deepens",
-    "sent_at": "2026-11-27T01:31:58.390712+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88415/bagmatis-three-year-budget-current-burden-increasing-and-capital-expenditure-slowing",
-    "headline": "Bagmati Province Government Faces Rising Current Expenditure and Slow Capital Spending",
-    "sent_at": "2026-11-27T01:32:02.073264+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127065800.html",
-    "headline": "कुवेती दिनारको बिक्री मूल्य ४७९.८३ रुपैयाँ, आज अन्य विदेशी मुद्राको विनिमय दर कति?",
-    "sent_at": "2026-11-27T01:32:05.073441+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230536",
-    "headline": "तीन उद्योग सञ्चालन प्रक्रिया अघि बढाइँदै",
-    "sent_at": "2026-11-27T01:32:05.768251+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292516-2026-11-27-2-0-33",
-    "headline": "यी २८ वटा समस्याग्रस्त सहकारीको जग्गा लिलाम बिक्री गरिँदै",
-    "sent_at": "2026-11-27T02:02:04.032923+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/229154/",
-    "headline": "पोखरा विमानस्थल भन्सारको मुख्य आम्दानी भारतीय गाडीबाट, चार महिनामा १६ लाख राजस्व",
-    "sent_at": "2026-11-27T02:02:07.870587+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/11/229151/",
     "headline": "एक अर्ब ६९ करोडको विदेशी मुद्रा अपचलन प्रकरणमा पूर्वसचिव एकनारायण अर्याल पक्राउ",
     "sent_at": "2026-11-27T02:02:11.730277+00:00"
@@ -7986,5 +7945,47 @@
     "link": "https://clickmandu.com/2026/12/509887.html",
     "headline": "मौसम विज्ञान विभागको रूपान्तरणको मार्गचित्र तयार, ऊर्जामन्त्रीद्वारा श्वेतपत्र स्वीकृत",
     "sent_at": "2026-12-04T05:02:51.672348+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293040-2026-12-4-5-11-6",
+    "headline": "हिजो तोलमा ५४ सय बढेको सुनको भाउ आज पनि बढ्यो",
+    "sent_at": "2026-12-04T05:32:16.561914+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230292/",
+    "headline": "बुद्धभूमि नेपाल हाइड्रोपावरले दुई शेयरधनीलाई शेयरको सट्टा ९० लाख रुपैयाँ भुक्तानी गर्ने",
+    "sent_at": "2026-12-04T05:32:20.224044+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/04/787082/farmers-happy-when-government-sets-support-price-disappointed-when-unable-to-sell-paddy/",
+    "headline": "सरकारले समर्थन मूल्य तोक्दा हर्षित किसान धान बेच्न नपाउँदा निराश",
+    "sent_at": "2026-12-04T05:32:23.882387+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2070453/agriculture-committee-interested-in-mahabharatas-coffee-farming-discussion-on-expansion-to-other-areas",
+    "headline": "महाभारतको कफी खेतीमा कृषि समितिको चासो, अन्य क्षेत्रमा विस्तारबारे छलफल",
+    "sent_at": "2026-12-04T05:32:27.579038+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/the-price-of-gold-increased-by-1300-while-silver-decreased.html",
+    "headline": "सुनको मूल्य १३ सयले बढ्यो, चाँदी भने घट्यो",
+    "sent_at": "2026-12-04T05:32:30.579298+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180123/",
+    "headline": "आज पनि ३० अर्बको ऋणपत्र जारी गर्दै केन्द्रीय बैंक",
+    "sent_at": "2026-12-04T05:32:31.060683+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/268673",
+    "headline": "प्रतितोला १३ सयले बढ्यो सुनको मूल्य, कतिमा हुँदैछ कारोबार ?",
+    "sent_at": "2026-12-04T05:32:34.060829+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/170944",
+    "headline": "ऋण तिरिसक्नुभयो, तर धितो अझै बैंकमै ? यस्तो छ फुकुवा प्रक्रिया",
+    "sent_at": "2026-12-04T05:32:34.728797+00:00"
   }
 ]
