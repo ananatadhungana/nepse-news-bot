@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/11/27/785143/government-making-vat-on-electricity-tariff-easier-minister-shrestha-says-preparations-are-underway-to-amend-the-economic-act/",
-    "headline": "विद्युत् महसुलको भ्याट सहज बनाउँदै सरकार, मन्त्री श्रेष्ठ भन्छन्-आर्थिक ऐन संशोधनको तयारी छ",
-    "sent_at": "2026-11-27T15:02:12.629741+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69123",
-    "headline": "Floods blacked out Nepal, COP31 left it in the dark",
-    "sent_at": "2026-11-27T15:31:46.921574+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/11/229350/",
     "headline": "सिद्धार्थ बैंकले ल्यायो ‘एन–ट्याग’ सेवा, सुरुङमार्गमा नरोकिई टोल शुल्क तिर्न सकिने",
     "sent_at": "2026-11-27T15:31:49.921769+00:00",
@@ -7980,5 +7970,16 @@
     "link": "https://bizmandu.com/content/20261205131847.html",
     "headline": "धनुषाबाट एक महिनामै २ हजार ८६७ जना विदेशिए, स्वदेशमा रोजगार प्रतिबद्धतामाथि चुनौती",
     "sent_at": "2026-12-05T08:02:10.723711+00:00"
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/05/govt-plans-to-scrap-free-visa-free-ticket-provision-for-migrant-workers/",
+    "headline": "Govt plans to scrap free visa, free ticket provision for migrant workers",
+    "sent_at": "2026-12-05T08:31:53.797014+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/510108.html",
+    "headline": "भृकुटीमण्डपमा १५ हजार गाडी अट्ने भूमिगत पार्किङ बनाउन अटो व्यवसायीको प्रस्ताव",
+    "sent_at": "2026-12-05T08:31:54.705299+00:00"
   }
 ]
