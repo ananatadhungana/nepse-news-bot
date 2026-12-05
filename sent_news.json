@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/11/28/785152/power-cuts-of-5-hours-per-day-will-be-imposed-in-various-areas-of-baneshwor-distribution-center-for-four-days-starting-today/",
-    "headline": "बानेश्वर वितरण केन्द्रका विभिन्न क्षेत्रमा आजदेखि चार दिन दैनिक ५ घण्टा विद्युत कटौती हुने",
-    "sent_at": "2026-11-28T01:02:27.939670+00:00",
-    "dup": true
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/230647",
     "headline": "अगाडि बढेन मेट्रोसिटी योजना",
     "sent_at": "2026-11-28T01:02:28.799524+00:00"
@@ -7982,6 +7976,12 @@
     "link": "http://english.ratopati.com/story/89683/decision-to-recommend-to-the-president-to-issue-an-ordinance-on-investment-facilitation",
     "headline": "Government Recommends Ordinance for Investment Facilitation",
     "sent_at": "2026-12-05T11:57:19.433657+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.setopati.com/politics/404066",
+    "headline": "लगानीसम्बन्धी विभिन्न ऐन संशोधन गर्ने अध्यादेश ल्याउन मन्त्रिपरिषद्को सिफारिस",
+    "sent_at": "2026-12-05T12:16:33.769173+00:00",
     "dup": true
   }
 ]
