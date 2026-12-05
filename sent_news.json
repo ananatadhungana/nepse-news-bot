@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/11/508278.html",
-    "headline": "सानिमा बैंकका दुई सिनियर कर्मचारी थापा र ढकालको बढुवा",
-    "sent_at": "2026-11-27T11:32:26.801290+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88549/lets-start-making-the-social-security-system-practical-lamichhane",
-    "headline": "Nepal Chamber of Commerce Director General Devendra Lamichhane Advocates for Practical Social Security Policies for Informal Sector Workers",
-    "sent_at": "2026-11-27T11:32:30.482161+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261127173132.html",
-    "headline": "सानिमा बैंकमा सर्जुकुमार थापा नायब प्रमुख कार्यकारी अधिकृतमा बढुवा, निरज बने सहायक सीइओ",
-    "sent_at": "2026-11-27T11:48:16.762507+00:00",
-    "dup": true
-  },
-  {
     "link": "http://english.ratopati.com/story/88557/industry-incentive-program-revived-in-a-new-form",
     "headline": "Government Reintroduces Export Subsidy Program with Revised 'Production-Based Incentive Program Procedure, 2083'",
     "sent_at": "2026-11-27T11:48:16.762530+00:00",
@@ -7979,5 +7963,21 @@
     "link": "https://gorkhapatraonline.com/news/231564",
     "headline": "चहलपहलसँगै व्यवसायीमा उत्साह",
     "sent_at": "2026-12-05T00:02:13.172136+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/89579/impact-of-westerly-winds-light-rain-and-snowfall-likely-in-these-five-provinces-today",
+    "headline": "Weather Forecast: Western Winds Affecting Nepal, Possibility of Rain and Snow in Various Regions",
+    "sent_at": "2026-12-05T00:32:01.181629+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261205060917.html",
+    "headline": "महँगीको असर रायो सागमा : बजारमा आउँछ मुठामा, किनबेच हुन्छ किलोमा",
+    "sent_at": "2026-12-05T00:32:05.048670+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/nrb-makes-approval-mandatory-for-banks-issuing-rights-shares-89-90.html",
+    "headline": "NRB makes approval mandatory for banks issuing rights shares",
+    "sent_at": "2026-12-05T00:32:08.048850+00:00",
+    "dup": true
   }
 ]
