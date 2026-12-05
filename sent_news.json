@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/11/28/785174/farmers-demand-lets-increase-the-price-of-milk-to-80-per-liter/",
-    "headline": "किसानको मागः दूधको मूल्य प्रतिलिटर ८० पुर्याऔँ",
-    "sent_at": "2026-11-28T03:31:48.004361+00:00",
-    "dup": true
-  },
-  {
     "link": "http://english.ratopati.com/story/88619/energy-minister-shrestha-conducts-on-site-monitoring-of-various-projects-and-offices",
     "headline": "Energy Minister Inspects Rupa Tal Project, Discusses Lake Conservation and Power Supply",
     "sent_at": "2026-11-28T03:31:48.004386+00:00",
@@ -7980,5 +7974,11 @@
     "link": "https://kathmandupost.com/world/2026/12/05/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations",
     "headline": "World Bank aims to match record $100 billion funding round for poorest nations",
     "sent_at": "2026-12-05T15:46:25.712805+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231633",
+    "headline": "भोटेकोशी बाढी : ज्येष्ठ नागरिक, सुत्केरी र बालबालिकालाई सहयोग",
+    "sent_at": "2026-12-05T16:31:43.915207+00:00",
+    "dup": true
   }
 ]
