@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=132993",
-    "headline": "सातामा करिब ७ अंक बढ्यो नेप्से, कुन उपसमूहको परिसूचक कति घटबढ?",
-    "sent_at": "2026-11-28T00:16:44.615360+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89113",
-    "headline": "Govt gears up to implement deals inked with India",
-    "sent_at": "2026-11-28T00:31:51.024649+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261128063853.html",
-    "headline": "म्याग्दीको सुर्केमेलामा सुन्तलाखेतीको लहर, नगदे बालीको आम्दानीमा किसान खुसी",
-    "sent_at": "2026-11-28T01:02:21.089568+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508475",
-    "headline": "सुरक्षण मुद्रण केन्द्रमा नियमित छापिँदै लाइसेन्स",
-    "sent_at": "2026-11-28T01:02:24.939518+00:00"
-  },
-  {
     "link": "https://nepalpress.com/2026/11/28/785152/power-cuts-of-5-hours-per-day-will-be-imposed-in-various-areas-of-baneshwor-distribution-center-for-four-days-starting-today/",
     "headline": "बानेश्वर वितरण केन्द्रका विभिन्न क्षेत्रमा आजदेखि चार दिन दैनिक ५ घण्टा विद्युत कटौती हुने",
     "sent_at": "2026-11-28T01:02:27.939670+00:00",
@@ -7981,5 +7961,27 @@
     "link": "https://bizpati.com/2026/12/229529/",
     "headline": "हुन्डीमा बैंक खाताको दुरुपयोग, खाता खोलेको एक वर्षभित्रै ४० प्रतिशत शंकास्पद रिपोर्ट",
     "sent_at": "2026-12-05T11:32:09.609338+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313049",
+    "headline": "दुई अध्यादेश होल्ड गरेका राष्ट्रपतिलाई बालेन सरकारले फेरि पठायो अर्को अध्यादेश",
+    "sent_at": "2026-12-05T11:57:12.610631+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/05/96855",
+    "headline": "लगानी सहजीकरण अध्यादेश सिफारिस, भोटेकोशी–चिलिमे पुनर्निर्माणका लागि दरबन्दी स्वीकृत",
+    "sent_at": "2026-12-05T11:57:16.433469+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/510129.html",
+    "headline": "लगानी र पूर्वाधारमा कानुनी बाटो खोल्दै सरकार, अध्यादेश जारी गर्न राष्ट्रपतिसमक्ष सिफारिस",
+    "sent_at": "2026-12-05T11:57:19.433624+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89683/decision-to-recommend-to-the-president-to-issue-an-ordinance-on-investment-facilitation",
+    "headline": "Government Recommends Ordinance for Investment Facilitation",
+    "sent_at": "2026-12-05T11:57:19.433657+00:00",
+    "dup": true
   }
 ]
