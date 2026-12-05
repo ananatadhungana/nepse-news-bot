@@ -1,17 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230662",
-    "headline": "चौबिसै घण्टा बिजुली किन्न बोलपत्र आह्वान",
-    "sent_at": "2026-11-28T02:46:35.085486+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/vat-on-electricity-tariff-will-be-eased-minister-shrestha-58-37.html",
-    "headline": "VAT on electricity tariff will be eased: Minister Shrestha",
-    "sent_at": "2026-11-28T02:46:35.085512+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalpress.com/2026/11/28/785168/energy-minister-shrestha-monitors-various-projects/",
     "headline": "ऊर्जामन्त्री श्रेष्ठद्वारा विभिन्न आयोजना अनुगमन",
     "sent_at": "2026-11-28T02:58:37.660419+00:00"
@@ -7983,5 +7971,15 @@
     "link": "https://bizpati.com/2026/12/230536/",
     "headline": "म्याक्स टाइगरको ‘विन्टरको विनर्जी’ योजना सार्वजनिक, बीवाईडी कारदेखि सुनका सिक्कासम्म पुरस्कार",
     "sent_at": "2026-12-05T14:31:49.522669+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97216",
+    "headline": "दोलखा र मनाङमा ५० अर्बको डाटा सेन्टर: १२ प्रतिशत प्रतिफलको आश्वासन",
+    "sent_at": "2026-12-05T15:02:00.714734+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230539/",
+    "headline": "यूएई रोजगारीमा सिन्डिकेटको आशंका, भिसा सेन्टर खोलेर प्रतिश्रमिक २८ हजार असुल्ने तयारी",
+    "sent_at": "2026-12-05T15:02:09.541758+00:00"
   }
 ]
