@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133018",
-    "headline": "लघुवित्तको खराब कर्जा १२.९१ प्रतिशत पुग्यो, नाफा सामान्य बढ्याे",
-    "sent_at": "2026-11-29T11:02:22.623695+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/11/2067426/1633-people-have-obtained-permits-in-the-ongoing-mountain-climbing-season",
-    "headline": "जारी हिमाल आरोहण सिजनमा १६ सय ३३ ले लिए अनुमति",
-    "sent_at": "2026-11-29T11:02:26.371109+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/88820/this-is-how-trial-production-is-being-carried-out-to-restart-the-hetauda-textile-industry-which-has-been-closed-for-26-years-photos",
     "headline": "Hetauda Textile Industry Resumes Test Production After 26 Years",
     "sent_at": "2026-11-29T11:02:30.118925+00:00"
@@ -7988,5 +7978,16 @@
     "link": "https://www.setopati.com/kinmel/automobiles/404140",
     "headline": "चांगनको 'नेभो एक्स कन्सेप्ट' सार्वजनिक, के छन् विशेषता?",
     "sent_at": "2026-12-06T13:32:05.464509+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69371",
+    "headline": "Bhotekoshi floods: Families of 35 missing people declared dead to receive relief aid",
+    "sent_at": "2026-12-06T14:02:08.770338+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230733/",
+    "headline": "सबैलाई बैंकिङ कसुर लगाउने हो भने कोही पनि बच्दैनन् : मनोज ज्ञवाली [भिडियोसहित]",
+    "sent_at": "2026-12-06T14:02:09.688252+00:00"
   }
 ]
