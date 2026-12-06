@@ -1,56 +1,5 @@
 [
   {
-    "link": "https://bizkhabar.com/268237",
-    "headline": "पहिलो त्रैमासमा १५ हाइड्रोपावर कम्पनी नोक्सानमा, नोक्सानीमै भएका कम्पनीको कारोबार भने उच्च मूल्यमा हुँदै",
-    "sent_at": "2026-11-29T06:31:57.634661+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179537/",
-    "headline": "नेपाल पुनर्बिमाको पुँजी २० अर्ब पुर्‍याउँदा हिमालयन रिलाई पनि पुँजी बढाउने दबाब",
-    "sent_at": "2026-11-29T06:32:01.572609+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/170681",
-    "headline": "बैंकको सस्तो ब्याजदर : ऋणीलाई राहत, बचतकर्तालाई निराश!",
-    "sent_at": "2026-11-29T06:32:05.461677+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88760/paddy-procurement-begins-in-rapti",
-    "headline": "Government Support Price Paddy Purchase Begins in Rapti Rural Municipality",
-    "sent_at": "2026-11-29T06:32:09.117743+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/20-48-billion-from-electricity.html",
-    "headline": "Nepal earns Rs 20.48 billion from electricity exports in four months",
-    "sent_at": "2026-11-29T07:02:32.778899+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/11/221021/",
-    "headline": "प्रधानमन्त्रीको चीन भ्रमणको तयारी भइरहेको छ, मिति भने तय भएन : परराष्ट्रमन्त्री खनाल",
-    "sent_at": "2026-11-29T07:02:33.709277+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508467.html",
-    "headline": "अमेरिका नियोजित रूपमा डलर कस्दैछ कि ऋणको पासोमा अल्झिएको छ ?",
-    "sent_at": "2026-11-29T07:02:37.619728+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/11/29/796626/",
-    "headline": "दिगो पर्यटन र होटल व्यवस्थापन : अवसर, चुनौती र कार्यदिशा",
-    "sent_at": "2026-11-29T07:31:37.473591+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179559/",
-    "headline": "सम्पदा लघुवित्तको ३३ लाख कित्ता शेयर बिक्रीमा",
-    "sent_at": "2026-11-29T07:31:41.355022+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/229491/",
-    "headline": "रानी जमरा कुलरिया सिँचाइ आयोजनाको नहर विस्तार सुरु, ६ हजार हेक्टरमा सिँचाइ पुर्‍याउने लक्ष्य",
-    "sent_at": "2026-11-29T07:31:45.162993+00:00"
-  },
-  {
     "link": "https://arthadabali.com/2026/11/29/96603",
     "headline": "सीजी इलेक्ट्रोनिक्सका सामान अब शून्य प्रतिशत ब्याजदरमा ईएमआईमा किन्न पाइने",
     "sent_at": "2026-11-29T07:46:41.291931+00:00"
@@ -7982,5 +7931,59 @@
     "link": "https://bankingsamachar.com/news/180457/",
     "headline": "आईपीओ अघि कम्पनीले गरेको नाफामा बिक्री प्रबन्धकको भूमिका हुँदैनः सीईओ श्रेष्ठ",
     "sent_at": "2026-12-06T10:32:22.652439+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69366",
+    "headline": "FNCCI and Chinese Delegation Pledge to Boost Bilateral Trade and Investment",
+    "sent_at": "2026-12-06T11:02:17.775446+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/609919/the-us-economy-faces-additional-challenges-as-employment-declines",
+    "headline": "रोजगारीमा गिरावटसँगै अमेरिकी अर्थतन्त्रमा चुनौती थपियो",
+    "sent_at": "2026-12-06T11:02:21.745941+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/89771/the-us-economy-faces-additional-challenges-as-employment-declines",
+    "headline": "US Non-Farm Payrolls Decline Unexpectedly in November",
+    "sent_at": "2026-12-06T11:02:24.746194+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/06/797972/",
+    "headline": "तुइनखोलाको पहिरो नियन्त्रण गर्न काम सुरु, दैनिक पाँच घण्टा सडक बन्द",
+    "sent_at": "2026-12-06T11:02:25.729813+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/609914/skywells-new-electric-suv-receives-10000-bookings-on-the-day-it-was-launched",
+    "headline": "स्काइवेलका नयाँ विद्युतीय एसयूभी सार्वजनिक भएकै दिन १० हजार बुकिङ",
+    "sent_at": "2026-12-06T11:02:29.675871+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/89767/skywells-new-electric-suv-receives-10000-bookings-on-the-day-it-was-launched",
+    "headline": "Skywell Launches Two New Electric SUVs, Receives 10,000 Unit Intent Orders",
+    "sent_at": "2026-12-06T11:02:32.676046+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/with-the-decline-in-employment-the-challenge-to-the-u-s-economy-has-increased.html",
+    "headline": "रोजगारीमा गिरावटसँगै अमेरिकी अर्थतन्त्रमा चुनौती थपियो",
+    "sent_at": "2026-12-06T11:02:32.676075+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/medical/404119",
+    "headline": "पाँच दशक पुरानो सिँचाइ प्रणाली जीर्ण : ८० ट्युबवेल बन्द, पुनरूत्थान र विस्तार गर्न ७ अर्ब माग",
+    "sent_at": "2026-12-06T11:02:33.713662+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html",
+    "headline": "Fire at cold storage facility inflicts damage worth 50 million rupees",
+    "sent_at": "2026-12-06T11:02:36.713834+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2071585/karnali-sells-apples-worth-crores-jumla-alone-receives-rs-550-million",
+    "headline": "करोडौंका स्याउ बेच्छ कर्णाली, जुम्लामा मात्रै ५५ करोड भित्रियो",
+    "sent_at": "2026-12-06T11:02:37.685355+00:00"
   }
 ]
