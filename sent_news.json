@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://newsofnepal.com/2026/11/29/796591/",
-    "headline": "आर्थिक सुधार सरकारको कार्यक्षमतामा निर्भर",
-    "sent_at": "2026-11-29T05:32:29.402969+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/mban-elects-manish-narayan-joshi-as-new-president-2026-11-29",
-    "headline": "MBAN Elects Manish Narayan Joshi as New President",
-    "sent_at": "2026-11-29T06:02:30.462604+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/fiu-releases-strategic-analysis-report-2026-on-hundi-transactions-2026-11-29",
-    "headline": "FIU Releases Strategic Analysis Report 2026 on Hundi Transactions",
-    "sent_at": "2026-11-29T06:02:33.462785+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508457.html",
-    "headline": "४ महिनामा प्राधिकरणले भारत र बंगलादेशलाई बेच्यो साढे २० अर्बको बिजुली",
-    "sent_at": "2026-11-29T06:02:34.371999+00:00"
-  },
-  {
     "link": "https://bizmandu.com/content/20261129114252.html",
     "headline": "प्राधिकरणले चार ४ महिनामा निर्यात गर्‍यो २०.४८ अर्बको विद्युत, कात्तिकमा सबैभन्दा कम",
     "sent_at": "2026-11-29T06:02:37.372151+00:00",
@@ -7981,5 +7960,26 @@
     "link": "https://clickmandu.com/2026/12/510024.html",
     "headline": "धौवादीबाट ५१ अर्ब खर्चेर २०३२ मै स्टिल उत्पादन गर्ने लक्ष्य",
     "sent_at": "2026-12-06T09:29:57.841027+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133251",
+    "headline": "नदीनालामा पानीको बहाव घटेसँगै पूर्ण क्षमतामा चल्न छाडे जलविदुत् आयोजना, ४५६ मेगावाटको माथिल्लो तामाकोशी २०० मेगावाटमा खुम्चिदैँ",
+    "sent_at": "2026-12-06T09:46:41.875652+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/06/96876",
+    "headline": "एआईमार्फत लुम्बिनीको पर्यटनलाई विश्व बजारमा चिनाउने लक्ष्य , ५० व्यवसायीलाई तालिम",
+    "sent_at": "2026-12-06T09:46:45.612816+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509952.html",
+    "headline": "हिउँदको बिजुली संकट टार्ने ३ खर्ब ८१ अर्बको दूधकोसी, लगानीकर्तालाई १२.३ प्रतिशत प्रतिफल दिइने",
+    "sent_at": "2026-12-06T09:46:49.385849+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/609888/absconding-accused-of-rs-10-million-banking-offence-arrested-from-radhe-radhe",
+    "headline": "१ करोड रुपैयाँ बैंकिङ कसुरका फरार प्रतिवादी राधेराधेबाट पक्राउ",
+    "sent_at": "2026-12-06T09:46:52.385990+00:00",
+    "dup": true
   }
 ]
