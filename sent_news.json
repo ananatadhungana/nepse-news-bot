@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/96994",
-    "headline": "अन्तर्राष्ट्रिय बजारमा सुनको मूल्य २.४ प्रतिशत बढ्यो",
-    "sent_at": "2026-11-29T02:31:36.756190+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508297.html",
-    "headline": "झोलाबाट मोबाइल स्क्रिनमा सरेको हुण्डी: सवा खर्बको कारोबारदेखि ‘म्युल’ खातासम्म",
-    "sent_at": "2026-11-29T02:31:40.250672+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230784",
-    "headline": "बढ्यो हिमाल आरोहण दस्तुर",
-    "sent_at": "2026-11-29T02:31:44.103847+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/11/29/785340/seven-billion-rupees-investment-in-chisapani-final-preparations-for-cable-car-operation/",
-    "headline": "चिसापानीमा सात अर्बको लगानी, केबलकार सञ्चालनको अन्तिम तयारी",
-    "sent_at": "2026-11-29T02:31:47.787186+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/11/fire-breaks-out-in-the-kitchen-of-hotel-landmark-in-lakeside/",
-    "headline": "लेकसाइडस्थित होटल ल्याण्डमार्कको भान्सामा आगलागी",
-    "sent_at": "2026-11-29T02:31:50.787349+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newsofnepal.com/2026/11/28/796514/",
-    "headline": "उदयपुरमा जल पर्यटन प्रवर्धन गर्न तदर्थ समिति गठन",
-    "sent_at": "2026-11-29T02:31:51.460574+00:00"
-  },
-  {
     "link": "https://nepalkhabar.com/economy/292647-2026-11-29-2-52-52",
     "headline": "कालीमाटीमा प्याजको मूल्य किलोमा १२ रुपैयाँ घट्दा ब्रोकाउली ५५ रुपैयाँ सस्तियो",
     "sent_at": "2026-11-29T03:01:56.041388+00:00"
@@ -7981,5 +7950,35 @@
     "headline": "आईपीओको मूल्य बजारले निर्धारण गर्नुपर्छ, प्राइस डिस्कभरी पोलिसी ल्याउँदैछौंः सेबोन अध्यक्ष भट्ट",
     "sent_at": "2026-12-06T06:32:12.277045+00:00",
     "dup": true
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69353",
+    "headline": "Can Wagle’s economic reform blueprint deliver?",
+    "sent_at": "2026-12-06T07:02:04.554485+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50916/",
+    "headline": "NRB Asks Eight Banks to Take Over Rs 1.8 Billion in Loans from Troubled Karnali Development Bank",
+    "sent_at": "2026-12-06T07:02:08.300880+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/rs-4140-arba-capital-stuck-in-hydropower-ipo-rights-share-approvals-ippan-chair-dangi-2026-12-06",
+    "headline": "Rs 41.40 Arba Capital Stuck in Hydropower IPO, Rights Share Approvals: IPPAN Chair Dangi",
+    "sent_at": "2026-12-06T07:02:12.020930+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180416/",
+    "headline": "अन्तर्राष्ट्रिय मापदण्ड मात्रै हेरेर हुँदैन, नेपालको जलविद्युत् मोडल आफ्नै धरातलमा बनेको होः वरिष्ठ उपाध्यक्ष उत्तम भ्लोन लामा",
+    "sent_at": "2026-12-06T07:02:15.754302+00:00"
+  },
+  {
+    "link": "https://www.osnepal.com/detail/595015",
+    "headline": "मन्त्री श्रेष्ठको निरीक्षणपछि कालीगण्डकीमा विज्ञ टोली परिचालन",
+    "sent_at": "2026-12-06T07:02:19.469044+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230610/",
+    "headline": "ईसेवा र ईसेवा मनी ट्रान्सफरको रेमिट्यान्स अभियान सम्पन्न, १० विजेतालाई विशेष उपहार",
+    "sent_at": "2026-12-06T07:02:23.247379+00:00"
   }
 ]
