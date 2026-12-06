@@ -1,51 +1,5 @@
 [
   {
-    "link": "https://www.gorkhapatraonline.com/news/230808",
-    "headline": "उद्योगले दिए पाँच हजारलाई रोजगारी",
-    "sent_at": "2026-11-29T04:32:09.443756+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/229451/",
-    "headline": "अस्ट्रेलियामा नेपालमा जन्मिएका व्यक्तिको संख्या ११ वर्षमै पाँच गुणा, ३५ प्रतिशतले गरे औपचारिक लगानी",
-    "sent_at": "2026-11-29T04:32:13.305268+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508543",
-    "headline": "पुल र भवनको शिलान्यासपछिको प्रश्न : गोलचक्करबाट निस्किएला बूढीगण्डकी ?",
-    "sent_at": "2026-11-29T04:32:17.114551+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508395.html",
-    "headline": "बाढीले क्षति पुर्‍याए पनि मध्य कालीगण्डकी जलविद्युत आयोजना तोकिएकै समयमा सम्पन्न हुन्छ : चन्द्र ढकाल",
-    "sent_at": "2026-11-29T04:32:21.124778+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/11/29/shah-s-india-visit-delivers-little-new-on-energy-with-old-agreements-and-fresh-loan-pledge",
-    "headline": "Shah’s India visit delivers little new on energy, with old agreements and fresh loan pledge",
-    "sent_at": "2026-11-29T05:02:34.775408+00:00"
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148049",
-    "headline": "सहकारी सुधारको बाटो: बचत फिर्ता र ऐन संशोधन एकैसाथ",
-    "sent_at": "2026-11-29T05:02:38.521190+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/170684",
-    "headline": "उत्कृष्ट वित्तीय प्रतिवेदनमा दक्षिण एसियामै चम्कियो नबिल बैंक",
-    "sent_at": "2026-11-29T05:02:42.489839+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/11/gold-prices-increase-trading-at-rs-248100-today/",
-    "headline": "बढ्यो सुनको भाउ, आज २ लाख ४८ हजार १०० मा कारोबार हुँदै",
-    "sent_at": "2026-11-29T05:02:46.410776+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508415.html",
-    "headline": "२ हजार रुपैयाँले बढ्यो सुनको भाउ, मूल्य कति ?",
-    "sent_at": "2026-11-29T05:02:49.411018+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/11/229461/",
     "headline": "पुँजीबजार बिहानी अपडेट : हकप्रददेखि संस्थापक शेयर बिक्रीसम्म",
     "sent_at": "2026-11-29T05:02:50.395089+00:00"
@@ -7979,5 +7933,53 @@
     "link": "https://arthadabali.com/2026/12/06/96866",
     "headline": "सिक्टाको पानी खेतखेतमा पुग्दै , बाह्रै महिना खेती गर्न सहज हुने विश्वास",
     "sent_at": "2026-12-06T08:02:21.381759+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293183-2026-12-6-8-9-15",
+    "headline": "उखुको मूल्य प्रतिक्विन्टल १०२५ कायम गर्न सरकारसँग किसानको माग, नत्र सडक आन्दोलनको चेतावनी",
+    "sent_at": "2026-12-06T08:31:53.756261+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97243",
+    "headline": "लगानी सम्मेलनमा २५ देशका लगानीकर्ता आउने, यी हुन् शोकेस गरिने परियोजना",
+    "sent_at": "2026-12-06T08:31:57.702314+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231698",
+    "headline": "उखुको मूल्य एक हजार २५ रुपियाँ बनाउन माग, किसान आान्दोलित",
+    "sent_at": "2026-12-06T08:32:00.702509+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231696",
+    "headline": "लिमीको ताक्चीमा हिमाली शहर स्थापनाको प्रारम्भिक अध्ययन सम्पन्न",
+    "sent_at": "2026-12-06T08:32:01.504784+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html",
+    "headline": "Technical study conducted in flood-affected areas of Dhaulagiri",
+    "sent_at": "2026-12-06T08:32:04.504985+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230624/",
+    "headline": "एक करोडको चेक अनादर मुद्दामा फरार पक्राउ",
+    "sent_at": "2026-12-06T08:32:05.454553+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261206133544.html",
+    "headline": "बैंकिङ कसुरमा फरार बस्नेत पक्राउ, सुनाइएको थियो करोड बिगो र ६ महिना कैदको फैसला",
+    "sent_at": "2026-12-06T08:32:08.454743+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180410/",
+    "headline": "आईपीओबाट उठेको पैसा निर्धारित परियोजनामै खर्च भए नभएको निगरानी गर्दैछौं: उपकार्यकारी निर्देशक गिरी",
+    "sent_at": "2026-12-06T08:32:09.444053+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/510211.html",
+    "headline": "पूर्वाधार लगानी र सीप विकासमा जोड दिँदै परिसंघ, १०० अर्ब डलरको अर्थतन्त्र लक्ष्य",
+    "sent_at": "2026-12-06T08:32:13.431191+00:00"
   }
 ]
