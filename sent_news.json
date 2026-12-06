@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/apple-sales-generate-over-rs-80-million-in-humla-19-20.html",
-    "headline": "Apple sales generate over Rs 80 million in Humla",
-    "sent_at": "2026-11-28T05:02:18.360796+00:00",
-    "dup": true
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/230690",
     "headline": "विद्युत् खपत बढाउन वितरण केन्द्र प्रमुखलाई ऊर्जामन्त्रीको निर्देशन",
     "sent_at": "2026-11-28T05:02:19.285337+00:00"
@@ -7979,5 +7973,10 @@
     "link": "https://risingnepaldaily.com/news/89421",
     "headline": "Real estate deals up 38% in Q1",
     "sent_at": "2026-12-06T00:46:20.152652+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/money/2026/12/06/scammers-pose-as-bank-officials-in-video-calls-to-steal-money",
+    "headline": "Scammers pose as bank officials in video calls to steal money",
+    "sent_at": "2026-12-06T01:01:55.758740+00:00"
   }
 ]
