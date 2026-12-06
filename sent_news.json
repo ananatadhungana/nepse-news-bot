@@ -1,49 +1,5 @@
 [
   {
-    "link": "https://arthadabali.com/2026/11/29/96603",
-    "headline": "सीजी इलेक्ट्रोनिक्सका सामान अब शून्य प्रतिशत ब्याजदरमा ईएमआईमा किन्न पाइने",
-    "sent_at": "2026-11-29T07:46:41.291931+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/11/229497/",
-    "headline": "इसेवाबाटै सन नेपाल लाइफको बीमा खरिद गर्न सकिने, ७६० रुपैयाँदेखि बीमाशुल्क",
-    "sent_at": "2026-11-29T07:46:45.152915+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/11/29/projects-stalled-delays-persist-as-local-officials-fear-anti-graft-investigations",
-    "headline": "Projects stalled, delays persist as local officials fear anti-graft investigations",
-    "sent_at": "2026-11-29T08:02:44.623162+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133020",
-    "headline": "नेपाल राष्ट्र बैंकले ल्याउँदै ५ रुपैयाँका १५ करोड नयाँ सिक्का",
-    "sent_at": "2026-11-29T08:02:47.623361+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/88794/construction-of-talchowk-begnas-road-not-completed-despite-four-extensions",
-    "headline": "Pokhara Road Construction Delayed by Four Years",
-    "sent_at": "2026-11-29T08:02:47.623392+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/170700",
-    "headline": "चलनचल्तीका लागि ७५ करोड रुपैयाँ बराबरका पाँच रुपैयाँका सिक्का खरिद गर्दै राष्ट्र बैंक",
-    "sent_at": "2026-11-29T08:02:47.623400+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89160",
-    "headline": "Goal of achieving cent per cent electrification in Gandaki",
-    "sent_at": "2026-11-29T08:02:47.623406+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508487.html",
-    "headline": "भारतले दिने १ खर्ब ८४ अर्ब ऋणका लागि प्रसारणलाइन र सबस्टेसन प्राथमिकतामा",
-    "sent_at": "2026-11-29T08:02:48.127888+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/11/229522/",
     "headline": "व्यक्तिगत श्रम स्वीकृतिमा कामदार विदेश पठाउने म्यानपावरलाई कारबाही गरिने",
     "sent_at": "2026-11-29T08:32:02.897620+00:00"
@@ -7985,5 +7941,49 @@
     "link": "https://www.onlinekhabar.com/2026/12/2071585/karnali-sells-apples-worth-crores-jumla-alone-receives-rs-550-million",
     "headline": "करोडौंका स्याउ बेच्छ कर्णाली, जुम्लामा मात्रै ५५ करोड भित्रियो",
     "sent_at": "2026-12-06T11:02:37.685355+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230673/",
+    "headline": "यि हुन् सेबोनको आईपीओ पाइपलाइनमा रहेका ५ ठूला कम्पनी, सिमेन्ट र स्टिल उद्योग अगाडि",
+    "sent_at": "2026-12-06T11:31:45.854799+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/510243.html",
+    "headline": "खानी तथा खनिज पदार्थ विधेयकमाथि दैलेखको ग्यास अन्वेषणस्थलमै पुगेर संसदीय समितिको छलफल",
+    "sent_at": "2026-12-06T11:31:46.367174+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230671/",
+    "headline": "नेपालमा साइबर सुरक्षा सेवा विस्तार गर्न वान कभर र सोनिकवालबीच रणनीतिक साझेदारी",
+    "sent_at": "2026-12-06T11:31:50.147056+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231717",
+    "headline": "काभ्रेपलाञ्चोकको डाडाँपारी क्षेत्र कफीको हब बन्दै",
+    "sent_at": "2026-12-06T11:31:53.915672+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261206165525.html",
+    "headline": "चीनभित्रको कर विवादको असर नेपालमा, कोरला नाकाबाट ४ दिनदेखि आयात ठप्प",
+    "sent_at": "2026-12-06T11:31:57.758819+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180486/",
+    "headline": "हल्लाका भरमा होइन, कम्पनीको अवस्था अध्ययन गरेर आईपीओमा लगानी गर्नुपर्छः अध्यक्ष भट्ट",
+    "sent_at": "2026-12-06T11:32:00.758976+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89449",
+    "headline": "NIS 2026: Govt. to propose projects worth 25 billion USD",
+    "sent_at": "2026-12-06T11:32:00.759004+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/absconding-cheque-dishonour-case-convict-arrested.html",
+    "headline": "Absconding cheque dishonour case convict arrested",
+    "sent_at": "2026-12-06T11:32:00.759009+00:00",
+    "dup": true
   }
 ]
