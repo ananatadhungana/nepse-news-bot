@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230873",
-    "headline": "‘सहकारी अबको बाटो’ पुस्तक लोकार्पण",
-    "sent_at": "2026-11-29T12:02:31.344420+00:00"
-  },
-  {
     "link": "https://nepalpress.com/2026/11/29/785532/demand-for-land-rights-concessional-loans-and-priority-in-agricultural-policies-for-women-farmers/",
     "headline": "महिला किसानलाई भूमि अधिकार, सहुलियतपूर्ण ऋण र कृषि नीतिमा प्राथमिकता दिन माग",
     "sent_at": "2026-11-29T12:02:35.217745+00:00"
@@ -7988,5 +7983,11 @@
     "link": "https://www.ratopati.com/story/609972/after-the-flood-washed-away-the-lift-irrigation-structure",
     "headline": "बाढीले ‘लिफ्ट’ सिँचाइको संरचना बगाएपछि...",
     "sent_at": "2026-12-06T18:31:52.227440+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89458",
+    "headline": "Investors ready to sign LoI for infra projects",
+    "sent_at": "2026-12-06T23:46:19.098116+00:00",
+    "dup": true
   }
 ]
