@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/230909",
-    "headline": "बुढीगण्डकी बाढीपछि पुनर्वास र पुनर्निर्माणमा चुनौती",
-    "sent_at": "2026-11-30T01:02:04.641434+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/230908",
-    "headline": "भोटेकोशीमै बग्यो चाडपर्वको खुसी",
-    "sent_at": "2026-11-30T01:02:08.419067+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment",
-    "headline": "Britain’s ambassador on festivals, floods and foreign investment",
-    "sent_at": "2026-11-30T01:31:55.039688+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88860/project-showcase-opportunity-at-nepal-infrastructure-summit-2026",
-    "headline": "Nepal Infrastructure Summit 2026 to Showcase Public-Private Projects",
-    "sent_at": "2026-11-30T01:31:58.762420+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/88859/the-500-million-dollar-budhi-gandaki-project-was-launched-with-a-budget-of-15-billion",
-    "headline": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
-    "sent_at": "2026-11-30T01:32:01.762594+00:00",
-    "dup": true
-  },
-  {
     "link": "https://myrepublica.nagariknetwork.com/news/nepals-new-air-route-will-be-judged-at-the-runway-35-98.html",
     "headline": "Nepal’s New Air Route Will Be Judged at the Runway",
     "sent_at": "2026-11-30T01:32:02.670670+00:00"
@@ -7989,5 +7963,30 @@
     "link": "https://risingnepaldaily.com/news/89477",
     "headline": "Agricultural imports outpace total exports",
     "sent_at": "2026-12-07T04:32:08.336935+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610034/anjan-shresthas-arrogance-has-lost-a-20-year-legacy-of-the-private-sector-the-federations-representation-from-the-securities-and-exchange-board-of-nepal-has-been-revoked",
+    "headline": "अञ्जन श्रेष्ठको अहमताले गुम्यो निजी क्षेत्रको २० वर्षे विरासत, धितोपत्र बोर्डबाट महासंघको प्रतिनिधित्व खारेज",
+    "sent_at": "2026-12-07T05:02:10.360882+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509982.html",
+    "headline": "कोहलपुर-सुर्खेत जोड्न ४ लेनको एस्प्रेसवे बनाइने, कर्णाली पुग्ने सडकमा ६७ अर्ब लगानीको खोजी",
+    "sent_at": "2026-12-07T05:02:14.226401+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68150",
+    "headline": "अनलाइन ठगी रोक्न प्रहरी र बैंक एउटै छानामुनि",
+    "sent_at": "2026-12-07T05:02:18.306012+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/509968.html",
+    "headline": "पूर्वी नेपालको ऊर्जा संकट टार्ने २ खर्बको तमोर आयोजना बनाउन लगानीकर्ता खोज्दै सरकार",
+    "sent_at": "2026-12-07T05:02:22.150200+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/nepal-airlines-leadership-crisis.html",
+    "headline": "Nepal Airlines’ leadership crisis takes another turn with new ordinance",
+    "sent_at": "2026-12-07T05:02:26.037048+00:00"
   }
 ]
