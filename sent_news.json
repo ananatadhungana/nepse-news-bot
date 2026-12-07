@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/97016",
-    "headline": "आयात घटाउने कि राजस्व जोगाउने? विरोधाभासपूर्ण अवस्थामा सरकार",
-    "sent_at": "2026-11-29T13:46:38.044909+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/152272/",
-    "headline": "किसान र घर गुमाएकाहरु राहत र पुनःस्थापनाको प्रतीक्षामा, कृषिमा राहत भने शुन्य",
-    "sent_at": "2026-11-29T13:46:41.952149+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/11/29/96621",
-    "headline": "‘कर प्रणाली जटिल बन्दै गएको छ'",
-    "sent_at": "2026-11-29T13:46:44.952309+00:00",
-    "dup": true
-  },
-  {
     "link": "https://myrepublica.nagariknetwork.com/news/chobhar-substation-begins-operation-set-to-strengthen-kathmandu-valleys-pow-22-13.html",
     "headline": "Chobhar substation begins operation, set to strengthen Kathmandu Valley’s power supply",
     "sent_at": "2026-11-29T13:46:44.952340+00:00",
@@ -7989,5 +7973,21 @@
     "link": "https://gorkhapatraonline.com/news/231763",
     "headline": "निरीक्षकलाई तत्काल जरिबानाको अधिकार",
     "sent_at": "2026-12-07T01:32:11.059415+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/editorial/2026/12/07/build-a-robust-ev-infrastructure-that-supports-nepal-s-green-mobility-goals",
+    "headline": "Build a robust EV infrastructure that supports Nepal’s green mobility goals",
+    "sent_at": "2026-12-07T02:01:59.843633+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/07/96884",
+    "headline": "अमेरिकी डलर, कतारी रियालदेखि कुवेती दिनारसम्मको भाउ कति छ आज ?",
+    "sent_at": "2026-12-07T02:02:02.844142+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/problem-again-with-e-service-customer-frustrated-it-worked-again-service-didnt-work.html",
+    "headline": "इसेवामा पुनः समस्या, ग्राहक हैरान, ‘फेरि पनि इ चल्यो, सेवा चलेन’",
+    "sent_at": "2026-12-07T02:02:03.368387+00:00"
   }
 ]
