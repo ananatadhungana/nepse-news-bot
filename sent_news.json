@@ -1,47 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133046",
-    "headline": "प्रि ओपन सेसन अपडेटः साढे २ अंक बढ्यो नेप्से",
-    "sent_at": "2026-11-30T05:32:37.743493+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508633",
-    "headline": "बैंकिङ प्रणालीबाट ३० अर्ब निक्षेप संकलन गर्दै राष्ट्र बैंक",
-    "sent_at": "2026-11-30T05:32:41.508627+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/11/508648.html",
-    "headline": "८ बैंकका सीईओ र अध्यक्षसँग छलफल गर्दै राष्ट्र बैंक",
-    "sent_at": "2026-11-30T05:32:45.272818+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/central-bank-to-absorb-30-billion-from-bfis-today-interest-and-amount-to-be-returned-after-60-days-2026-11-30",
-    "headline": "Central Bank to Absorb 30 Billion from BFI's Today; Interest and Amount to be Returned After 60 Days",
-    "sent_at": "2026-11-30T06:02:19.513394+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133052",
-    "headline": "पाँच वर्षमा दूरसञ्चार क्षेत्रबाट सरकारको आम्दानी २ अर्ब १० करोडले घट्यो",
-    "sent_at": "2026-11-30T06:02:23.352616+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97039",
-    "headline": "दूरसञ्चार क्षेत्रबाट सरकारको आम्दानी २ अर्ब १० करोड घट्यो",
-    "sent_at": "2026-11-30T06:02:26.352753+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508636",
-    "headline": "बिलिङ र ट्रान्समिसन नेटवर्कमा समस्या आउँदा टेलिकमको सेवा १६ मिनेट अवरुद्ध",
-    "sent_at": "2026-11-30T06:02:27.149082+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261130113807.html",
-    "headline": "सुनको मूल्य तोलामा एक हजारले बढोत्तरी, चाँदीको भाउ पनि ३५ रुपैयाँ महँगियो",
-    "sent_at": "2026-11-30T06:02:30.149230+00:00",
-    "dup": true
-  },
-  {
     "link": "https://english.onlinekhabar.com/gold-price-rises-for-fifth-day.html",
     "headline": "Gold price rises for fifth consecutive day, up Rs 7,700 per tola",
     "sent_at": "2026-11-30T06:02:30.149255+00:00",
@@ -7986,5 +7944,47 @@
     "link": "https://www.ratopati.com/story/610070/economic-prosperity-is-not-possible-through-governments-sole-efforts-president-poudel",
     "headline": "सरकारको एकल प्रयासबाट आर्थिक समृद्धि सम्भव छैन : राष्ट्रपति पौडेल",
     "sent_at": "2026-12-07T08:02:47.118142+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/money/2026/12/07/himalaya-airlines-to-launch-direct-flights-between-kathmandu-and-sharjah",
+    "headline": "Himalaya Airlines to launch direct flights between Kathmandu and Sharjah",
+    "sent_at": "2026-12-07T08:20:50.829311+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/economic-prosperity-not-possible.html",
+    "headline": "Economic prosperity not possible through government’s sole efforts: President Paudel",
+    "sent_at": "2026-12-07T08:20:54.382669+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610072/malaysia-labor-ministers-stance-on-rejecting-syndicates-despite-job-closures",
+    "headline": "मलेसिया रोजगारी बन्द भए पनि सिन्डिकेट अस्वीकार गर्ने श्रममन्त्रीको अडान",
+    "sent_at": "2026-12-07T08:20:58.200125+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/230879/",
+    "headline": "हिमालय एयरलाइन्सले काठमाडौं शारजाह सिधा उडान गर्दै, सातामा दुई उडान हुने",
+    "sent_at": "2026-12-07T08:21:01.200308+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/89867/economic-prosperity-is-not-possible-through-governments-sole-efforts-president-poudel",
+    "headline": "President Paudel Emphasizes Collaboration for Economic Prosperity",
+    "sent_at": "2026-12-07T08:21:01.200337+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/610069/lack-of-skilled-manpower-in-the-country-forced-to-bring-in-workers-from-india-china-and-bangladesh",
+    "headline": "स्वदेशमै दक्ष जनशक्ति अभाव, भारत, चीन र बङ्गलादेशबाट कामदार ल्याउनुपर्ने बाध्यता",
+    "sent_at": "2026-12-07T08:21:01.967837+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/89866/lack-of-skilled-manpower-in-the-country-forced-to-bring-in-workers-from-india-china-and-bangladesh",
+    "headline": "Entrepreneurs Complain About Lack of Skilled Workforce, Suggesting Need for Industry-Specific Training",
+    "sent_at": "2026-12-07T08:21:05.843483+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610066/makawanpur-farmers-surround-administration-demanding-milk-price-hike",
+    "headline": "दूधको मूल्यवृद्धिको माग गर्दै मकवानपुरका किसानद्वारा प्रशासन घेराउ",
+    "sent_at": "2026-12-07T08:21:09.550752+00:00"
   }
 ]
