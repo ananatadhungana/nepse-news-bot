@@ -1,126 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/economy/292796-2026-12-1-4-15-2",
-    "headline": "ढोरपाटनबाट ११ किमि टाढा निशेलढोरमा कहिले पुग्ला बिजुली?",
-    "sent_at": "2026-12-01T04:31:51.995531+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007850",
-    "headline": "छुट र अफरको लोभमा कति सजिलै पर्छन् नेपाली ? बैंकको प्रयोगले देखायो डिजिटल ठगीको यस्तो तथ्य",
-    "sent_at": "2026-12-01T04:31:51.995555+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/89011/governments-25-point-economic-package-is-only-cosmetic-reforms-will-not-solve-structural-crisis-bhattarai",
-    "headline": "Former PM Bhattarai Comments on Government's Economic Package",
-    "sent_at": "2026-12-01T04:31:51.995559+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/01/796619/",
-    "headline": "जलवायु परिवर्तनको चपेटामा हिमाल र पदमार्ग : जोखिममा पर्यटन अर्थतन्त्र, कस्तो होला भविष्य ?",
-    "sent_at": "2026-12-01T04:31:52.952443+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/government-cuts-vat-on-electricity-consumption-waives-tax-up-to-150-units-2026-12-01",
-    "headline": "Government Cuts VAT on Electricity Consumption, Waives Tax Up to 150 Units",
-    "sent_at": "2026-12-01T05:02:04.909130+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/ushec-to-invest-rs-20-crore-in-100-mw-super-trishuli-hydropower-project-2026-12-01",
-    "headline": "USHEC to Invest Rs. 20 Crore in 100 MW Super Trishuli Hydropower Project",
-    "sent_at": "2026-12-01T05:02:05.675160+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261201104518.html",
-    "headline": "एलपी ग्यास लोडिङमा नयाँ रेकर्ड, नेपाल ल्याउन सोमबार एकै दिन २०० बुलेट लोड",
-    "sent_at": "2026-12-01T05:02:09.378822+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/01/796405/",
-    "headline": "जलवायु वित्तमा नेपाल : आशा र अपेक्षा",
-    "sent_at": "2026-12-01T05:02:13.073075+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/229717/",
-    "headline": "मुक्तिनाथ विकास बैंकबाट आधार दरमै बीवाईडी गाडी किन्न कर्जा पाइने, ६० प्रतिशतसम्म फाइनान्सिङ",
-    "sent_at": "2026-12-01T05:02:16.782464+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/01/796740/",
-    "headline": "सीमापार बाढीको जोखिम : नेपाल–चीन–भारतबीच सहकार्य र सूचना आदानप्रदान अपरिहार्य",
-    "sent_at": "2026-12-01T05:02:20.467003+00:00"
-  },
-  {
-    "link": "https://techpana.com/articles/musk-ai-internet-destruction/",
-    "headline": "बैंक खाता सुरक्षित राख्ने इन्क्रिप्सन प्रणाली तोडिएको हल्ला, एआईले इन्टरनेट ध्वस्त पार्न सक्ने मस्कको आशंका",
-    "sent_at": "2026-12-01T05:02:24.194085+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292802-2026-12-1-5-3-13",
-    "headline": "४ दिनमा ७७ सय बढेको सुनको मूल्यमा आज फेरि उच्च गिरावट",
-    "sent_at": "2026-12-01T05:32:02.991917+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/gold-price-falls-by-5100-per-tola-silver-by-90-2026-12-01",
-    "headline": "Gold Price Falls by 5100 Per Tola; Silver by 90",
-    "sent_at": "2026-12-01T05:32:02.991936+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/nrb-warns-public-against-online-betting-gambling-and-financial-fraud-risks-2026-12-01",
-    "headline": "NRB Warns Public Against Online Betting, Gambling and Financial Fraud Risks",
-    "sent_at": "2026-12-01T05:32:03.818137+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/229521/",
-    "headline": "रेमिट्यान्स एजेन्टदेखि डिजिटल वालेटसम्म हुन्डीको जोखिम, रिपोर्टिङ प्रणालीमाथि प्रश्न ?",
-    "sent_at": "2026-12-01T05:32:07.646643+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/221149/",
-    "headline": "टालटुले सुधारले अर्थतन्त्रको संकट टर्दैन, आमूल परिवर्तन चाहिन्छ : बाबुराम भट्टराई",
-    "sent_at": "2026-12-01T05:32:11.178056+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/312804",
-    "headline": "तोलमा ५१०० ले घट्यो सुन",
-    "sent_at": "2026-12-01T05:32:14.178215+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261201110642.html",
-    "headline": "सुनको भाउ प्रति तोला ५१०० रुपैयाँ सस्तियो, चाँदीको मूल्यमा पनि २.७७% ले गिरावट",
-    "sent_at": "2026-12-01T05:32:14.178241+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261201110022.html",
-    "headline": "अप्पर सोलु हाइड्रो इलेक्ट्रिक कम्पनीले सुपर त्रिशूली जलविद्युत आयोजनामा २० करोड लगानी गर्ने",
-    "sent_at": "2026-12-01T05:32:14.178248+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2068440/gold-falls-again-down-5100-rupees-in-a-single-day",
-    "headline": "फेरि ओर्लियो सुन, एकैदिन ५ हजार १ सय घट्यो",
-    "sent_at": "2026-12-01T05:32:14.178254+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/gold-price-drops-by-5100-per-tola/",
-    "headline": "सुनको मूल्य प्रतितोला ५१०० ले घट्यो",
-    "sent_at": "2026-12-01T05:32:14.178259+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/inflation-exceeds-central-banks-forecast-94-26.html",
-    "headline": "Inflation exceeds central bank's forecast",
-    "sent_at": "2026-12-01T05:32:14.906736+00:00"
-  },
-  {
     "link": "https://rajdhanidaily.com/id/152356/",
     "headline": "सुन तोलामा पाँच हजार १०० रुपैयाँले घट्यो, चाँदीको मूल्यमा पनि गिरावट",
     "sent_at": "2026-12-01T05:32:17.906896+00:00",
@@ -7957,5 +7836,131 @@
     "link": "https://www.setopati.com/politics/404282",
     "headline": "पूर्वाधार सम्मेलनअघि २८ ऐन संशोधन र तीन नयाँ कानुन ल्याउन ११ अध्यादेश",
     "sent_at": "2026-12-08T10:03:15.340911+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69425",
+    "headline": "Indonesian Ambassador Listyowati and Minister Sah discuss trade, investment cooperation",
+    "sent_at": "2026-12-08T10:32:26.377050+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newbusinessage.com/story/50940/",
+    "headline": "NEPSE Edges Up 1.91 Points After Three-Day Decline",
+    "sent_at": "2026-12-08T10:32:26.377071+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133346",
+    "headline": "राष्ट्रपति पौडेल र प्रधानमन्त्री शाहबीचको ‘इगो’को लडाई उत्कर्षमा, मध्यस्थता गर्न खोज्दै लामिछाने, राष्ट्रपतिले पूर्वाधार सम्मेलनसम्वन्धि अध्यादेश जारी नगरे के हुन्छ ?",
+    "sent_at": "2026-12-08T10:32:26.377075+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509458",
+    "headline": "हदबन्दी छुटको जग्गाका लागि यसपटक अन्तिम अवसर, ६ महिनाभित्रै स्वीकृति नलिए जग्गा जफत",
+    "sent_at": "2026-12-08T10:32:27.324815+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231961",
+    "headline": "लगानी आकर्षित गर्न ११ अध्यादेशमार्फत ३१ कानुन संशोधन गरिँदै: कानुन मन्त्री गौतम",
+    "sent_at": "2026-12-08T10:32:30.324978+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://himalpress.com/2026/12/why-bypass-parliament-to-amend-31-laws-in-the-name-of-investment/",
+    "headline": "लगानीका नाममा ३१ कानुन संशोधन, संसद्लाई किन बाइपास?",
+    "sent_at": "2026-12-08T10:32:30.325010+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231115/",
+    "headline": "नेपाल र इटालीबीच व्यापार तथा लगानी विस्तारमा जोड, महावाणिज्यदूतको स्वागत",
+    "sent_at": "2026-12-08T10:32:31.219178+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261208160237.html",
+    "headline": "नेपाटप समूह पनि हस्पिटालिटीमा, बालाजुमा दुई रोपनी जग्गामा तयार भयो चार तारे होटल",
+    "sent_at": "2026-12-08T10:32:35.156214+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171103",
+    "headline": "बैंक खाताबाटै हुन्डीको कारोबार, सीमावर्ती क्षेत्रमा उच्च जोखिम",
+    "sent_at": "2026-12-08T10:32:38.156393+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/08/788431/we-are-bringing-11-ordinances-to-provide-legal-certainty-not-assurance-to-investors/",
+    "headline": "‘लगानीकर्तालाई आश्वासन होइन, कानुनी सुनिश्चितता दिन ११ अध्यादेश ल्याउँदैछौँ’",
+    "sent_at": "2026-12-08T10:32:38.156448+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/on-tuesday-the-nepse-index-rose-by-1-91-points-with-the-market-at-2598-08.html",
+    "headline": "मंगलबार १.९१ अंकले बढ्यो नेप्से परिसूचक, बजार २५९८.०८ बिन्दुमा",
+    "sent_at": "2026-12-08T10:32:38.156452+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/90040/ppa-up-to-10-mw-open-25-private-companies-receive-letters-of-intent",
+    "headline": "Energy Ministry Facilitates Power Purchase Agreements and Trading",
+    "sent_at": "2026-12-08T10:32:38.156456+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313211",
+    "headline": "सरकारले थप ११ वटा अध्यादेश ल्याउँदै, यस्तो छ कारण",
+    "sent_at": "2026-12-08T10:32:38.156461+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231956",
+    "headline": "पालिकाबाटै करदाता सेवा सञ्चालन गरिने",
+    "sent_at": "2026-12-08T10:32:38.156464+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148310",
+    "headline": "एक्सप्लोर अर्थ मुभर्सद्वारा नेपालमा स्टोनएक्स टोटल स्टेसन तथा जीएनएसएस प्रविधि भित्र्याइयो",
+    "sent_at": "2026-12-08T10:32:38.156468+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261208152232.html",
+    "headline": "सेयर बजारमा १४७ कम्पनीको मूल्य बढ्यो, लगानीकर्ताको आकर्षण फाइनान्समा",
+    "sent_at": "2026-12-08T10:32:41.106700+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180678/",
+    "headline": "नेप्सेमा झिनो अंकको वृद्धि, कारोबार रकम ३ अर्बमा झर्यो",
+    "sent_at": "2026-12-08T10:32:44.107005+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261208152004.html",
+    "headline": "लगानी प्रवर्धन गर्न सरकारको ठूलो पोलिसी डिपार्चर, विकास आयोजनामा कतैबाट अवरोध हुन नदिइने",
+    "sent_at": "2026-12-08T10:32:44.107036+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/229525/",
+    "headline": "सीमावर्ती बैंकमा हुन्डीको जोखिम उच्च, ग्राहक पहिचान र कारोबार निगरानी प्रभावकारी बनाउन सुझाव",
+    "sent_at": "2026-12-08T10:32:44.107040+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180676/",
+    "headline": "तीन महिनामा ५५ खर्ब ९५ अर्ब रुपैयाँ तरलता प्रशोचन",
+    "sent_at": "2026-12-08T10:32:45.030313+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2072968/stock-market-attraction-in-finance-trading-down",
+    "headline": "सेयर बजार : फाइनान्समा आकर्षण, घट्यो कारोबार",
+    "sent_at": "2026-12-08T10:32:48.030533+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261208144747.html",
+    "headline": "सोमबार ब्रोकरबाट १७ करोड ऋण लिएर ८८ कम्पनीको सेयर कारोबार, कुनको कति भयो खरिद?",
+    "sent_at": "2026-12-08T10:32:48.942710+00:00"
   }
 ]
