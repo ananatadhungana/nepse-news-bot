@@ -1,43 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/economy/292815-2026-12-1-7-57-2",
-    "headline": "बिजुलीको भ्याटमा अर्थ र ऊर्जामन्त्रीको त्यो शक्ति संघर्ष : जसका कारण पछि हट्न बाध्य भए स्वर्णिम",
-    "sent_at": "2026-12-01T08:02:25.417514+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133106",
-    "headline": "हवाई भाडा महँगिएपछि रेसुङ्गा विमानस्थलमा यात्रु अभाव",
-    "sent_at": "2026-12-01T08:02:25.417532+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179768/",
-    "headline": "हवाई भाडा वृद्धिले रेसुङ्गा विमानस्थलमा यात्रु पाउनै समस्या",
-    "sent_at": "2026-12-01T08:02:25.417536+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261201133618.html",
-    "headline": "उद्योग संचालन गर्न तम्सिएको सरकारलाई रामेश्वर खनालले भने- समयको दुरुपयोग नगरौं",
-    "sent_at": "2026-12-01T08:02:26.174967+00:00"
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/mustang-produces-one-billion-21-million-apples-this-year.html",
-    "headline": "मुस्ताङमा यस वर्ष एक अर्ब २१ करोड स्याउ उत्पादन",
-    "sent_at": "2026-12-01T08:02:29.907375+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2068564/the-then-igp-karki-should-have-been-dismissed-making-him-an-advisor-was-a-mistake-mp-chaudhary",
-    "headline": "तत्कालीन आईजीपी कार्कीलाई बर्खास्त गर्नुपर्थ्यो, सल्लाहकार बनाउनु गल्ती भयो : सांसद चौधरी",
-    "sent_at": "2026-12-01T08:02:33.641792+00:00"
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148113",
-    "headline": "पहिलो चौमासिकमा ३१.७७ प्रतिशतले बढ्यो वैदेशिक व्यापार",
-    "sent_at": "2026-12-01T08:02:37.177937+00:00"
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/231100",
     "headline": "राज्यको लगानीमा  निर्माण भएका संरचना प्रयोगविहीन",
     "sent_at": "2026-12-01T08:02:40.910939+00:00"
@@ -7959,5 +7921,41 @@
     "link": "http://english.ratopati.com/story/90064/the-president-issued-five-ordinances",
     "headline": "President Issues Five Ordinances on Cabinet Recommendation",
     "sent_at": "2026-12-08T13:04:48.580297+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/politics/293378-2026-12-8-12-51-45",
+    "headline": "इन्डोनेसियाका राजदूत र पर्यटनमन्त्री पौडेलबीच भेटवार्ता, हवाई सेवा सम्झौता र पर्यटन प्रवर्द्धनमा जोड",
+    "sent_at": "2026-12-08T13:33:41.027045+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/health/2026/12/08/nepal-s-bid-to-collect-taxes-on-old-supplies-sparks-row-with-foreign-drugmakers",
+    "headline": "Nepal’s bid to collect taxes on old supplies sparks row with foreign drugmakers",
+    "sent_at": "2026-12-08T13:33:44.894261+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97317",
+    "headline": "खराब कर्जा र गैरबैंकिङ सम्पत्ति व्यवस्थापन गर्न मिक्स मोडेलको कम्पनी प्रस्ताव",
+    "sent_at": "2026-12-08T13:33:48.585794+00:00"
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/08/nrb-to-issue-debenture-worth-30-billion-rupees/",
+    "headline": "NRB to issue debenture worth 30 billion rupees",
+    "sent_at": "2026-12-08T13:33:52.277363+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/152826/",
+    "headline": "नेपाल–श्रीलंका व्यापार विस्तारका लागि एक्स्पो महत्वपूर्ण अवसर : राजेश काजी श्रेष्ठ",
+    "sent_at": "2026-12-08T13:33:55.980470+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/08/96967",
+    "headline": "सिबिफिनले भन्यो सरकारको २५ बुँदे आर्थिक सुधार कार्यक्रमलाई सकारात्मक, बैंकिङ क्षेत्रसँग परामर्श गर्न आग्रह",
+    "sent_at": "2026-12-08T13:33:58.980657+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://khabarhub.com/2026/08/1056049/",
+    "headline": "अर्थ समाचार : दूधको मूल्य बढाउन माग गर्दै चक्काजाम, चिया-कफी ऐन संशोधन हुँदै, नेप्से बढ्यो र जापानमा ज्याला वृद्धि",
+    "sent_at": "2026-12-08T13:33:59.850363+00:00"
   }
 ]
