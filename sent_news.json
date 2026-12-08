@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/170733",
-    "headline": "बैंकिङ क्षेत्रका चुनौतीमाथि राष्ट्र बैंकको चासो, सञ्चालकहरूसँग गर्‍यो छलफल",
-    "sent_at": "2026-11-30T13:03:52.038073+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bankingkhabar.com/archives/170723",
     "headline": "बैंकमा पैसा छ, व्यवसायीसँग योजना छ; तर धितो नहुँदा कर्जा पहुँचमै अवरोध",
     "sent_at": "2026-11-30T13:03:52.836837+00:00"
@@ -7990,6 +7984,12 @@
     "link": "https://gorkhapatraonline.com/news/231876",
     "headline": "लगानी भित्र्याउन बृहत् कानुनी सुधार",
     "sent_at": "2026-12-08T00:31:46.996409+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/231882",
+    "headline": "दस मेगावाटसम्म पिपिए हुने",
+    "sent_at": "2026-12-08T01:02:01.878152+00:00",
     "dup": true
   }
 ]
