@@ -1,49 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/229880/",
-    "headline": "सडक निर्माण अलपत्र पार्ने दुई कम्पनीबाट ७२ करोड ५४ लाख असुल गरिँदै",
-    "sent_at": "2026-12-02T04:31:48.335564+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/warren-buffett-investment-patience.html",
-    "headline": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-    "sent_at": "2026-12-02T04:31:51.995062+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261202100016.html",
-    "headline": "कृषि अनुदानको प्रलोभनमा पारेर ५ करोड ८० लाख रुपैयाँ ठगी, आरोपित चार जना पक्राउ",
-    "sent_at": "2026-12-02T04:31:55.652009+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/reliance-spinning-mills-to-increase-production-capacity-by-3409-metric-tonnes-per-day-2026-12-02",
-    "headline": "Reliance Spinning Mills to Increase Production Capacity by 34.09 Metric Tonnes per Day",
-    "sent_at": "2026-12-02T05:01:54.748344+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133125",
-    "headline": "वारेन बफेटबाट लगानीकर्ताले सिक्नु पर्ने सूत्रहरु",
-    "sent_at": "2026-12-02T05:01:54.748362+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/229889/",
-    "headline": "पुँजीबजार बिहानी अपडेट : लाभांश घोषणादेखि सुरक्षित गर्ने अन्तिम दिनसम्म",
-    "sent_at": "2026-12-02T05:01:55.528239+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/509323.html",
-    "headline": "लिने होइन बिनाधितो २० लाखसम्म स्टार्टअप कर्जा ? खुल्यो आवेदन",
-    "sent_at": "2026-12-02T05:01:58.528386+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://english.onlinekhabar.com/old-stockbrokers-retain-nepse-earning.html",
-    "headline": "Old stockbrokers retain 75% of Nepal’s share market as new firms struggle to gain ground",
-    "sent_at": "2026-12-02T05:01:58.528415+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalkhabar.com/economy/292880-2026-12-2-5-10-43",
     "headline": "हिजो तोलामा ५ हजार १ सय घटेको सुनको भाउ आज बढ्यो, चाँदी पनि महँगियो",
     "sent_at": "2026-12-02T05:16:24.694732+00:00"
@@ -7940,5 +7896,47 @@
     "link": "https://bizmandu.com/content/20261209160050.html",
     "headline": "भारतीय बजारमा बटर, पनिर र क्रिम लगायत दुग्धजन्य पदार्थको अभाव भएको हो ?",
     "sent_at": "2026-12-09T10:32:47.136882+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610629/soap-that-grows-on-trees-why-is-it-gaining-popularity-what-are-the-prospects",
+    "headline": "रिठ्ठो अर्थात् रूखमा फल्ने साबुन : किन आकर्षण बढ्दैछ, के छ सम्भावना ?",
+    "sent_at": "2026-12-09T11:02:44.095492+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610652/the-license-of-a-company-that-does-not-manufacture-or-import-medicines-for-two-years-will-be-automatically-revoked",
+    "headline": "दुई वर्षसम्म औषधि उत्पादन वा आयात नगर्ने कम्पनीको लाइसेन्स स्वतः खारेज",
+    "sent_at": "2026-12-09T11:02:47.758384+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/medical/404402",
+    "headline": "झन्डै सय कम्पनीले लगानीको चासो देखाएका छन्, राम्रा विदेशी कम्पनी पनि आएका छन्- वीरेन्द्रराज पाण्डे",
+    "sent_at": "2026-12-09T11:02:51.677881+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269059",
+    "headline": "वीरगञ्जमा आगामी पुसमा रोजगार मेला हुँदै, यसरी खोज्न सकिनेछ रोजगारी",
+    "sent_at": "2026-12-09T11:02:56.253642+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/511267.html",
+    "headline": "६ दशक पुराना कानुनले पूर्वाधार विकास रोकियो, कानुनी सुधार अनिवार्य’ : सांसद विदुषी राणा",
+    "sent_at": "2026-12-09T11:02:59.924680+00:00"
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/232083",
+    "headline": "सेयर बजारमा खुल्दै इटिएफ प्रवेशको बाटो, तयार भयो अवधारणापत्र",
+    "sent_at": "2026-12-09T11:03:02.924857+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148331",
+    "headline": "पुराना र जटिल कानुनका कारण पूर्वाधार विकास प्रभावित भएको छ : विदुषी राणा",
+    "sent_at": "2026-12-09T11:03:02.924893+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/232082",
+    "headline": "कर्णाली नदीमा पानीको बहाब घटेपछि",
+    "sent_at": "2026-12-09T11:03:03.581561+00:00"
   }
 ]
