@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/economy/292841-2026-12-1-11-41-32",
-    "headline": "नेपालमा अवसरको कमी होइन, काम गर्ने वातावरण र आत्मविश्वासको अभाव छ: राजबहादुर शाह",
-    "sent_at": "2026-12-01T12:02:20.722919+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292839-2026-12-1-11-39-31",
-    "headline": "उद्योगी भन्छन्– व्यवसायसँग जोडिएका विवादमा फौजदारी मुद्दा चलाउँदा डर पैदा भयो, पहिलेका मुद्दामा पनि सरकार स्पष्ट हुनुपर्छ",
-    "sent_at": "2026-12-01T12:02:24.512814+00:00"
-  },
-  {
-    "link": "https://newbusinessage.com/story/50871/",
-    "headline": "NEPSE Gains 0.45% After Three Sessions of Losses",
-    "sent_at": "2026-12-01T12:02:28.226350+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/67827",
-    "headline": "पूर्वाधार सम्मेलनमा पीपीपी मोडेलका परियोजना प्रदर्शन गरिने",
-    "sent_at": "2026-12-01T12:02:31.953235+00:00"
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148122",
-    "headline": "नेपालमै पहिलो पटक ‘फूल डेप्थ रिक्लेमेसन’ प्रविधिबाट सडक मर्मत कार्य सुरु",
-    "sent_at": "2026-12-01T12:02:35.754887+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/509213.html",
     "headline": "लगानीकर्ताको विश्वास बढाउन निजी क्षेत्रको अनुभव, नीतिगत निरन्तरता र सहकार्यमा जोड दिन आवश्यकः ढकाल",
     "sent_at": "2026-12-01T12:02:39.481261+00:00"
@@ -7958,5 +7933,33 @@
     "headline": "बराहसहकारी ठगी प्रकरण : साढे १० अर्ब बढी रकम ठगी, सहकारीका १० जना सञ्चालक पक्राउ",
     "sent_at": "2026-12-09T02:02:25.615805+00:00",
     "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293400-2026-12-9-2-20-37",
+    "headline": "नेपाल-चीन सहकार्य: कृषि प्रविधिदेखि एआईसम्म साझेदारीको सम्भावना",
+    "sent_at": "2026-12-09T02:32:07.039310+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/510974.html",
+    "headline": "नीतिगत सुधार अध्यादेश: ६ अर्बमाथिको लगानीमा नयाँ व्यवस्था, ऊर्जा स्वीकृतिमा विकेन्द्रीकरण",
+    "sent_at": "2026-12-09T02:32:10.039460+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/90096/this-is-the-wholesale-price-of-vegetables-and-fruits-today",
+    "headline": "Kalimati Market Releases Wholesale Prices for Agricultural Produce",
+    "sent_at": "2026-12-09T02:32:10.039485+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2072155/is-margin-lending-or-share-collateral-lending-more-suitable-for-investors",
+    "headline": "लगानीकर्तालाई मार्जिन लेन्डिङ उपयुक्त कि सेयर धितो कर्जा ?",
+    "sent_at": "2026-12-09T02:32:10.039492+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/problems-again-with-esewa-qr-payments-and-bank-transfer-services-shut-down.html",
+    "headline": "इसेवामा फेरि समस्या, क्युआर भुक्तानी र बैंक ट्रान्सफर सेवा नै बन्द !",
+    "sent_at": "2026-12-09T02:32:10.996503+00:00"
   }
 ]
