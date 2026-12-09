@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/tourist-arrivals-at-shuklaphanta-boost-activity-at-rana-tharu-homestay-24-44.html",
-    "headline": "Tourist arrivals at Shuklaphanta boost activity at Rana Tharu homestay",
-    "sent_at": "2026-12-02T04:02:09.424813+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2069079/demand-to-revise-government-land-valuation-in-dhankuta",
-    "headline": "धनकुटामा जग्गाको सरकारी मूल्यांकन संशोधन गर्न माग",
-    "sent_at": "2026-12-02T04:02:10.121324+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89142/emphasis-on-expanding-nepal-europe-economic-cooperation",
-    "headline": "Nepal-Europe Conference Concludes in Luxembourg",
-    "sent_at": "2026-12-02T04:02:13.121477+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/02/138083/",
-    "headline": "नेपाल–भारत सम्बन्धमा नयाँ मोड, सन्धि पुनरावलोकनदेखि सीमा विवादसम्म छलफल",
-    "sent_at": "2026-12-02T04:02:13.647796+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/siddhartha-capital-ordered-to-refund-rs-3265-lakh-charged-to-mutual-fund-schemes-2026-12-02",
-    "headline": "Siddhartha Capital Ordered to Refund Rs. 32.65 Lakh Charged to Mutual Fund Schemes",
-    "sent_at": "2026-12-02T04:31:43.989218+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179834/",
-    "headline": "‘उदयपुर सिमेन्ट सञ्चालनमा प्रधानमन्त्रीको विशेष चासो छ’",
-    "sent_at": "2026-12-02T04:31:44.672842+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/509319.html",
-    "headline": "‘उदयपुर सिमेन्ट सञ्चालनमा प्रधानमन्त्रीको विशेष चासो छ’",
-    "sent_at": "2026-12-02T04:31:47.673185+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/12/229880/",
     "headline": "सडक निर्माण अलपत्र पार्ने दुई कम्पनीबाट ७२ करोड ५४ लाख असुल गरिँदै",
     "sent_at": "2026-12-02T04:31:48.335564+00:00"
@@ -7943,5 +7904,41 @@
     "link": "https://arthadabali.com/2026/12/09/96997",
     "headline": "अर्काको मजदुरी छोडेर च्याउखेतीमा रमाउँदै मुक्त कमैया, वार्षिक डेढ लाखसम्म आम्दानी",
     "sent_at": "2026-12-09T10:03:00.338628+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293463-2026-12-9-10-22-47",
+    "headline": "हिमालयन बैंकले भन्यो– साइबर सुरक्षा मापदण्ड पालन भएको छ, ग्राहकका सबै विवरण सुरक्षित छन्",
+    "sent_at": "2026-12-09T10:32:27.595538+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100007947",
+    "headline": "स्ट्यान्डर्ड चार्टर्ड बैंकको ४० औँ साधारणसभा सम्पन्न, १६ प्रतिशत नगद लाभांश",
+    "sent_at": "2026-12-09T10:32:31.514521+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50959/",
+    "headline": "Nepal Stock Market Edges Higher, Returns to 2,600 Points",
+    "sent_at": "2026-12-09T10:32:34.514691+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/na-chair-dahal-insists-on-capital-mobilisation-trust-building-to-entice-investors-2026-12-09",
+    "headline": "NA Chair Dahal insists on capital mobilisation, trust building to entice investors",
+    "sent_at": "2026-12-09T10:32:35.422071+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509568",
+    "headline": "आंशिक समयको रोजगारीमा रहेका श्रमिकलाई सामाजिक सुरक्षा र न्यूनतम पारिश्रमिकबाट वञ्चित गर्न नपाइने",
+    "sent_at": "2026-12-09T10:32:39.332452+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509566",
+    "headline": "औचित्य पुष्टि हुने गरी काम गर्न भोटेकोसी विपद् समितिलाई सभामुखको निर्देशन",
+    "sent_at": "2026-12-09T10:32:43.233232+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261209160050.html",
+    "headline": "भारतीय बजारमा बटर, पनिर र क्रिम लगायत दुग्धजन्य पदार्थको अभाव भएको हो ?",
+    "sent_at": "2026-12-09T10:32:47.136882+00:00"
   }
 ]
