@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://arthasarokar.com/2026/12/on-wednesday-the-nepse-index-rose-by-3-14-points.html",
-    "headline": "बुधबार ३.१४ अंकले बढ्यो नेप्से परिसूचक",
-    "sent_at": "2026-12-02T10:02:18.399552+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/energy-minister-directs-agencies-to-revive-bhairahawa-lumbini-groundwater-i-81-94.html",
-    "headline": "Energy minister directs agencies to revive Bhairahawa-Lumbini groundwater irrigation system",
-    "sent_at": "2026-12-02T10:02:19.075314+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89287",
-    "headline": "Committee passes Bill to revive provisions of some Nepal Acts",
-    "sent_at": "2026-12-02T10:02:22.763502+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2069394/banned-pesticide-in-kitchen-rice-rs-370-million-case-against-37-opponents",
-    "headline": "भान्साको चामलमै प्रतिबन्धित विषादी : ३७ विपक्षीविरुद्ध ३७ करोडको मुद्दा",
-    "sent_at": "2026-12-02T10:02:26.282853+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/02/786555/kathmandu-vision-2040-officially-launched/",
-    "headline": "काठमाडौँ भिजन २०४० को औपचारिक शुभारम्भ",
-    "sent_at": "2026-12-02T10:02:29.283004+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingsamachar.com/news/179941/",
-    "headline": "नेप्सेमा लगातार दोस्रो दिन सामान्य वृद्धि, कारोबार रकम ५ अर्ब २१ करोड",
-    "sent_at": "2026-12-02T10:02:29.283031+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2069374/stock-market-increases-along-with-turnover-banking-remains-attractive",
     "headline": "कारोबारसहित बढ्यो सेयर बजार, बैंकिङमा आकर्षण कायमै",
     "sent_at": "2026-12-02T10:02:29.283038+00:00",
@@ -7931,5 +7898,35 @@
     "link": "https://www.setopati.com/kinmel/medical/404424",
     "headline": "नेपालको पहिलो केबलकार बनाउने डोपलमायरले फेरि देखायो लगानीको चासो",
     "sent_at": "2026-12-09T15:03:41.199813+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610712/dhauvadi-iron-ore-mine-awaits-excavation",
+    "headline": "उत्खननको प्रतीक्षामा धौवादी फलामखानी",
+    "sent_at": "2026-12-09T15:33:43.405905+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231387/",
+    "headline": "मार्जिन कारोबार सुस्ताउँदै, ग्रिन भेञ्चर्समा सबैभन्दा बढी कर्जा परिचालन",
+    "sent_at": "2026-12-09T15:33:47.095235+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2073958/the-government-unable-to-reduce-the-level-of-intermediaries-is-adding-the-level-of-study-committees",
+    "headline": "बिचौलिया तह घटाउन नसक्ने सरकार थप्दैछ अध्ययन समितिकै तह",
+    "sent_at": "2026-12-09T15:33:50.841959+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261209195354.html",
+    "headline": "डीडीसीको १२ करोड भ्रष्टाचार प्रकरणमा सुजल डेरीका प्रबन्धक लक्ष्मण बहादुर श्रेष्ठ पक्राउ",
+    "sent_at": "2026-12-09T15:33:55.535788+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171168",
+    "headline": "बराह सहकारीका बचतकर्ताले कहिले पाउँछन् पैसा ? १० जना पक्राउपछि फेरि चासो",
+    "sent_at": "2026-12-09T15:33:59.266755+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261209152912.html",
+    "headline": "नितिनले देखाएको विकसित नेपालको बाटो, ‘ब्याजको मिटर कसैका लागि रोकिंदैन’",
+    "sent_at": "2026-12-09T15:34:02.809321+00:00"
   }
 ]
