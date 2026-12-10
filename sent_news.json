@@ -1,40 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/97152",
-    "headline": "कुमारी बैंकको १ हजार ५० कित्ता संस्थापक सेयर बिक्रीमा ",
-    "sent_at": "2026-12-03T03:31:51.625358+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231348",
-    "headline": "समाधान हुन सकेन बजेट विवाद",
-    "sent_at": "2026-12-03T03:31:55.312744+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508915",
-    "headline": "ऊर्जामन्त्रीका १८० दिने प्रतिबद्धता २५० कट्दा पनि परिणाम शून्यप्रायः",
-    "sent_at": "2026-12-03T03:31:58.975794+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/508914",
-    "headline": "ऊर्जा संरचनामा आक्रमण भए खाडीका क्षेत्रीय पूर्वाधार ध्वस्त पार्ने इरानको चेतावनी",
-    "sent_at": "2026-12-03T03:32:02.669538+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230057/",
-    "headline": "भोटेकोसी बाढीबाट विस्थापित टिमुरेवासीका लागि ३८ अस्थायी आवास निर्माण",
-    "sent_at": "2026-12-03T04:01:53.319294+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261203093651.html",
-    "headline": "मुस्ताङमा ३० अर्ब लगानीमा स्याउ फार्मिङ परियोजना, प्याकेजिङ र भण्डारणको पनि व्यवस्था",
-    "sent_at": "2026-12-03T04:01:57.499656+00:00"
-  },
-  {
-    "link": "https://www.osnepal.com/detail/594890",
-    "headline": "ऊर्जा उत्पादन, खपत र व्यापारलाई एकीकृत रूपमा अघि बढाउने मन्त्री विराजभक्तको घोषणा",
-    "sent_at": "2026-12-03T04:02:01.417500+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/89314/38-temporary-houses-constructed-for-flood-victims-in-timure",
     "headline": "38 Temporary Shelters Built for Timure Flood Victims in Khaidi",
     "sent_at": "2026-12-03T04:02:04.417653+00:00",
@@ -7917,5 +7882,41 @@
     "link": "https://nepalsamaya.com/detail/148366",
     "headline": "चालू आवको पहिलो चौमासिकमा बीमा कम्पनीद्वारा सवा २७ अर्ब भुक्तानी",
     "sent_at": "2026-12-10T06:32:45.573010+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100007955",
+    "headline": "ऊर्जा क्षेत्रको डिजिटल रूपान्तरणमा सरकारको जोड, नयाँ राष्ट्रिय नीति बनाउन सुझाव माग",
+    "sent_at": "2026-12-10T07:02:39.213372+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50969/",
+    "headline": "73 Companies Express Interest in 24 Infrastructure Projects: CNI",
+    "sent_at": "2026-12-10T07:02:43.104221+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509648",
+    "headline": "सडक पूर्वाधारमा कोसीको ‘सकारात्मक’ प्रगति",
+    "sent_at": "2026-12-10T07:02:47.047987+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/electricity-supply-to-be-cut-off-for-6-hours-daily-in-these-places-in-kathmandu-till-poush-20/",
+    "headline": "काठमाडौँका यी स्थानमा पुस ८ गतेसम्म दैनिक ६ घण्टा विद्युत् आपूर्ति बन्द हुने",
+    "sent_at": "2026-12-10T07:02:50.954475+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2074266/dr-ram-lama-stresses-that-nepal-must-now-enter-the-hydrogen-era",
+    "headline": "नेपाल अब हाइड्रोजन युगमा प्रवेश गर्नुपर्नेमा डा. राम लामाको जोड",
+    "sent_at": "2026-12-10T07:02:54.945248+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/medical/404460",
+    "headline": "दुई लाखको कारोबार गर्ने भारतीय कम्पनीको साढे १० खर्बका चार आयोजनामा चासो!",
+    "sent_at": "2026-12-10T07:02:57.945381+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/10/97027",
+    "headline": "साओमी १८ प्रो म्याक्सको प्रि–अर्डर खुल्यो, मूल्य २ लाख ४९ हजार ९९९ रुपैयाँ",
+    "sent_at": "2026-12-10T07:02:58.842490+00:00"
   }
 ]
