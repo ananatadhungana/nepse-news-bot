@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2070280/construction-of-a-bailey-bridge-on-jogmai-river-in-ilam-completed-with-indian-assistance-now-in-nuwakot",
-    "headline": "भारतीय सहयोगमा इलामको जोगमाई खोलामा बेलिब्रिज निर्माण सम्पन्न, अब नुवाकोटमा",
-    "sent_at": "2026-12-03T14:02:52.814233+00:00"
-  },
-  {
     "link": "https://myrepublica.nagariknetwork.com/news/real-estate-transactions-surge-5348-percent-to-over-rs-163-billion-in-first-80-19.html",
     "headline": "Real estate transactions surge 53.48 percent to over Rs 163 billion in first quarter",
     "sent_at": "2026-12-03T14:02:55.814406+00:00",
@@ -7905,5 +7900,11 @@
     "link": "https://bizpati.com/2026/12/231660/",
     "headline": "नेप्से प्लसमा समावेश हुन कम्पनीले १५ प्रतिशत फ्री–फ्लोट कायम गर्नुपर्ने",
     "sent_at": "2026-12-10T17:32:06.019000+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/south-korean-ambassador-expresses-interest-in-nepals-startup-ecosystem-plan-72-96.html",
+    "headline": "South Korean ambassador expresses interest in Nepal’s startup ecosystem, plans visits to all seven provincesSouth Korean ambassador expresses interest in Nepal’s startup ecosystem, plans visits to all seven provinces",
+    "sent_at": "2026-12-10T18:02:12.927155+00:00",
+    "dup": true
   }
 ]
