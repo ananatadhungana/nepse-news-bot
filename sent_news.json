@@ -1,41 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261202194443.html",
-    "headline": "निजी क्षेत्रले प्राधिकरणलाई भन्यो- उद्योग क्षेत्रको विद्युत भरपर्दो भएन, दीर्घायुले के जवाफ दिए?",
-    "sent_at": "2026-12-02T14:02:09.869732+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231308",
-    "headline": "मदिरासम्बन्धी छरिएका कानुन समेटेर एकीकृत ऐन ल्याउने तयारी",
-    "sent_at": "2026-12-02T14:02:13.817501+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/global/292933-2026-12-2-14-22-24",
-    "headline": "सकिनै लाग्यो भारत-बंगलादेशबिचको गंगा जल सन्धिको म्याद",
-    "sent_at": "2026-12-02T14:32:02.345151+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69262",
-    "headline": "International Lions event to bring 1,200 foreign delegates to Nepal",
-    "sent_at": "2026-12-02T14:32:06.044408+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89276/there-used-to-be-palaces-now-there-are-only-flags-in-mourning",
-    "headline": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
-    "sent_at": "2026-12-02T14:32:09.759912+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/dahal-tells-sudurpaschim-lawmakers-not-to-seek-govt-change-gives-10-days-to-87-24.html",
-    "headline": "Dahal tells Sudurpaschim lawmakers not to seek govt change, gives 10 days to correct budget",
-    "sent_at": "2026-12-02T14:32:13.471799+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/society/292934-2026-12-2-14-44-31",
-    "headline": "तेहरो करको मारमा सामुदायिक वन, करोडौँका काठ लिलामी हुन सकेन",
-    "sent_at": "2026-12-02T15:02:25.008072+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalipaisa.com/news-detail/97145",
     "headline": "अब मासिक ४४ हजार रुपैयाँमा आफ्नै घर, कसले पाउँछ यो सुविधा ?  ",
     "sent_at": "2026-12-02T15:02:25.008098+00:00",
@@ -7922,5 +7886,42 @@
     "link": "https://www.osnepal.com/detail/595217",
     "headline": "सल्लिसल्ला खडिखेत २०.८ किलोमिटर सडक कालोपत्रे गर्ने काम सुरु",
     "sent_at": "2026-12-10T03:16:59.847815+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133404",
+    "headline": "कान्तिपुर फर्मास्यूटिकल्स ल्याबको आईपीओमा आवेदन दिने आज अन्तिम दिन",
+    "sent_at": "2026-12-10T03:31:59.265728+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231473/",
+    "headline": "प्रधानमन्त्री बालेनले उद्घाटन गरेको पूर्वाधार सम्मेलनको समापन रवि लामिछानेले गर्ने",
+    "sent_at": "2026-12-10T03:32:03.195178+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231468/",
+    "headline": "अमेरिकाले ब्याजदर बढाए पनि एसियाली शेयर बजारमा उत्साह, दक्षिण कोरियाको बजार पनि बढ्यो",
+    "sent_at": "2026-12-10T03:32:07.118529+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2073971/the-king-went-into-debt-the-corporation-sank-into-losses",
+    "headline": "उधारोमा उडे राजा, घाटामा डुब्यो निगम",
+    "sent_at": "2026-12-10T03:32:11.053736+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/skoda-opens-new-showroom-in-pokhara-80-55.html",
+    "headline": "Škoda opens new showroom in Pokhara",
+    "sent_at": "2026-12-10T03:32:14.053910+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/511372.html",
+    "headline": "पीईभीसीलाई सरकारले आयकरमा दियो छुट, म्युचुअल फन्डलाई झैं सुविधा, प्रतिफलमा ५ प्रतिशत अन्तिम कर",
+    "sent_at": "2026-12-10T03:32:14.053947+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/10/788974/who-would-believe-if-they-brought-an-ordinance-that-legalized-demolition-and-asked-people-to-come-and-invest/",
+    "headline": "विध्वंसलाई वैधता दिने अध्यादेश ल्याएर लगानी गर्न आऊ भन्दा कसले विश्वास गर्छ ?",
+    "sent_at": "2026-12-10T03:32:14.762949+00:00"
   }
 ]
