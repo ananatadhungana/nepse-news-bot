@@ -1,50 +1,5 @@
 [
   {
-    "link": "https://theannapurnaexpress.com/story/69264",
-    "headline": "Arghakhanchi recognizes 218 farmers for their contribution to commercial agriculture",
-    "sent_at": "2026-12-02T15:32:00.568044+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/nea-opens-tender-to-sell-400-mw-of-electricity-during-monsoon-minimum-rate--48-44.html",
-    "headline": "NEA opens tender to sell 400 MW of electricity during monsoon; minimum rate is fixed at INR 5.45 per unit",
-    "sent_at": "2026-12-02T15:32:03.568259+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/292938-2026-12-2-15-51-31",
-    "headline": "पुँजी बजारमा तीन महिनामै आयो ६ नीति र १६ अवधारणापत्र, त्रसित लगानीकर्ताको मनोबल भने उस्तै",
-    "sent_at": "2026-12-02T16:02:36.819177+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/rising-airfares-leave-resunga-airport-struggling-to-attract-passengers-38-82.html",
-    "headline": "Rising airfares leave Resunga Airport struggling to attract passengers",
-    "sent_at": "2026-12-02T16:02:36.819196+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/89278/10-news-at-10",
-    "headline": "Supreme Court Forms Constitutional Bench, Madhav Nepal Corruption Case Adjourned, VAT on Electricity Removed",
-    "sent_at": "2026-12-02T16:24:51.685964+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89295",
-    "headline": "BFIN concludes its 8th AGM",
-    "sent_at": "2026-12-02T16:24:51.685985+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2069624/kodali-ventures-receives-rs-25-million-investment-from-shark-tank-nepal",
-    "headline": "कोदाली भेन्चरले पायो शार्क ट्यांक नेपालबाट साढे दुई करोड लगानी",
-    "sent_at": "2026-12-02T16:24:52.585304+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2069631/digital-address-system-kataho-receives-rs-7-5-crore-investment-valuation-reaches-rs-50-crore",
-    "headline": "डिजिटल ठेगाना प्रणाली ‘कताहो’ले पायो साढे ७ करोड लगानी, भ्यालुएसन पुग्यो ५० करोड",
-    "sent_at": "2026-12-02T16:42:00.563280+00:00"
-  },
-  {
     "link": "https://nepalsamaya.com/detail/148154",
     "headline": "राजनीतिक नियुक्ति खारेजीसम्बन्धी व्यवस्था पुनः ब्युँताउन विधेयक ल्याइएको मन्त्री गौतमको स्पष्टोक्ति [भिडियो]",
     "sent_at": "2026-12-02T18:12:54.845187+00:00"
@@ -7922,5 +7877,47 @@
     "link": "https://bizpati.com/2026/12/231488/",
     "headline": "करोडौं खर्चेर स्तरोन्नति गरिएको भोजपुर विमानस्थलमा सातामा चार उडान मात्रै, विराटनगर उडान ठप्प",
     "sent_at": "2026-12-10T04:02:34.050161+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231507/",
+    "headline": "गरिमा विकास बैंकको शेयर रजिष्ट्रार परिवर्तन, गरिमा क्यापिटल नियुक्त",
+    "sent_at": "2026-12-10T04:31:51.736175+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68542",
+    "headline": "दराजको अभियानमा महालक्ष्मी बैंकका कार्डबाट किनमेल गर्दा १ हजारसम्म छुट",
+    "sent_at": "2026-12-10T04:31:54.736352+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68536",
+    "headline": "नेपाल पुनर्बीमामा २ अर्ब लगानी थप्नुपर्ने",
+    "sent_at": "2026-12-10T04:31:55.410129+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68525",
+    "headline": "पोखरामा स्कोडाको सर्भिस सेन्टर र नयाँ ३एस शोरुम सञ्चालनमा",
+    "sent_at": "2026-12-10T04:31:58.410294+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/10/798847/",
+    "headline": "धुलिखेल अस्पतालको तीन दशक : उपलब्धिसँगै चुनौती",
+    "sent_at": "2026-12-10T04:31:59.068276+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610767/investment-friendly-policies-and-returns-will-be-ensured-in-the-energy-sector",
+    "headline": "ऊर्जा क्षेत्रमा लगानीमैत्री नीति र प्रतिफलको सुनिश्चितता गरिने",
+    "sent_at": "2026-12-10T04:32:02.578589+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232153",
+    "headline": "विद्युत् पोल स्थानान्तरणको पर्खाइमा",
+    "sent_at": "2026-12-10T04:32:06.296662+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68519",
+    "headline": "ठेक्कामा ‘लो बिडिङ’ को अन्त्य",
+    "sent_at": "2026-12-10T04:32:09.953314+00:00"
   }
 ]
