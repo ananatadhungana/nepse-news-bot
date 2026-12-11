@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://www.gorkhapatraonline.com/news/231545",
-    "headline": "विदेशी आईटी कम्पनीलाई फास्ट ट्र्याकबाट स्वीकृति दिने नीति बन्दै",
-    "sent_at": "2026-12-04T11:03:12.953165+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230418/",
-    "headline": "लघुवित्तलाई हकप्रद शेयर निष्कासन गर्न बाटो खुल्यो, राष्ट्र बैंकले संशोधन गर्‍यो निर्देशन",
-    "sent_at": "2026-12-04T11:03:15.953425+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.gorkhapatraonline.com/news/231541",
-    "headline": "जलस्रोतसम्बन्धी विधेयकको मस्यौदामाथि छलफल सुरु",
-    "sent_at": "2026-12-04T11:03:15.953489+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509055",
-    "headline": "नोट छाप्न राखिने धितो बढेर वर्षमै साढे ७ खर्ब नाघ्यो",
-    "sent_at": "2026-12-04T11:03:16.654180+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230430/",
-    "headline": "बुक बिल्डिङबाट आईपीओ ल्याउँदै नेपाल सेरामिक, टायल उद्योगमा पायो हालसम्मकै उच्च रेटिङ",
-    "sent_at": "2026-12-04T11:32:26.987529+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261204170729.html",
-    "headline": "माछापुच्छ्रे बैंकको मोबाइल बैंकिङबाटै आइपीओ भर्न सकिने, छुट्टै एप प्रयोग गर्नु नपर्ने",
-    "sent_at": "2026-12-04T11:32:29.987767+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2070669/banks-and-financial-institutions-can-increase-capital-through-rights-shares",
     "headline": "बैंक तथा वित्तीय संस्थाले हकप्रद सेयर मार्फत् पूँजी बढाउन सक्ने",
     "sent_at": "2026-12-04T11:32:30.894768+00:00"
@@ -7912,5 +7879,39 @@
     "link": "https://bizkhabar.com/269210",
     "headline": "भिजन लुम्बिनी उर्जाबाट बाहिरिंदै शाइन रेसुङ्गा डेभलपमेन्ट बैंक, ५ लाख कित्ता सेयर बिक्रीमा ल्याउँदै",
     "sent_at": "2026-12-11T14:03:03.722101+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69531",
+    "headline": "Sebon prepares to introduce ETFs in the stock market",
+    "sent_at": "2026-12-11T14:34:21.079555+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269207",
+    "headline": "सरकारी कर्मचारीलाई काजमा खटाउँदा कडाइ, भ्रमण प्रतिवेदनपछि मात्रै खर्च भुक्तानी",
+    "sent_at": "2026-12-11T14:34:24.079729+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/on-friday-the-nepse-index-fell-by-9-84-points-with-the-market-at-2591-50-points.html",
+    "headline": "शुक्रबार ९.८४ अंकले घट्यो नेप्से परिसूचक, बजार २५९१.५० बिन्दुमा",
+    "sent_at": "2026-12-11T14:34:24.079762+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261211152227.html",
+    "headline": "सेयर बजार सूचक दुई महिनायताकै तल्लो विन्दुमा, कारोबार रकम पनि ३.४० अर्बमा सीमित",
+    "sent_at": "2026-12-11T14:34:24.079767+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/ceos-of-development-banks-and-finance-companies-in-pokhara-while-ceos-of-commercial-banks-are-worried-after-the-ordinance.html",
+    "headline": "विकास बैंक र फाइनान्स कम्पनीका सिइओहरु पोखरामा, यता वाणिज्य बैंकका सिइओहरु अध्यादेशपछि चिन्तामा !",
+    "sent_at": "2026-12-11T14:34:24.794892+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/gold-price-drops-by-rs-7300-per-tola-in-nepali-market-37-24.html",
+    "headline": "Gold price drops by Rs 7,300 per tola in Nepali market",
+    "sent_at": "2026-12-11T14:34:27.795165+00:00",
+    "dup": true
   }
 ]
