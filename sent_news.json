@@ -1,51 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/97207",
-    "headline": "मन्त्रालयको स्वीकृतिमा वायु सेवा निगमले निर्देशिका, कार्यविधि र मापदण्ड बनाउन सक्ने",
-    "sent_at": "2026-12-04T09:02:29.198892+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/04/96827",
-    "headline": "टायल बजारमा कजारियाको विस्तार, भैरहवामा नयाँ शोरूम सञ्चालन",
-    "sent_at": "2026-12-04T09:02:33.101880+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509042",
-    "headline": "राष्ट्रपतिले अध्यादेश कति समय रोक्न सक्छन् ?",
-    "sent_at": "2026-12-04T09:02:37.001495+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509041",
-    "headline": "राष्ट्रिय गौरवका आयोजनाको अनुगमनका लागि एकीकृत संयन्त्र बनाइने",
-    "sent_at": "2026-12-04T09:02:40.875716+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/152563/",
-    "headline": "फ्री भिसा, फ्री टिकटको व्यवस्था खारेज गर्दै रास्वपा सरकार",
-    "sent_at": "2026-12-04T09:02:43.875920+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/04/96825",
-    "headline": "अरूको लोगोमा पानी बेच्ने उद्योगको पर्दाफास, ५० हजार जरिवानासहित कम्पनी सिलबन्दी",
-    "sent_at": "2026-12-04T09:02:44.762796+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69316",
-    "headline": "Government to simplify procedures to promote organic fertilizers",
-    "sent_at": "2026-12-04T09:32:15.889192+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2070621/purification-is-needed-in-foreign-employment-businessmen-should-run-a-campaign-joint-secretary-ghimire",
-    "headline": "वैदेशिक रोजगारमा शुद्धीकरण आवश्यक छ, व्यवसायीबाट अभियान चलोस् : सहसचिव घिमिरे",
-    "sent_at": "2026-12-04T09:32:19.747151+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/04/787212/local-levels-cannot-collect-guthi-taxes-and-land-revenue-and-the-amount-collected-must-also-be-returned-2/",
-    "headline": "गुठीको कुत र मालपोत स्थानीय तहले उठाउन नपाउने, उठेको रकम पनि फिर्ता गर्नुपर्ने",
-    "sent_at": "2026-12-04T09:32:23.320849+00:00"
-  },
-  {
     "link": "https://bizkhabar.com/268692",
     "headline": "बाढी पीडितका लागि आवास निर्माणको काम केहि दिनभित्रै थालिने, जग्गा व्यवस्थापन र मापदण्ड स्वीकृति अन्तिम चरणमा",
     "sent_at": "2026-12-04T09:32:26.886616+00:00"
@@ -7915,5 +7869,53 @@
     "link": "https://www.myrepublica.nagariknetwork.com/news/wb-pledges-support-for-sustainable-irrigation-and-river-management-in-nepal-17-62.html",
     "headline": "WB pledges support for sustainable irrigation and river management in Nepal",
     "sent_at": "2026-12-11T11:32:40.895788+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50979/",
+    "headline": "Nepal Makes Biggest Hunger-Reduction Gains in South Asia, but Child Stunting Remains High",
+    "sent_at": "2026-12-11T12:02:18.482203+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/11/1057169/",
+    "headline": "औद्योगिक क्षेत्रमा एकैपटक भित्रिँदै ४० विद्युतीय टिपर, करिब एक अर्बको सम्झौता",
+    "sent_at": "2026-12-11T12:02:22.252366+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261211174032.html",
+    "headline": "कर्मचारीको भ्रमण र काजमा कडाइ, प्रधानमन्त्री कार्यालयले भन्यो- मितव्ययिता चाहियो",
+    "sent_at": "2026-12-11T12:02:25.796588+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2075309/sonapur-minerals-to-bring-40-electric-tippers-into-operation-at-once",
+    "headline": "सोनापुर मिनरल्सले एकै पटक ४० विद्युतीय टिपर सञ्चालनमा ल्याउँदै",
+    "sent_at": "2026-12-11T12:02:28.797189+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://khabarhub.com/2026/11/1057164/",
+    "headline": "कर्मचारीको ‘भ्रमण’ मा सरकारको लगाम : उपलब्धिको प्रतिवेदन नबुझाए भुक्तानी नहुने",
+    "sent_at": "2026-12-11T12:02:28.797222+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/11/97080",
+    "headline": "ढुङ्गे–त्रिशूली बेलिब्रिजले जोड्यो नुवाकोट, बाढीपछिको यातायात कठिनाइ अन्त्य",
+    "sent_at": "2026-12-11T12:02:29.604457+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/11/1057161/",
+    "headline": "ढुङ्गे–त्रिशूली बेलिब्रिजले जोड्यो नुवाकोटलाई",
+    "sent_at": "2026-12-11T12:02:32.604618+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611136/the-government-began-work-to-build-a-road-to-triveni-after-the-people-decided-to-secede-from-the-province",
+    "headline": "जनताले प्रदेशबाटै छुट्टिने निर्णय गरेपछि त्रिवेणीमा सडक लैजान सरकारले थाल्यो काम",
+    "sent_at": "2026-12-11T12:02:33.410435+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/511721.html",
+    "headline": "पश्चिम एसिया र रुसका ऊर्जा आक्रमणले तेल आपूर्ति प्रक्षेपण घटायो, राजनीतिक घटनाक्रमसँगै कच्चा तेल सस्तियो",
+    "sent_at": "2026-12-11T12:02:37.323079+00:00"
   }
 ]
