@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261203180722.html",
-    "headline": "बाढीबाट भएको क्षतिमा २०.६१ अर्बको दाबीमा १.५४ अर्ब भुक्तानी, अध्यक्षको स्वीकारोक्ति- समस्या छ",
-    "sent_at": "2026-12-03T14:03:07.970525+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231445",
-    "headline": "सार्वजनिक खर्चमा मितव्ययिता कायम गर्न निर्देशन",
-    "sent_at": "2026-12-03T14:32:48.998819+00:00",
-    "dup": true
-  },
-  {
     "link": "http://english.ratopati.com/story/89429/coffee-production-in-kavre-quadruples-in-five-years",
     "headline": "Commercial Coffee Cultivation Expanding in Kavrepalanchok, Nepal",
     "sent_at": "2026-12-03T14:32:49.735496+00:00"
@@ -7907,5 +7896,17 @@
     "link": "https://gorkhapatraonline.com/news/232243",
     "headline": "किसानको भुक्तानी कर्मचारीको खातामा",
     "sent_at": "2026-12-11T00:32:02.534900+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232245",
+    "headline": "पाँच ठुला परियोजनामा हस्ताक्षर",
+    "sent_at": "2026-12-11T00:46:41.550857+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89611",
+    "headline": "Summit To Draw Investment",
+    "sent_at": "2026-12-11T00:46:41.550880+00:00",
+    "dup": true
   }
 ]
