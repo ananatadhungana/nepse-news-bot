@@ -1,37 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/170916",
-    "headline": "कर्जा लिनुअघि ब्याजदर मात्रै हेरेर हुँदैन, यी ७ कुरा नबुझ्दा पर्न सक्छ ठूलो आर्थिक भार",
-    "sent_at": "2026-12-03T14:32:58.372489+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230189/",
-    "headline": "बाढीपीडित व्यवसायीको साँवा सरकारले तिरे ब्याज मिनाहा गर्न बैंकहरू तयार : रेग्मी, बैंकर्स संघका अध्यक्ष",
-    "sent_at": "2026-12-03T14:33:01.372634+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/03/786963/cooperative-workers-from-around-the-world-gather-in-lumbini-650-representatives-to-participate/",
-    "headline": "लुम्बिनीमा विश्वका सहकारीकर्मी जुट्दै, ६५० प्रतिनिधि सहभागी हुने",
-    "sent_at": "2026-12-03T14:33:05.224341+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261203175329.html",
-    "headline": "बाढीपीडित व्यवसायीको ऋण मिनाहा गर्न संसदीय समितिमा गुहार, बैंक सञ्चालकले भने- सकिंदैन",
-    "sent_at": "2026-12-03T14:33:08.224528+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2070193/asia-credit-reporting-network-conference-in-kathmandu",
-    "headline": "काठमाडौंमा एसिया क्रेडिट रिपोर्टिङ नेटवर्क सम्मेलन",
-    "sent_at": "2026-12-03T14:33:08.942347+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89414/memorandum-along-with-dpr-to-the-minister-to-proceed-with-the-construction-of-a-dry-port-at-korala-border-crossing",
-    "headline": "Infrastructure Development Committee Chairman Initiates Dry Port Construction at Mustang's Korala Border",
-    "sent_at": "2026-12-03T14:33:13.104383+00:00"
-  },
-  {
     "link": "https://newsofnepal.com/2026/12/03/797398/",
     "headline": "नेशनल लाइफले ल्यायो ‘जीवन श्री सावधिक अमृत’ बीमा योजना",
     "sent_at": "2026-12-03T15:02:50.017359+00:00"
@@ -7909,5 +7877,35 @@
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133451",
     "headline": "नेपाल स्टक एक्सचेन्जले ल्याउँदै नयाँ बेञ्चमार्क सूचकाङ्क 'नेप्से प्लस': यस्ता छन् मापदण्ड र विशेषता",
     "sent_at": "2026-12-11T01:16:46.115259+00:00"
+  },
+  {
+    "link": "https://www.bbc.com/nepali/articles/cqx2x3we0173o?at_medium=RSS&at_campaign=rss",
+    "headline": "महँगी कति र किन बढिरहेको छ, के गर्दै छ सरकार?",
+    "sent_at": "2026-12-11T01:32:01.435939+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232256",
+    "headline": "खण्डहर बन्यो सोक्तिम चिया कारखाना",
+    "sent_at": "2026-12-11T01:32:05.145345+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/610959/brick-production-across-the-country-halted-at-a-time-when-demand-is-increasing-prices-were-increased-by-showing-limited-stock",
+    "headline": "माग बढ्ने समयमै देशभर इँटा उत्पादन ठप्प, सीमित स्टक देखाएर मूल्य बढाइयो",
+    "sent_at": "2026-12-11T01:32:08.815941+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232254",
+    "headline": "हाइब्रिड धानले बढायो परनिर्भरता",
+    "sent_at": "2026-12-11T01:32:12.679079+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232253",
+    "headline": "सडक पुगेपछि सिलौटाको बिक्री बढ्यो",
+    "sent_at": "2026-12-11T01:32:16.358608+00:00"
+  },
+  {
+    "link": "https://www.myrepublica.nagariknetwork.com/news/ordinances-cannot-replace-parliament-45-57.html",
+    "headline": "Ordinances Cannot Replace Parliament",
+    "sent_at": "2026-12-11T01:32:20.043281+00:00"
   }
 ]
