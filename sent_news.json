@@ -1,53 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133212",
-    "headline": "राष्ट्र बैंकले ३० अर्ब रुपैयाँको ऋणपत्र निष्कासन गर्दै",
-    "sent_at": "2026-12-04T06:02:46.628825+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133213",
-    "headline": "प्रि ओपन सेसन अपडेटः ४ अंक घट्यो नेप्से",
-    "sent_at": "2026-12-04T06:02:50.540748+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97187",
-    "headline": "नेप्सेमा नयाँ बेन्चमार्क इन्डेक्स, लगानीकर्तालाई हुनेछन् यस्ता फाइदा",
-    "sent_at": "2026-12-04T06:02:54.440732+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/152560/",
-    "headline": "सुन प्रतितोला १३०० र चाँदी १०५ रुपैयाँले बढ्यो",
-    "sent_at": "2026-12-04T06:02:57.440915+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/energy-minister-approves-roadmap-to-transform-dhm-65-92.html",
-    "headline": "Energy minister approves roadmap to transform DHM",
-    "sent_at": "2026-12-04T06:02:58.212874+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2070450/gold-price-increases-by-rs-1300-per-tola-silver-price-decreases",
-    "headline": "तोलामा १३ सय रुपैयाँ बढ्यो सुन, घट्यो चाँदी",
-    "sent_at": "2026-12-04T06:03:01.213054+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/ministry-steps-up-preparations-to-revise-milk-prices-42-13.html",
-    "headline": "Ministry steps up preparations to revise milk prices",
-    "sent_at": "2026-12-04T06:03:02.113253+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/birgunj-customs-records-64-rise-in-exports-but-trade-deficit-widens-2026-12-04",
-    "headline": "Birgunj Customs Records 64% Rise in Exports, but Trade Deficit Widens",
-    "sent_at": "2026-12-04T06:32:26.538490+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89367",
-    "headline": "Gold price surges in domestic market",
-    "sent_at": "2026-12-04T06:32:29.538670+00:00",
-    "dup": true
-  },
-  {
     "link": "https://clickmandu.com/2026/12/509951.html",
     "headline": "६ महिना पनि टिकेनन् विज्ञ अर्थमन्त्रीका ३ कर नीति, नैतिक दबाबमा स्वर्णिम वाग्ले",
     "sent_at": "2026-12-04T06:32:30.461153+00:00"
@@ -7907,6 +7859,55 @@
     "link": "https://www.onlinekhabar.com/2026/12/2074925/five-construction-entrepreneurs-blacklisted",
     "headline": "पाँच निर्माण व्यवसायी कालोसूचीमा",
     "sent_at": "2026-12-11T09:02:51.976772+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newbusinessage.com/story/50977/",
+    "headline": "BAFIA Broadens Related-Party Lending Restrictions, Lowers Significant Ownership Threshold to 1%",
+    "sent_at": "2026-12-11T09:32:07.394980+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/aarambha-chautari-laghubitta-calls-11th-agm-with-an-agenda-to-issue-fpo-2026-12-11",
+    "headline": "Aarambha Chautari Laghubitta Calls 11th AGM With an Agenda to Issue FPO",
+    "sent_at": "2026-12-11T09:32:08.289707+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269204",
+    "headline": "घट्यो नेप्से परिसूचक, ३ अर्ब ४० करोडको कारोबार",
+    "sent_at": "2026-12-11T09:32:12.108145+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611082/government-has-a-policy-to-make-mountaineering-areas-safe-and-technology-friendly-secretary-niraula",
+    "headline": "पर्वतारोहण क्षेत्रलाई सुरक्षित र प्रविधिमैत्री बनाउने सरकारको नीति छ :  सचिव निरौला",
+    "sent_at": "2026-12-11T09:32:17.070490+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90472/government-has-a-policy-to-make-mountaineering-areas-safe-and-technology-friendly-secretary-niraula",
+    "headline": "Ministry Secretary States Government Policy for Safe, Dignified, Sustainable, and Tech-Friendly Mountaineering",
+    "sent_at": "2026-12-11T09:32:20.070642+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261211145748.html",
+    "headline": "फास्ट ट्रयाको सुरु बिन्दु सार्न परेको मुद्दामा सर्बोच्चले भन्यो- छलफलबाट मैत्रीपूर्ण समाधान खोज",
+    "sent_at": "2026-12-11T09:32:20.892340+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2075175/the-connection-between-northern-dhading-and-trishuli-which-was-cut-off-by-floods-has-been-reconnected-with-a-panel-bridge-in-operation",
+    "headline": "बाढीले टुटेको उत्तरी धादिङ र त्रिशूलीको सम्बन्ध जोडियो, प्यानल ब्रिज सञ्चालनमा",
+    "sent_at": "2026-12-11T09:32:23.892516+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/152977/",
+    "headline": "भोकमरी न्यूनीकरणमा दक्षिण एसियामै नेपालको उल्लेख्य प्रगति",
+    "sent_at": "2026-12-11T09:32:24.831100+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2075113/nepal-rastra-bank-is-issuing-nrb-bond-worth-30-billion",
+    "headline": "३० अर्बको ‘एनआरबी बन्ड’ जारी गर्दै राष्ट्र बैंक",
+    "sent_at": "2026-12-11T09:32:27.831267+00:00",
     "dup": true
   }
 ]
