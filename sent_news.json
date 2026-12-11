@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://english.onlinekhabar.com/president-complexity-ordinance.html",
-    "headline": "President cites complexity as two ordinances remain under review",
-    "sent_at": "2026-12-03T15:03:10.881224+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/03/big-ticket-infrastructure-projects-return-despite-unresolved-controversies",
-    "headline": "Nepal seeks investment in $16 billion projects, some long disputed",
-    "sent_at": "2026-12-03T15:32:47.974824+00:00"
-  },
-  {
     "link": "https://arthadabali.com/2026/12/03/96802",
     "headline": "मधेसमा धान उत्पादन बढ्यो, कुल उत्पादन १५ लाख मेट्रिक टन नाघ्ने अनुमान",
     "sent_at": "2026-12-03T15:32:51.732888+00:00"
@@ -7905,5 +7895,16 @@
     "link": "https://www.setopati.com/kinmel/banking/404539",
     "headline": "सबभन्दा धेरै सेयर मूल्य भएका ५ कम्पनी, कस्तो छ अवस्था?",
     "sent_at": "2026-12-11T02:32:02.056246+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509742",
+    "headline": "आईटीबाट विदेशी मुद्रा आर्जन गर्नेलाई प्रोत्साहन, प्रिपेड कार्ड सीमा १० हजार डलर",
+    "sent_at": "2026-12-11T03:02:06.761091+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232267",
+    "headline": "त्रिदेशीय पहुँचको सेती लोकमार्ग",
+    "sent_at": "2026-12-11T03:02:07.686284+00:00"
   }
 ]
