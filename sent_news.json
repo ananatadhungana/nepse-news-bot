@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://nepalitimes.com/hetaudadhalkebar",
-    "headline": "Hetauda–Dhalkebar",
-    "sent_at": "2026-12-03T16:32:42.542622+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/03/787024/nepali-potato-french-fries-now-available-in-australia/",
-    "headline": "नेपाली आलुको फ्रेन्च फ्राइज अब अस्ट्रेलियामा पनि",
-    "sent_at": "2026-12-03T17:03:11.387552+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/govt-asks-civil-servants-to-control-fuel-consumption-and-regulate-foreign-v-59-44.html",
-    "headline": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
-    "sent_at": "2026-12-03T17:03:14.387693+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalipaisa.com/news-detail/97193",
     "headline": "महिन्द्राका एसयूभी र विद्युतीय गाडीको मूल्य ३.५ प्रतिशतसम्म बढ्ने",
     "sent_at": "2026-12-03T17:32:10.768533+00:00"
@@ -7905,5 +7889,23 @@
     "link": "https://arthakhabar.com/2026/12/11/141489/",
     "headline": "यस्तो छ, आज तरकारी तथा फलफूलको मूल्य",
     "sent_at": "2026-12-11T04:02:19.680720+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods",
+    "headline": "IMF approves $105 million emergency financing for Nepal after floods",
+    "sent_at": "2026-12-11T04:31:59.719805+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261211095540.html",
+    "headline": "बाफिया संशोधनले धितो लिलाममा समस्या : बैंकर्स संघले सदस्य बैंकरसँग छलफल गर्दै",
+    "sent_at": "2026-12-11T04:31:59.719830+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231717/",
+    "headline": "एनएमबि बैंक र युवा उद्यमी मञ्च पोखराको सहकार्यमा विशेष भिसा प्लेटिनम क्रेडिट कार्ड",
+    "sent_at": "2026-12-11T04:31:59.719834+00:00",
+    "dup": true
   }
 ]
