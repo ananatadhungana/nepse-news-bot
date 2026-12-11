@@ -1,53 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/230416/",
-    "headline": "दोहोरो अंकले घट्यो नेप्से, झन्डै साढे ४ अर्बको कारोबार",
-    "sent_at": "2026-12-04T10:32:34.530286+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/89534/plans-for-1100-meter-ascent-ropeway-and-funicular-at-2100-meter-altitude-chimkeshwari",
-    "headline": "Infrastructure Development and Tourism Promotion Underway in Chhimkeshwori and Budhi Devi Areas of Tanahun",
-    "sent_at": "2026-12-04T10:32:35.270899+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261204154721.html",
-    "headline": "निजगढ विमानस्थल, दाउन्ने सुरुङमार्ग र शक्तिखोर पार्कमा लगानीकर्ताको चासो, बालेन र गडकरी आकर्षण",
-    "sent_at": "2026-12-04T10:32:38.986830+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293078-2026-12-4-10-51-0",
-    "headline": "जलस्रोत कानुन संशोधनको मस्यौदामा मन्त्रालयले थाल्यो विज्ञसँग छलफल",
-    "sent_at": "2026-12-04T11:02:53.816955+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293077-2026-12-4-10-41-28",
-    "headline": "भेन्डरसँग हिमचिम र ठेक्कामा चलखेलको आशंकापछि फेरियो टेलिकमका ३ उच्च अधिकारीको जिम्मेवारी",
-    "sent_at": "2026-12-04T11:02:58.205156+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/jyoti-capital-limiteds-mutual-fund-scheme-jyoti-sampanna-lagani-yojana-worth-rs-100-arba-added-in-sebon-pipeline-2026-12-04",
-    "headline": "Jyoti Capital Limited's Mutual Fund Scheme \"Jyoti Sampanna Lagani Yojana\" Worth Rs 1.00 Arba Added in SEBON Pipeline",
-    "sent_at": "2026-12-04T11:03:01.898467+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97199",
-    "headline": "सेयर बजारमा सुधार, बिटक्वाइन दुई वर्षयताकै न्यून मूल्यमा",
-    "sent_at": "2026-12-04T11:03:04.898667+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/for-the-monitoring-of-the-project/",
-    "headline": "आयोजनाको अनगुमनका लागि डिजिटल प्लेटफर्म सञ्चालन गर्ने सरकारको तयारी",
-    "sent_at": "2026-12-04T11:03:05.568234+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230425/",
-    "headline": "वाणिज्य बैंक, विकास बैंक र फाइनान्सलाई हकप्रद शेयर निष्कासन गर्न राष्ट्र बैंकले ल्यायो नयाँ व्यवस्था",
-    "sent_at": "2026-12-04T11:03:09.282960+00:00"
-  },
-  {
     "link": "https://www.gorkhapatraonline.com/news/231545",
     "headline": "विदेशी आईटी कम्पनीलाई फास्ट ट्र्याकबाट स्वीकृति दिने नीति बन्दै",
     "sent_at": "2026-12-04T11:03:12.953165+00:00"
@@ -7912,5 +7864,53 @@
     "link": "https://www.ratopati.com/story/611146/ivf-promotion-without-permission-alka-hospital-directed-to-remove-board",
     "headline": "अनुमतिबिना आईभीएफको प्रचार : अल्का अस्पताललाई बोर्ड हटाउन निर्देशन",
     "sent_at": "2026-12-11T13:32:38.961600+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2075421/imf-provides-rs-15-5-billion-for-flood-reconstruction",
+    "headline": "बाढीपछि पुनर्निर्माणलाई आईएमएफको साढे १५ अर्ब सहयोग",
+    "sent_at": "2026-12-11T14:02:44.411098+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/dhunge-trishuli-bailey-bridge-opens-ending-long-detour-via-galchhi-38-12.html",
+    "headline": "Dhunge-Trishuli Bailey bridge opens, ending long detour via Galchhi",
+    "sent_at": "2026-12-11T14:02:44.411116+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/11/nabil-bank-launches-she-project-170000-adolescent-girls-in-352-schools-to-benefit/",
+    "headline": "Nabil Bank launches SHE Project; 170,000 adolescent girls in 352 schools to benefit",
+    "sent_at": "2026-12-11T14:02:45.170128+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2075396/development-banks-have-reached-a-point-where-they-can-compete-with-commercial-banks",
+    "headline": "विकास बैंकहरू वाणिज्य बैंकहरूसँग प्रतिस्पर्धा गर्न सक्ने अवस्थामा पुगेका छन्",
+    "sent_at": "2026-12-11T14:02:48.937169+00:00"
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/11/141741/",
+    "headline": "पर्यटन विकासमा हिमालको भूमिका अग्रणी, अन्तर्राष्ट्रिय पहिचान विस्तार जरुरी : अध्यक्ष शेर्पा",
+    "sent_at": "2026-12-11T14:02:52.474044+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180992/",
+    "headline": "बैंकिङ्ग नेतृत्व दूरदर्शी, खुला र निरन्तर सिक्ने स्वभावको हुनुपर्छः डीसीईओ पोखरेल",
+    "sent_at": "2026-12-11T14:02:56.202640+00:00"
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/11/141768/",
+    "headline": "नेपालको पर्यटन हिमाल केन्द्रित हुनुपर्छ : मन्त्री पौडेल",
+    "sent_at": "2026-12-11T14:02:59.202794+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180978/",
+    "headline": "साताको सुनः तोलामा ८ हजार ८ सय रुपैयाँले घट्यो मूल्य",
+    "sent_at": "2026-12-11T14:02:59.948217+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269210",
+    "headline": "भिजन लुम्बिनी उर्जाबाट बाहिरिंदै शाइन रेसुङ्गा डेभलपमेन्ट बैंक, ५ लाख कित्ता सेयर बिक्रीमा ल्याउँदै",
+    "sent_at": "2026-12-11T14:03:03.722101+00:00"
   }
 ]
