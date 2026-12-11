@@ -1,40 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2070669/banks-and-financial-institutions-can-increase-capital-through-rights-shares",
-    "headline": "बैंक तथा वित्तीय संस्थाले हकप्रद सेयर मार्फत् पूँजी बढाउन सक्ने",
-    "sent_at": "2026-12-04T11:32:30.894768+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231554",
-    "headline": "सरकारले नीतिगत सुधार र डिजिटल प्रणालीलाई थप प्रभावकारी बनाउँदै",
-    "sent_at": "2026-12-04T11:32:34.658261+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509063",
-    "headline": "स्टार्टअपका लागि खुल्यो सहुलियतपूर्ण कर्जा,यस्ता छन् मापदण्ड",
-    "sent_at": "2026-12-04T11:32:38.575159+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231548",
-    "headline": "ई–जीपीमा आठ हजारभन्दा बढी बोलपत्रदाता आबद्ध",
-    "sent_at": "2026-12-04T11:32:42.576711+00:00"
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148212",
-    "headline": "प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा १८ अर्ब ८३ करोड रुपैयाँ जम्मा",
-    "sent_at": "2026-12-04T11:32:46.485605+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133239",
-    "headline": "बैंकहरूले गाभे १५० शाखा, एनआईसी एसियाले मात्रै समायोजन गर्दै ४४ शाखा",
-    "sent_at": "2026-12-04T12:02:18.627683+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/268713",
-    "headline": "पहेँलो सुनको कालो व्यापार, मूल्य बढ्दा किन्न पाइन्छ घट्दा पाइन्न किन ?",
-    "sent_at": "2026-12-04T12:02:22.218945+00:00"
-  },
-  {
     "link": "https://www.setopati.com/kinmel/medical/404018",
     "headline": "फास्ट ट्रयाकको खोकना विवाद टुंग्याउन योजना आयोग सक्रिय, चोभारबाट सडक लैजाने विकल्पमा छलफल",
     "sent_at": "2026-12-04T12:02:26.025005+00:00"
@@ -7912,6 +7877,44 @@
     "link": "https://myrepublica.nagariknetwork.com/news/gold-price-drops-by-rs-7300-per-tola-in-nepali-market-37-24.html",
     "headline": "Gold price drops by Rs 7,300 per tola in Nepali market",
     "sent_at": "2026-12-11T14:34:27.795165+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293658-2026-12-11-14-52-14",
+    "headline": "भोटेकोसी बाढीबाट ४ खर्ब ७२ अर्बको क्षति, पुनर्निर्माण गर्न ७ खर्ब ६६ अर्ब आवश्यक",
+    "sent_at": "2026-12-11T15:03:21.003876+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69532",
+    "headline": "Korea and Nepal launch USD 10 million Agriculture Value Chain Project in Lumbini",
+    "sent_at": "2026-12-11T15:03:24.004073+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69530",
+    "headline": "Nepal-India: Ink to impact",
+    "sent_at": "2026-12-11T15:03:24.953445+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611168/rk-sharmas-idea-to-make-the-association-free-from-political-interference-put-forward-9-national-priorities",
+    "headline": "संघलाई राजनीतिक हस्तक्षेपमुक्त बनाउन आरके शर्माको धारणा, अघि सारे ९ राष्ट्रिय प्राथमिकता",
+    "sent_at": "2026-12-11T15:03:39.949407+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90508/rk-sharmas-idea-to-make-the-association-free-from-political-interference-put-forward-9-national-priorities",
+    "headline": "Former NRNA President RK Sharma Calls for Political Non-Interference and Investment in National Development",
+    "sent_at": "2026-12-11T15:03:42.949590+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/narayanghat-struggles-to-preserve-its-status-as-chitwans-historic-commercia-81-19.html",
+    "headline": "Narayanghat struggles to preserve its status as Chitwan’s historic commercial hub",
+    "sent_at": "2026-12-11T15:03:43.897968+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261211195812.html",
+    "headline": "प्राधिकरण अब टुक्र्याइने, विद्युत व्यापारको लाइसेन्स अवधि २५ वर्ष, सर्वेक्षण अनुमति नचाहिने",
+    "sent_at": "2026-12-11T15:03:46.898172+00:00",
     "dup": true
   }
 ]
