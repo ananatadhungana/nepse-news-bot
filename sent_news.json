@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://www.bbc.com/nepali/articles/ck868vpd93qzo?at_medium=RSS&at_campaign=rss",
-    "headline": "बाढीपछि १०० दिन बितिसक्दा पनि कहाँ अल्मलियो पुनर्निर्माण",
-    "sent_at": "2026-12-04T02:02:16.895132+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89448/diplomatic-and-legal-initiatives-to-remove-nepal-from-eu-air-safety-list-intensified-minister-poudel",
-    "headline": "Nepal Prioritizes Diplomatic, Legal, Structural, and Technical Reforms to Exit EU Air Safety List",
-    "sent_at": "2026-12-04T02:02:20.570928+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230232/",
-    "headline": "अमेरिकी डलरसहित १२ विदेशी मुद्राको मूल्य घट्यो, कुन मुद्राको विनिमयदर कति ?",
-    "sent_at": "2026-12-04T02:02:24.281891+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97195",
-    "headline": "हिम पर्वत हाइड्रोपावरको आईपीओ आजदेखि खुला, सर्वसाधारणका लागि ३४ लाख कित्ता शेयर",
-    "sent_at": "2026-12-04T02:31:41.972902+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/paddy-production-in-dang-increased-by-6729-metric-tons-this-year/",
-    "headline": "दाङमा वर्ष बर्खे धान छ हजार ७२९ मेट्रिक टनले बढ्यो",
-    "sent_at": "2026-12-04T02:31:41.972921+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230245/",
-    "headline": "२१ अर्बको बीमा दाबीमा डेढ अर्ब मात्रै भुक्तानी, बीमा नगरिएको सम्पत्तिको दायित्व लिन नसकिने",
-    "sent_at": "2026-12-04T02:31:41.972925+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/04/787048/samsung-brings-the-worlds-first-micro-rgb-tv-and-oled-tv-series-to-nepal/",
-    "headline": "सामसङले नेपालमा ल्याए विश्वकै पहिलो Micro RGB TV र OLED TV सिरिज",
-    "sent_at": "2026-12-04T02:31:41.972927+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizmandu.com/content/20261204073107.html",
     "headline": "शनिबार र आइतबार काठमाडौं र ललितपुरमा ६ घण्टा विद्युत जाने, कता कता हुँदैछ ‘सटडाउन’?",
     "sent_at": "2026-12-04T02:31:41.972929+00:00",
@@ -7905,5 +7866,41 @@
     "link": "https://clickmandu.com/2026/12/511664.html",
     "headline": "आफूसँगै बिमितलाई पनि नयाँ कम्पनीमा ‘सिफ्ट’ गराउने अभिकर्ताको प्रवृत्तिबाट बिमा कम्पनी आजित",
     "sent_at": "2026-12-11T06:02:25.376159+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293606-2026-12-11-6-18-59",
+    "headline": "बोटलर्स नेपाल (तराई)ले प्रतिसेयर २ सय रुपैयाँ लाभांश बाँड्ने",
+    "sent_at": "2026-12-11T06:32:10.185244+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/11/bailey-bridge-reopens-trishuli-crossing-108-days-after-floods",
+    "headline": "Bailey bridge reopens Trishuli crossing 108 days after floods",
+    "sent_at": "2026-12-11T06:32:10.946601+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/laxmi-laghubitta-llbs-calls-agm-on-poush-22-whens-the-book-closure-for-agm-2026-12-11",
+    "headline": "Laxmi Laghubitta (LLBS) Calls AGM on Poush 22; When's the Book Closure for AGM?",
+    "sent_at": "2026-12-11T06:32:18.100873+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/511665.html",
+    "headline": "तीन महिनामा रिचार्ज कार्ड बेचेर एनसेल र टेलिकमले बुझाए सरकारलाई ४६ करोड शुल्क, अरुमा कति ?",
+    "sent_at": "2026-12-11T06:32:21.839237+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313401",
+    "headline": "कर फर्स्यौटको दाबी ३४ अर्ब ८८ करोड, स्वीकृति २ अर्ब ८० करोड मात्रै",
+    "sent_at": "2026-12-11T06:32:25.823055+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/now-the-properties-of-businessmen-whose-taxes-remain-unpaid-cannot-be-auctioned-the-first-right-belongs-to-the-government-and-only-to-the-bank.html",
+    "headline": "अब कर बाँकी रहेका व्यवसायीका सम्पत्ति लिलाम गर्न नपाइने, पहिलो हक सरकारको, अनि मात्र बैंकको !",
+    "sent_at": "2026-12-11T06:32:29.698897+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90423/24-hour-specialist-service-for-remote-patients-doctors-can-open-their-own-virtual-clinic",
+    "headline": "Tcare Nepal Launches Virtual Clinic Service for Remote Areas",
+    "sent_at": "2026-12-11T06:32:33.486296+00:00"
   }
 ]
