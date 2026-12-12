@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/231601",
-    "headline": "बजार पुँजीकरण ४५ खर्ब नाघ्यो, कारोबार रकममा भने गिरावट",
-    "sent_at": "2026-12-05T09:46:33.451726+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bankingkhabar.com/archives/170974",
     "headline": "नेपालका बैंकमा १.५६ खर्ब लगानीयोग्य रकम थुप्रियो, भारतमा तरलता अभाव किन?",
     "sent_at": "2026-12-05T09:46:34.208344+00:00"
@@ -7915,5 +7909,10 @@
     "headline": "डाटा सेन्टरका नाममा मुस्ताङ अमेरिकालाई जिम्मा लगाउन खोजियो :  विप्लव",
     "sent_at": "2026-12-12T11:16:39.810142+00:00",
     "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/share-investors-lose-rs-298-billion-as-nepse-falls-below-2600-points-in-a-w-56-38.html",
+    "headline": "Share investors lose Rs 29.8 billion as NEPSE falls below 2,600 points in a week",
+    "sent_at": "2026-12-12T11:31:49.755149+00:00"
   }
 ]
