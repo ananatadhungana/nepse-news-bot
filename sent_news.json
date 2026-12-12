@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133235",
-    "headline": "एक हप्ताको अवधिमा सुनको मूल्य ४९०० रुपैयाँले बढ्यो, यस्ताे छ बढ्नुकाे कारण ?",
-    "sent_at": "2026-12-04T23:46:37.989245+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231564",
-    "headline": "चहलपहलसँगै व्यवसायीमा उत्साह",
-    "sent_at": "2026-12-05T00:02:13.172136+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89579/impact-of-westerly-winds-light-rain-and-snowfall-likely-in-these-five-provinces-today",
-    "headline": "Weather Forecast: Western Winds Affecting Nepal, Possibility of Rain and Snow in Various Regions",
-    "sent_at": "2026-12-05T00:32:01.181629+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261205060917.html",
-    "headline": "महँगीको असर रायो सागमा : बजारमा आउँछ मुठामा, किनबेच हुन्छ किलोमा",
-    "sent_at": "2026-12-05T00:32:05.048670+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/nrb-makes-approval-mandatory-for-banks-issuing-rights-shares-89-90.html",
-    "headline": "NRB makes approval mandatory for banks issuing rights shares",
-    "sent_at": "2026-12-05T00:32:08.048850+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89392",
-    "headline": "Exporters seek govt support",
-    "sent_at": "2026-12-05T01:16:41.695939+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2070936/investment-expands-in-gavar-valley-as-tourists-increase",
     "headline": "पर्यटक बढेपछि गाभर भ्यालीमा लगानी विस्तार",
     "sent_at": "2026-12-05T01:32:00.410005+00:00"
@@ -7917,5 +7886,38 @@
     "link": "https://risingnepaldaily.com/news/89677",
     "headline": "Drop in Karnali river water level alarms locals",
     "sent_at": "2026-12-12T04:04:25.209557+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90561/demand-for-15-day-explanation-for-breaking-11-contracts-of-pushpalal-highway",
+    "headline": "Gorkha Highway Office Issues Notice to 11 Contractors for Unfinished Work",
+    "sent_at": "2026-12-12T04:31:45.847908+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313460",
+    "headline": "मध्यपूर्वको तनाव मत्थर हुने अपेक्षासँगै कच्चा तेलको मूल्यमा उच्च गिरावट",
+    "sent_at": "2026-12-12T04:31:45.847933+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611244/economic-journalism-should-play-a-role-in-creating-a-positive-economic-environment-rajendra-malla",
+    "headline": "आर्थिक पत्रकारिताले सकारात्मक आर्थिक वातावरण निर्माणमा भूमिका खेल्नुपर्छ : राजेन्द्र मल्ल",
+    "sent_at": "2026-12-12T04:31:46.527971+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232404",
+    "headline": "सडक निर्माण प्रक्रिया अगाडि बढ्ने",
+    "sent_at": "2026-12-12T04:31:50.214231+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/153009/",
+    "headline": "भोटेकोशी बाढीले अर्थतन्त्रको वृद्धिदर एक प्रतिशत बिन्दुले घटाउने, निजी क्षेत्रको क्षति २ खर्ब ५४ अर्ब",
+    "sent_at": "2026-12-12T04:31:53.214396+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/12/141873/",
+    "headline": "नेपालमा माछापालनको प्रचुर सम्भावना, परम्परागत खेतीबाट व्यावसायिक उत्पादनतर्फ जानुपर्ने सुझाव",
+    "sent_at": "2026-12-12T04:31:53.935219+00:00"
   }
 ]
