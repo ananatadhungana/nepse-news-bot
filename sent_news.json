@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/229529/",
-    "headline": "हुन्डीमा बैंक खाताको दुरुपयोग, खाता खोलेको एक वर्षभित्रै ४० प्रतिशत शंकास्पद रिपोर्ट",
-    "sent_at": "2026-12-05T11:32:09.609338+00:00"
-  },
-  {
     "link": "https://www.thahakhabar.com/detail/313049",
     "headline": "दुई अध्यादेश होल्ड गरेका राष्ट्रपतिलाई बालेन सरकारले फेरि पठायो अर्को अध्यादेश",
     "sent_at": "2026-12-05T11:57:12.610631+00:00"
@@ -7914,5 +7909,10 @@
     "headline": "Budget to be allocated based on needs and priorities: FinMin Wagle",
     "sent_at": "2026-12-12T12:32:02.746959+00:00",
     "dup": true
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69542",
+    "headline": "‘Our Tax, Our Future’: How Nepal’s ‘Citizen Budget’ puts public finance in people's hands",
+    "sent_at": "2026-12-12T13:16:40.179146+00:00"
   }
 ]
