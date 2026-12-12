@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261205205243.html",
-    "headline": "आर्थिक कूटनीतिबारे नवनियुक्त राजदूतहरुसँग महासंघको छलफल, नेसन फर्स्ट अवधारणामा ५ बुँदे कार्ययोजना प्रस्ताव",
-    "sent_at": "2026-12-05T15:31:35.643472+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/world/2026/12/05/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations",
-    "headline": "World Bank aims to match record $100 billion funding round for poorest nations",
-    "sent_at": "2026-12-05T15:46:25.712805+00:00"
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/231633",
     "headline": "भोटेकोशी बाढी : ज्येष्ठ नागरिक, सुत्केरी र बालबालिकालाई सहयोग",
     "sent_at": "2026-12-05T16:31:43.915207+00:00",
@@ -7911,5 +7901,16 @@
     "link": "https://bizmandu.com/content/20261212223905.html",
     "headline": "किशोरजंग इन्टरनेशनलको प्रस्टीकरण, ‘सहजकर्ता  वा स्थानीय साझेदारका रूपमा काम गर्न खोजेका हौं’",
     "sent_at": "2026-12-12T17:01:56.844665+00:00"
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/232465",
+    "headline": "बर्दियामा साढे तीन करोड रुपियाँको बंगुर बधशाला बन्दै",
+    "sent_at": "2026-12-12T18:46:25.336480+00:00"
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/232458",
+    "headline": "होटल तथा लजमा सुरक्षा व्यवस्थामा कडाइ गर्न सरकारको निर्देशन",
+    "sent_at": "2026-12-12T18:46:28.336635+00:00",
+    "dup": true
   }
 ]
