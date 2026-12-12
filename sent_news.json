@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2070978/151-metric-tons-of-apples-exported-from-dolpa-earning-rs-10-million",
-    "headline": "डोल्पाबाट १५१ मेट्रिक टन स्याउ निर्यात, एक करोड आम्दानी",
-    "sent_at": "2026-12-05T04:02:23.280218+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510071.html",
-    "headline": "सीआईबीको कारबाहीपछि यातायात विभागमा नयाँ नेतृत्व, महानिर्देशक बने डा. पौडेल",
-    "sent_at": "2026-12-05T04:31:42.910148+00:00"
-  },
-  {
     "link": "https://english.onlinekhabar.com/declare-missing-flood-victim-dead.html",
     "headline": "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
     "sent_at": "2026-12-05T04:31:46.698857+00:00"
@@ -7916,6 +7906,17 @@
     "link": "https://peoplesreview.com.np/2026/12/12/khokana-fast-track-dispute-sc-orders-win-win-settlement/",
     "headline": "Khokana Fast-track dispute: SC orders win-win settlement",
     "sent_at": "2026-12-12T07:31:59.841825+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newbusinessage.com/story/50982/",
+    "headline": "Building a Market for Productive Capital",
+    "sent_at": "2026-12-12T08:02:24.117222+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50981/",
+    "headline": "PDNA Estimates Rasuwa-Bhotekoshi Flood Recovery Needs at Rs 706.65 Billion",
+    "sent_at": "2026-12-12T08:02:27.117387+00:00",
     "dup": true
   }
 ]
