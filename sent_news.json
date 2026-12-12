@@ -1,22 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/politics/293140-2026-12-5-12-22-55",
-    "headline": "स्विट्जरल्यान्ड सरकारबाट प्राप्त हुने १९.९८ मिलियन स्वीस फ्र्याङ्क अनुदान स्वीकार (मन्त्रिपरिषद्का निर्णयसहित)",
-    "sent_at": "2026-12-05T12:31:43.971772+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/268745",
-    "headline": "भर्चुअल माध्यमबाट बसेको मन्त्रिपरिषद्का पाँच निर्णय, लगानी सहजीकरणलगायतका अध्यादेश जारी गर्न सिफारिस",
-    "sent_at": "2026-12-05T12:31:46.972012+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89412",
-    "headline": "Govt to accept 19.98 million Swiss francs in grant",
-    "sent_at": "2026-12-05T12:31:46.972156+00:00",
-    "dup": true
-  },
-  {
     "link": "https://newbusinessage.com/story/50914/",
     "headline": "Cabinet Approves Bill to Overhaul Foreign Employment Act",
     "sent_at": "2026-12-05T12:46:32.488513+00:00",
@@ -7911,5 +7894,21 @@
     "link": "http://english.ratopati.com/story/90658/release-of-payment-for-indigent-treatment-that-was-halted-due-to-contract-renewal-delay",
     "headline": "Health Insurance Board Pays Rs 330 Million for Poor Citizen Treatment",
     "sent_at": "2026-12-12T14:32:02.913929+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611365/five-point-decision-for-reconstruction-of-bhotekoshi-flood-affected-areas-and-promotion-of-tourism",
+    "headline": "भोटेकोशी बाढीप्रभावित क्षेत्रको पुनःनिर्माण र पर्यटन प्रवर्द्धनका लागि पाँचबुँदे निर्णय",
+    "sent_at": "2026-12-12T15:02:08.478202+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313498",
+    "headline": "सिमकोटमा विद्युत् अभाव, विद्यार्थीको पढाइदेखि व्यापारसम्म प्रभावित",
+    "sent_at": "2026-12-12T15:02:11.478485+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/sugarcane-price-fixation-stalls-as-farmers-press-for-higher-support-rate-30-78.html",
+    "headline": "Sugarcane price fixation stalls as farmers press for higher support rate",
+    "sent_at": "2026-12-12T15:02:12.472592+00:00"
   }
 ]
