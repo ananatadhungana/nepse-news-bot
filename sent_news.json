@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/170959",
-    "headline": "निक्षेपको दबाबमा भारतीय बैंक, ऋणपत्र जारी गर्न आरबीआईको नयाँ प्रस्ताव",
-    "sent_at": "2026-12-05T05:02:02.638605+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/170966",
-    "headline": "२४ खर्बका २३ आयोजना लगानीको खोजीमा, कुन परियोजनामा कति पुँजी चाहिन्छ ?",
-    "sent_at": "2026-12-05T05:31:44.524894+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/05/787408/municipality-visits-farmers-doorsteps-to-identify-the-real-situation-of-orange-farming/",
-    "headline": "सुन्तलाखेतीको वास्तविक अवस्था पहिचान गर्न किसानका घरदैलोमा नगरपालिका",
-    "sent_at": "2026-12-05T05:46:43.053225+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510084.html",
-    "headline": "दूध बेचेर लागत उठेन, तेह्रथुमका किसानले प्रतिलिटर ७५ रुपैयाँ माग्दै आन्दोलन गर्ने",
-    "sent_at": "2026-12-05T05:46:47.010795+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/510086.html",
     "headline": "२८ वर्ष पुरानो मासु जाँच ऐन कार्यान्वयनमा आयो: उपत्यकामा २५ सुपरीवेक्षक खटाइँदै",
     "sent_at": "2026-12-05T06:16:38.937859+00:00"
@@ -7918,6 +7898,28 @@
     "link": "http://english.ratopati.com/story/90605/laminar-investing-3-billion-in-factory-expansion",
     "headline": "Laminar to Invest NPR 3 Billion for Factory Expansion",
     "sent_at": "2026-12-12T08:21:49.083470+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611292/new-form-of-digital-fraud-transaction-not-successful-get-your-money-back",
+    "headline": "डिजिटल ठगीको नयाँ स्वरूप : ‘कारोबार सफल भएन, पैसा फिर्ता लिनुहोस्’",
+    "sent_at": "2026-12-12T08:46:38.264573+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90603/new-form-of-digital-fraud-transaction-not-successful-get-your-money-back",
+    "headline": "Digital Scams: Refund Scams and OTP Phishing Explained",
+    "sent_at": "2026-12-12T08:46:41.264742+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611300/private-sector-is-the-main-driver-of-economic-growth-vice-president-bhatt",
+    "headline": "निजी क्षेत्र नै आर्थिक वृद्धिको मुख्य संवाहक : उपाध्यक्ष भट्ट",
+    "sent_at": "2026-12-12T08:46:42.039447+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90611/private-sector-is-the-main-driver-of-economic-growth-vice-president-bhatt",
+    "headline": "National Planning Commission Vice Chairman Dr. Gunakar Bhatta States Private Sector is Key Driver of Nepal's Economic Growth",
+    "sent_at": "2026-12-12T08:46:45.039592+00:00",
     "dup": true
   }
 ]
