@@ -1,40 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/60-mw-hydropower-plan-takes-shape-at-gididaha-in-jumla-67-51.html",
-    "headline": "60 MW hydropower plan takes shape at Gididaha in Jumla",
-    "sent_at": "2026-12-04T13:32:31.233232+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/automobiles/404026",
-    "headline": "बुटवल र इटहरीमा 'चांगान नेभो क्यु ५' सार्वजनिक",
-    "sent_at": "2026-12-04T13:32:34.932865+00:00"
-  },
-  {
-    "link": "https://www.bbc.com/nepali/watch/ck9d7v8wz4pqo?at_medium=RSS&at_campaign=rss",
-    "headline": "३६ घण्टापछि तुइनमार्फत् पानीजहाजका चालकदलको उद्धार",
-    "sent_at": "2026-12-04T13:32:38.660970+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/society/293091-2026-12-4-13-54-19",
-    "headline": "त्रिविको जग्गामा बनेका नर्सरी र पेट्रोल पम्प सुरक्षाकर्मी लगाएर हटाइँदै, ल्याब र क्यानसँग नयाँ सम्झौताको तयारी",
-    "sent_at": "2026-12-04T14:02:40.812876+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89547/if-a-public-body-is-financially-liable-the-arbitrators-decision-will-not-be-contrary-to-public-policy",
-    "headline": "Supreme Court Clarifies Arbitration Decisions Not Against Public Policy Solely Due to Financial Liability",
-    "sent_at": "2026-12-04T14:02:44.589794+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/speaker-aryal-expresses-commitment-to-pass-education-bill-quickly/",
-    "headline": "सभामुख अर्यालले जनाए शिक्षा विधेयक छिटो पारित गराउने प्रतिबद्धता",
-    "sent_at": "2026-12-04T14:02:48.414120+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509080",
-    "headline": "काम नगर्ने ठेकेदारसँग सम्झौता तोड्दै कोसी सरकार, ११ आयोजनाका ठेक्का तोड्न सूचना",
-    "sent_at": "2026-12-04T14:02:52.175836+00:00"
-  },
-  {
     "link": "https://myrepublica.nagariknetwork.com/news/exports-rise-at-birgunj-border-but-trade-deficit-widens-to-rs-335-billion-55-32.html",
     "headline": "Exports rise at Birgunj border, but trade deficit widens to Rs 335 billion",
     "sent_at": "2026-12-04T14:02:55.175994+00:00",
@@ -7916,5 +7881,44 @@
     "link": "https://risingnepaldaily.com/news/89665",
     "headline": "Gold shortage spurs black market trade",
     "sent_at": "2026-12-12T01:02:06.148642+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232369",
+    "headline": "सञ्चालनमा आउँदै ‘नेप्से प्लस’",
+    "sent_at": "2026-12-12T01:31:51.682190+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://himalpress.com/2026/12/expansion-of-trading-companies-in-egg-marketing-claims-to-benefit-farmers-and-consumers/",
+    "headline": "अण्डा बजारीकरणमा ट्रेडिङ कम्पनीको विस्तार, किसान र उपभोक्तालाई लाभ पुग्ने दाबी",
+    "sent_at": "2026-12-12T01:31:51.682215+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261212070035.html",
+    "headline": "काठमाडौंमा थप बिजुली भित्र्याउन सकिने, प्रसारण क्षमता ६०० बाट ११०० एम्पियरमा अपग्रेड",
+    "sent_at": "2026-12-12T01:31:53.186141+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232367",
+    "headline": "सम्पत्ति लिलामीमा बैङ्कलाई सहज",
+    "sent_at": "2026-12-12T01:31:56.186334+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611212/new-marketing-of-eggs-fair-prices-for-farmers-and-consumers",
+    "headline": "अण्डाको नयाँ बजारीकरणः किसान र उपभोक्तालाई उचित मूल्य",
+    "sent_at": "2026-12-12T01:31:56.186364+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/hotline-1137-launched-to-address-public-transport-ride-sharing-grievances-64-75.html",
+    "headline": "Hotline 1137 launched to address public transport, ride-sharing grievances",
+    "sent_at": "2026-12-12T01:31:57.067922+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/nepals-168-billion-biodiversity-plan-faces-139-billion-funding-gap-47-75.html",
+    "headline": "Nepal’s $1.68 billion biodiversity plan faces $1.39 billion funding gap",
+    "sent_at": "2026-12-12T01:32:00.943243+00:00"
   }
 ]
