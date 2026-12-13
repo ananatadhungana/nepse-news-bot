@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/230707/",
-    "headline": "शीर्ष १० आम्दानी गर्ने कम्पनीमा ऋणपत्र र म्युचुअल फण्डको वर्चस्व",
-    "sent_at": "2026-12-06T14:31:56.676306+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509225",
-    "headline": "नेपाल र कतारबीच विकास सहकार्य तथा साझेदारीलाई थप सुदृढ बनाउने विषयमा छलफल",
-    "sent_at": "2026-12-06T14:46:43.990118+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/govt-advised-to-lease-closed-gorakhkali-rubber-udyog-to-private-sector-94-71.html",
-    "headline": "Govt advised to lease closed Gorakhkali Rubber Udyog to private sector",
-    "sent_at": "2026-12-06T14:46:47.953569+00:00"
-  },
-  {
     "link": "https://theannapurnaexpress.com/story/69372",
     "headline": "Various sections under Benighat-Aarukhet-Larke route reopened after 67 days of disruptions",
     "sent_at": "2026-12-06T15:16:26.384636+00:00",
@@ -7919,6 +7904,23 @@
     "link": "https://www.ratopati.com/story/611559/grant-agreements-signed-with-2167-flood-affected-beneficiaries",
     "headline": "बाढी प्रभावित दुई हजार १६७ लाभग्राहीसँग अनुदान सम्झौता",
     "sent_at": "2026-12-13T15:02:36.430689+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89728",
+    "headline": "Govt ready to solve problems facing realty businesspersons: Finance Minister",
+    "sent_at": "2026-12-13T15:31:48.077429+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2076628/the-government-itself-entered-the-fray-to-trade-in-gravel-and-stones",
+    "headline": "गिट्टी-ढुङ्गा व्यापार गर्न सरकार आफैं उत्रियो मैदानमा",
+    "sent_at": "2026-12-13T15:31:49.109501+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/tourism/404764",
+    "headline": "अब उडान २ घण्टा ढिला भए खाना खुवाउनुपर्ने, अर्कोमा पठाउँदा थप शुल्क लिन नपाइने",
+    "sent_at": "2026-12-13T15:31:52.109775+00:00",
     "dup": true
   }
 ]
