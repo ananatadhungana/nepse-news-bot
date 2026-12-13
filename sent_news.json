@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/609819/farmers-of-kanchanpur-are-becoming-self-reliant-through-turmeric-farming",
-    "headline": "बेसार खेतीबाट आत्मनिर्भर बन्दै कञ्चनपुरका किसान",
-    "sent_at": "2026-12-05T23:31:50.142782+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133237",
-    "headline": "भोटेकोशी बाढीको धक्का : प्रभावित हाइड्रोपावरको शेयर मूल्य अझै उठेन",
-    "sent_at": "2026-12-06T00:02:00.231409+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133218",
-    "headline": "भारतबाट प्राप्त हुने सहुलियत ऋणको भित्री अंकगणित: २ खर्ब ४० अर्बको घोषणामा कसलाई फाइदा, कसलाई भार ?",
-    "sent_at": "2026-12-06T00:02:04.125309+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231644",
-    "headline": "‘गेमचेन्जर’ परियोजनामा लगानी खोजिँदै",
-    "sent_at": "2026-12-06T00:31:34.320896+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizmandu.com/content/20261206061024.html",
     "headline": "उपेक्षित र अपहेलित उपभोक्ता वर्ग: मूल्य, गुणस्तर र तौलमा ठगिँदै, राज्यको प्राथमिकताबाहिर नागरिकको अधिकार",
     "sent_at": "2026-12-06T00:31:35.022540+00:00"
@@ -7912,5 +7891,26 @@
     "link": "https://myrepublica.nagariknetwork.com/news/bafia-tightens-rules-on-dormant-deposits-and-insider-lending-29-90.html",
     "headline": "BAFIA tightens rules on dormant deposits and insider lending",
     "sent_at": "2026-12-13T01:01:57.078756+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69544",
+    "headline": "Belgium's prime minister resigns after failed budget negotiations",
+    "sent_at": "2026-12-13T01:31:49.949066+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232476",
+    "headline": "क्लिङ्कर ढुवानीमा विद्युतीय टिप्पर",
+    "sent_at": "2026-12-13T01:31:53.824291+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232475",
+    "headline": "विद्युत् व्यापारमा निजी लगानीलाई प्रवेश",
+    "sent_at": "2026-12-13T01:31:56.824448+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232473",
+    "headline": "सुपर न्यादीको जलमार्ग परीक्षण सुरु",
+    "sent_at": "2026-12-13T01:31:57.701740+00:00"
   }
 ]
