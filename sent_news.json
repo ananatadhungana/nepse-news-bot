@@ -1,41 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2071335/seven-provinces-should-become-economic-engines",
-    "headline": "सात आर्थिक इन्जिन बन्नुपर्छ प्रदेशहरू",
-    "sent_at": "2026-12-06T04:16:32.701064+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/609849/lets-fight-against-any-financial-criminals-who-rob-the-country-and-its-citizens-financially-oppressed-organization",
-    "headline": "देश र नागरिकलाई लुट्ने जुनसुकै वित्तीय अपराधीहरूका विरुद्ध सङ्घर्ष गरौँ : वित्तीय उत्पीडित संगठन",
-    "sent_at": "2026-12-06T04:31:37.597059+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89721/lets-fight-against-any-financial-criminals-who-rob-the-country-and-its-citizens-financially-oppressed-organization",
-    "headline": "Financial Oppressed and Farmer-Labor Organization Nepal Appeals Against Financial Criminals",
-    "sent_at": "2026-12-06T04:31:40.597201+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/06/797878/",
-    "headline": "लक्ष्य हासिल गर्न चुनौती",
-    "sent_at": "2026-12-06T04:31:41.389091+00:00"
-  },
-  {
-    "link": "https://www.gorkhapatraonline.com/news/231680",
-    "headline": "माटोको कडापन सुधारमा जोड",
-    "sent_at": "2026-12-06T04:31:45.131401+00:00"
-  },
-  {
-    "link": "https://www.gorkhapatraonline.com/news/231673",
-    "headline": "धानमा आगजनी १८ कठाको बाली नष्ट",
-    "sent_at": "2026-12-06T04:31:48.880095+00:00"
-  },
-  {
-    "link": "https://kathmandupress.com/detail/132570",
-    "headline": "विपद्को कारण गोरखामा मुख्य राजमार्ग अवरुद्ध",
-    "sent_at": "2026-12-06T04:46:53.473230+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/509772.html",
     "headline": "२० अर्बको ग्यास पाइपलाइन अनुदानमा बनाइदिन भारतसँग प्रस्ताव: १ महिनाभित्र प्राविधिक अध्ययन सक्न जिम्मेवारी",
     "sent_at": "2026-12-06T04:46:57.187763+00:00"
@@ -7915,5 +7879,41 @@
     "link": "https://www.gorkhapatraonline.com/news/232521",
     "headline": "उद्योग थपिएपछि थप विद्युत् आवश्यक",
     "sent_at": "2026-12-13T05:02:35.886461+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100007980",
+    "headline": "नेपालमा इन्टरप्राइज प्रविधि बजार विस्तार गर्दै लेनोभो, सर्भरदेखि एआई पूर्वाधारसम्मका समाधानमा जोड",
+    "sent_at": "2026-12-13T05:32:14.727226+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100007976",
+    "headline": "वैदेशिक रोजगारीका पीडितको उजुरी अब अनलाइनबाटै, ५६५ जनालाई प्रशिक्षण",
+    "sent_at": "2026-12-13T05:32:18.573216+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611434/floods-cause-loss-of-700000-workdays-of-employment-367-percent-of-households-unemployed",
+    "headline": "बाढीले ७ लाख कार्यदिनको रोजगारी गुम्यो, ३६.७ प्रतिशत घरमुली बेरोजगार",
+    "sent_at": "2026-12-13T05:32:29.706215+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/222935/",
+    "headline": "रसुवा बाढीको महाविनाश: जलविद्युत् क्षेत्रमा १ खर्ब ३२ अर्बको क्षति, कुन आयोजना कति प्रभावित ?",
+    "sent_at": "2026-12-13T05:32:32.706365+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611433/bhotekoshi-flood-destroys-1205-hectares-of-land-washes-away-habitat-of-8-protected-wildlife-species",
+    "headline": "भोटेकोशी बाढीले १ हजार २०५ हेक्टर जमिन ध्वस्त, ८ संरक्षित वन्यजन्तुको बासस्थान बग्यो",
+    "sent_at": "2026-12-13T05:32:33.511038+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269298",
+    "headline": "२९ कम्पनीको साढे ३२ अर्बको हकप्रद सेयर पाइपलाइनमा, तीन कम्पनी निष्काशनको अन्तिम तयारीमा",
+    "sent_at": "2026-12-13T05:32:37.337616+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/the-price-of-gold-increased-by-4300-how-much-per-tola.html",
+    "headline": "सुनको मूल्य ४ हजार ३ सयले बढ्यो, तोलाको कति ?",
+    "sent_at": "2026-12-13T05:32:41.251326+00:00"
   }
 ]
