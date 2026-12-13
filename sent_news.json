@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://theannapurnaexpress.com/story/69372",
-    "headline": "Various sections under Benighat-Aarukhet-Larke route reopened after 67 days of disruptions",
-    "sent_at": "2026-12-06T15:16:26.384636+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthasarokar.com/2026/12/what-is-the-controversy-surrounding-the-loan-scandal-related-to-citizens-bank-seen-on-social-media.html",
     "headline": "सामाजिक संजालमा देखिएको सिटिजन्स बैंकसम्बन्धि ‘ऋण काण्ड’को विवाद के हो ?",
     "sent_at": "2026-12-06T15:31:55.510025+00:00"
@@ -7922,5 +7916,10 @@
     "headline": "अब उडान २ घण्टा ढिला भए खाना खुवाउनुपर्ने, अर्कोमा पठाउँदा थप शुल्क लिन नपाइने",
     "sent_at": "2026-12-13T15:31:52.109775+00:00",
     "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261213185504.html",
+    "headline": "‘बिल्ड नेपाल एक्स्पो’ २० हजारले गरे अवलोकन, घरजग्गा व्यवसायी कारोबार बढ्नेमा आशावादी",
+    "sent_at": "2026-12-13T16:01:53.425945+00:00"
   }
 ]
