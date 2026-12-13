@@ -1,35 +1,5 @@
 [
   {
-    "link": "https://baahrakhari.com/detail/509151",
-    "headline": "बहराइन दिनारको मूल्य कति छ ?",
-    "sent_at": "2026-12-06T00:31:38.736886+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89421",
-    "headline": "Real estate deals up 38% in Q1",
-    "sent_at": "2026-12-06T00:46:20.152652+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/06/scammers-pose-as-bank-officials-in-video-calls-to-steal-money",
-    "headline": "Scammers pose as bank officials in video calls to steal money",
-    "sent_at": "2026-12-06T01:01:55.758740+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231652",
-    "headline": "सतबाँझमा ‘नाफा’ आयोजना सञ्चालन",
-    "sent_at": "2026-12-06T01:16:24.771139+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231655",
-    "headline": "अनुमतिको प्रतीक्षामा एकहत्तर अर्बको ‘आइपिओ’",
-    "sent_at": "2026-12-06T01:31:45.521804+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231654",
-    "headline": "दुधको मूल्य बढाउने तयारी : प्रतिलिटर दस रुपियाँ बढाउन सिफारिस",
-    "sent_at": "2026-12-06T01:31:49.377201+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/510138.html",
     "headline": "हर्मुजमा पाँच तेल ट्याङ्करमा विस्फोट, बेरुतमा झडप र रियादतर्फ आएको ड्रोन खसालियो",
     "sent_at": "2026-12-06T01:31:53.305703+00:00"
@@ -7912,5 +7882,35 @@
     "headline": "सुन्धारा घटनापछि सरकारले भन्यो : होटलदेखि स्पामा ग्राहक र भिजिटरको विवरण अनिर्वाय राख्नुपर्ने",
     "sent_at": "2026-12-13T02:01:59.632341+00:00",
     "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231952/",
+    "headline": "गाउँमा घट्दै कोदोको उत्पादन, सहरका पाँचतारे होटलसम्म बढ्दै माग",
+    "sent_at": "2026-12-13T02:31:47.793784+00:00"
+  },
+  {
+    "link": "https://www.bbc.com/nepali/articles/cqx2x6rr3xk7o?at_medium=RSS&at_campaign=rss",
+    "headline": "बाढीले समाप्त पारेको त्रिशूलीको रैथाने 'असला माछा फर्किन्छ' तर कहिले",
+    "sent_at": "2026-12-13T02:31:51.586922+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611398/lets-form-a-government-that-creates-prosperity-not-development-spending",
+    "headline": "विकास खर्च गर्ने होइन, समृद्धि सिर्जना गर्ने सरकार बनाऔँ",
+    "sent_at": "2026-12-13T02:31:55.379744+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/13/799425/",
+    "headline": "नेपालमा खाद्य, जल र ऊर्जा संकटको खतरा",
+    "sent_at": "2026-12-13T02:31:59.210866+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231937/",
+    "headline": "गेटा विश्वविद्यालय यसै वर्ष सञ्चालन हुन्छ, अनशन तोडेर सहकार्य गर्न डा. केसीलाई शिक्षामन्त्रीको आग्रह",
+    "sent_at": "2026-12-13T02:32:02.808034+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611395/dalit-entrepreneurs-now-get-up-to-rs-5-lakh-in-grants-extensive-changes-in-working-procedures",
+    "headline": "दलित उद्यमीलाई अब ५ लाखसम्म अनुदान, कार्यविधिमा व्यापक हेरफेर",
+    "sent_at": "2026-12-13T02:32:06.578328+00:00"
   }
 ]
