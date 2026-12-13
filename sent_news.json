@@ -1,46 +1,5 @@
 [
   {
-    "link": "https://newbusinessage.com/story/50923/",
-    "headline": "Stakeholders Call for Reforms to Restore Trust in Microfinance Sector",
-    "sent_at": "2026-12-06T13:31:50.575233+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97258",
-    "headline": "होर्मुजमा तेल ट्यांकरमा आगलागी, समुद्री बारुदी सुरुङमा ठोक्किएको इरानको दाबी",
-    "sent_at": "2026-12-06T13:31:54.325365+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231738",
-    "headline": "परिवहन बीमालाई एकीकृत र व्यवस्थित बनाइँदै, ४८ प्रकारका वस्तुको बीमादर प्रस्ताव",
-    "sent_at": "2026-12-06T13:31:57.886454+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510252.html",
-    "headline": "विद्युत् प्राधिकरण ऐन अध्यादेश: प्राधिकरणलाई ४ टुक्रा बनाइने, ९० दिनभित्र पीपीए टुङ्ग्याउनुपर्ने",
-    "sent_at": "2026-12-06T13:32:01.715291+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/automobiles/404140",
-    "headline": "चांगनको 'नेभो एक्स कन्सेप्ट' सार्वजनिक, के छन् विशेषता?",
-    "sent_at": "2026-12-06T13:32:05.464509+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69371",
-    "headline": "Bhotekoshi floods: Families of 35 missing people declared dead to receive relief aid",
-    "sent_at": "2026-12-06T14:02:08.770338+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230733/",
-    "headline": "सबैलाई बैंकिङ कसुर लगाउने हो भने कोही पनि बच्दैनन् : मनोज ज्ञवाली [भिडियोसहित]",
-    "sent_at": "2026-12-06T14:02:09.688252+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97260",
-    "headline": "बीमा शुल्कमा सावधिक बीमालेखको हिस्सा सबैभन्दा बढी",
-    "sent_at": "2026-12-06T14:31:53.157502+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/12/230707/",
     "headline": "शीर्ष १० आम्दानी गर्ने कम्पनीमा ऋणपत्र र म्युचुअल फण्डको वर्चस्व",
     "sent_at": "2026-12-06T14:31:56.676306+00:00"
@@ -7916,6 +7875,50 @@
     "link": "https://myrepublica.nagariknetwork.com/news/airlines-companies-asked-to-improve-management-of-flight-services-10-76.html",
     "headline": "Airlines companies asked to improve management of flight services",
     "sent_at": "2026-12-13T14:32:13.254206+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97412",
+    "headline": "निजगढ विमानस्थल अझै अन्योलमा, बालेनले साँच्चै बनाउलान् ?",
+    "sent_at": "2026-12-13T15:02:21.855029+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232073/",
+    "headline": "क्रिप्टोकरेन्सी कारोबार गरेको आरोपमा दुई जना पक्राउ",
+    "sent_at": "2026-12-13T15:02:25.552803+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2076617/two-arrested-for-crypto-transactions-worth-over-rs-40-million",
+    "headline": "चार करोड भन्दा बढी रुपैयाँको क्रिप्टो कारोबार गरेको आरोपमा दुई जना पक्राउ",
+    "sent_at": "2026-12-13T15:02:28.552958+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/78-percent-of-sanga-dhulikhel-road-expansion-completed-project-seeks-seven--82-70.html",
+    "headline": "78 percent of Sanga-Dhulikhel road expansion completed; project seeks seven-month extension",
+    "sent_at": "2026-12-13T15:02:28.552983+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://baahrakhari.com/detail/509986",
+    "headline": "चार महिनामै बिमितले नवीकरणमा तिरे सात अर्ब बढी रकम",
+    "sent_at": "2026-12-13T15:02:29.528836+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/13/1057850/",
+    "headline": "बाढी प्रभावित दुई हजार १६७ लाभग्राहीसँग अनुदान सम्झौता",
+    "sent_at": "2026-12-13T15:02:33.430518+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2076612/finance-minister-says-government-will-address-problems-of-real-estate-entrepreneurs",
+    "headline": "अर्थमन्त्री भन्छन्- सरकारले घरजग्गा व्यवसायीका समस्या सम्बोधन गर्छ",
+    "sent_at": "2026-12-13T15:02:36.430663+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/611559/grant-agreements-signed-with-2167-flood-affected-beneficiaries",
+    "headline": "बाढी प्रभावित दुई हजार १६७ लाभग्राहीसँग अनुदान सम्झौता",
+    "sent_at": "2026-12-13T15:02:36.430689+00:00",
     "dup": true
   }
 ]
