@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/12/510138.html",
-    "headline": "हर्मुजमा पाँच तेल ट्याङ्करमा विस्फोट, बेरुतमा झडप र रियादतर्फ आएको ड्रोन खसालियो",
-    "sent_at": "2026-12-06T01:31:53.305703+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231657",
-    "headline": "नवप्रवर्तन समृद्धिको मार्ग",
-    "sent_at": "2026-12-06T01:46:40.497993+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510144.html",
-    "headline": "७१ अर्बको सेयर बजारमा प्रवेश तयारी, ११२ कम्पनीको आइपिओ बोर्डमा अड्कियो",
-    "sent_at": "2026-12-06T01:46:43.498189+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalsamaya.com/detail/148238",
     "headline": "सन् २०२७ मा अस्ट्रेलियाको अर्थतन्त्र सुस्ताउने जोखिम, आर्थिक विज्ञहरूको चिन्ता",
     "sent_at": "2026-12-06T01:46:44.136701+00:00"
@@ -7912,5 +7896,22 @@
     "link": "https://www.ratopati.com/story/611395/dalit-entrepreneurs-now-get-up-to-rs-5-lakh-in-grants-extensive-changes-in-working-procedures",
     "headline": "दलित उद्यमीलाई अब ५ लाखसम्म अनुदान, कार्यविधिमा व्यापक हेरफेर",
     "sent_at": "2026-12-13T02:32:06.578328+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/231958/",
+    "headline": "अब सहज हुने छैन होटल तथा लजको बसाइ, एउटै कोठामा बस्न लिखित सहमति अनिवार्य",
+    "sent_at": "2026-12-13T03:02:11.605424+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/269284",
+    "headline": "उस्तै छ मध्यपहाडी लोकमार्गको सकसपूर्ण यात्रा, ठेक्का सम्झौता गरेको १० वर्षसम्म भएन कालोपत्र",
+    "sent_at": "2026-12-13T03:02:12.556514+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90678/dalit-entrepreneurs-now-get-up-to-rs-5-lakh-in-grants-extensive-changes-in-working-procedures",
+    "headline": "Ministry Amends Bhagat Sarvajeet Shilp Udyam Bikas Karyabidhi, 2082",
+    "sent_at": "2026-12-13T03:02:15.556706+00:00",
+    "dup": true
   }
 ]
