@@ -1,43 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/231698",
-    "headline": "उखुको मूल्य एक हजार २५ रुपियाँ बनाउन माग, किसान आान्दोलित",
-    "sent_at": "2026-12-06T08:32:00.702509+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231696",
-    "headline": "लिमीको ताक्चीमा हिमाली शहर स्थापनाको प्रारम्भिक अध्ययन सम्पन्न",
-    "sent_at": "2026-12-06T08:32:01.504784+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html",
-    "headline": "Technical study conducted in flood-affected areas of Dhaulagiri",
-    "sent_at": "2026-12-06T08:32:04.504985+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230624/",
-    "headline": "एक करोडको चेक अनादर मुद्दामा फरार पक्राउ",
-    "sent_at": "2026-12-06T08:32:05.454553+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261206133544.html",
-    "headline": "बैंकिङ कसुरमा फरार बस्नेत पक्राउ, सुनाइएको थियो करोड बिगो र ६ महिना कैदको फैसला",
-    "sent_at": "2026-12-06T08:32:08.454743+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingsamachar.com/news/180410/",
-    "headline": "आईपीओबाट उठेको पैसा निर्धारित परियोजनामै खर्च भए नभएको निगरानी गर्दैछौं: उपकार्यकारी निर्देशक गिरी",
-    "sent_at": "2026-12-06T08:32:09.444053+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510211.html",
-    "headline": "पूर्वाधार लगानी र सीप विकासमा जोड दिँदै परिसंघ, १०० अर्ब डलरको अर्थतन्त्र लक्ष्य",
-    "sent_at": "2026-12-06T08:32:13.431191+00:00"
-  },
-  {
     "link": "https://theannapurnaexpress.com/story/69357",
     "headline": "Experts' team conducts technical assessment of flood-hit areas",
     "sent_at": "2026-12-06T09:02:10.552669+00:00",
@@ -7917,5 +7879,42 @@
     "link": "https://www.onlinekhabar.com/2026/12/2076315/grant-of-up-to-rs-5-lakh-for-upgrading-traditional-enterprise-technology",
     "headline": "परम्परागत उद्यम प्रविधि स्तरोन्नतिमा ५ लाखसम्म अनुदान",
     "sent_at": "2026-12-13T09:02:53.724292+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/50993/",
+    "headline": "Government Tightens VAT Rules on Credit Purchases",
+    "sent_at": "2026-12-13T09:31:56.746317+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/179873/",
+    "headline": "‘इनोभेसन बढाउने हो भने बैंकले धितोबिनै कर्जा दिन सक्नुपर्छ’",
+    "sent_at": "2026-12-13T09:32:00.580129+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261213151330.html",
+    "headline": "१० दिनयता नेपाली बैंकमा निरन्तर साइबर अट्याक, २४सै घण्टा निगरानीमा, ‘पैसा चोरी भएको छैन’",
+    "sent_at": "2026-12-13T09:32:04.457677+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171269",
+    "headline": "सिटिजन्स बैंकको ध्यान कर्जा असुली र डिजिटल आम्दानीमा, सीईओले मागे नतिजा",
+    "sent_at": "2026-12-13T09:32:07.457833+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/13/rs-1-029-trillion-in-cooperative-savings-at-risk/",
+    "headline": "Rs 1.029 trillion in cooperative savings at risk",
+    "sent_at": "2026-12-13T09:32:08.260631+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/223028/",
+    "headline": "दिव्यज्योति हाइड्रोपावरले ल्याउँदै १ अर्ब १४ करोडको आईपीओ",
+    "sent_at": "2026-12-13T09:32:12.051700+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90742/divya-jyoti-hydropower-to-issue-ipo-worth-rs-114-billion",
+    "headline": "Divyajyoti Hydropower to Issue IPO Worth 1.14 Billion Rupees",
+    "sent_at": "2026-12-13T09:32:15.051908+00:00",
+    "dup": true
   }
 ]
