@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://risingnepaldaily.com/news/89458",
-    "headline": "Investors ready to sign LoI for infra projects",
-    "sent_at": "2026-12-06T23:46:19.098116+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/609982/the-swing-bridge-was-not-built-despite-spending-30-million-now-a-new-option-is-being-sought",
-    "headline": "तीन करोड खर्चिएर पनि बनेन घुमाउने पुल, अब नयाँ विकल्प खोजिँदै",
-    "sent_at": "2026-12-07T00:01:54.109850+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133262",
     "headline": "धितोपत्र बोर्डको अनिर्णयले प्राथमिक निष्कासन ‘प्यारालाइसिस’ : ४ महिनामा जम्मा ३ आईपीओ, पूँजी निर्माण रोकिदा अर्थतन्त्रमा बज्रपात",
     "sent_at": "2026-12-07T00:31:41.502012+00:00",
@@ -7923,5 +7912,16 @@
     "link": "https://baahrakhari.com/detail/510004",
     "headline": "युरोपियन युरोको मूल्य कति छ ?",
     "sent_at": "2026-12-14T00:31:38.541218+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611591/orange-production-worth-over-10-million-from-a-single-village",
+    "headline": "एउटै टोलबाट एक करोडभन्दा बढीको सुन्तला उत्पादन",
+    "sent_at": "2026-12-14T01:02:09.312323+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2076675/the-schedule-for-stopping-traffic-on-tuin-river-has-been-changed-it-will-be-closed-in-two-phases-from-today",
+    "headline": "तुइन खोलामा सवारी रोकिने समय तालिका फेरियो, आजदेखि दुई चरणमा बन्द हुने",
+    "sent_at": "2026-12-14T01:02:12.312490+00:00",
+    "dup": true
   }
 ]
