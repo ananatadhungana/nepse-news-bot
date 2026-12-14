@@ -1,35 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/231766",
-    "headline": "छ करोडका चार वटा शीतभण्डार अलपत्र",
-    "sent_at": "2026-12-07T01:31:52.023230+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/609999/tourists-visiting-dhorpatan-more-than-doubled-in-three-years",
-    "headline": "तीन वर्षमा दोब्बरभन्दा बढीले बढे ढोरपाटन पुग्ने पर्यटक",
-    "sent_at": "2026-12-07T01:31:55.866718+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2071872/former-teacher-sher-bahadur-enjoys-orange-farming-earns-rs-1-3-million-annually-from-garden-contracts",
-    "headline": "सुन्तलाखेतीमा रमाएका पूर्वशिक्षक शेरबहादुर, बगैँचा ठेक्काबाटै वार्षिक १३ लाख आम्दानी",
-    "sent_at": "2026-12-07T01:31:59.709026+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231764",
-    "headline": "सिमीले बढाउँदै आम्दानी",
-    "sent_at": "2026-12-07T01:32:03.383549+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510287.html",
-    "headline": "नेपालमै आइआइटीको पढाइ, कानुनदेखि सञ्चालन मोडेलसम्म टुंगो लाग्न बाँकी",
-    "sent_at": "2026-12-07T01:32:07.225390+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231763",
-    "headline": "निरीक्षकलाई तत्काल जरिबानाको अधिकार",
-    "sent_at": "2026-12-07T01:32:11.059415+00:00"
-  },
-  {
     "link": "https://kathmandupost.com/editorial/2026/12/07/build-a-robust-ev-infrastructure-that-supports-nepal-s-green-mobility-goals",
     "headline": "Build a robust EV infrastructure that supports Nepal’s green mobility goals",
     "sent_at": "2026-12-07T02:01:59.843633+00:00"
@@ -7923,5 +7893,39 @@
     "link": "https://gorkhapatraonline.com/news/232598",
     "headline": "‘विशेष आर्थिक क्षेत्र प्राधिकरण आवश्यक’",
     "sent_at": "2026-12-14T01:32:17.924766+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611598/the-path-to-selling-electricity-to-the-private-sector-has-been-opened-but-there-is-a-setback-in-the-license-period",
+    "headline": "निजी क्षेत्रलाई बिजुली बेच्ने बाटो खुल्यो, लाइसेन्स अवधिमा भने झट्का",
+    "sent_at": "2026-12-14T02:02:19.229120+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512104.html",
+    "headline": "अध्यादेशबाट ऊर्जा क्षेत्रका अधिकांश माग सम्बोधन, तर ५० वर्षे लाइसेन्स अवधिमा मौन",
+    "sent_at": "2026-12-14T02:02:19.229145+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/semiconductors-nepals-next-strategic-frontier-if-we-act-now-83-85.html",
+    "headline": "Semiconductors: Nepal's Next Strategic Frontier, If We Act Now",
+    "sent_at": "2026-12-14T02:02:19.929106+00:00"
+  },
+  {
+    "link": "https://www.eadarsha.com/nep/217620.html",
+    "headline": "आँगन सहकारीमा विष्णुमाया",
+    "sent_at": "2026-12-14T02:02:23.590758+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232597",
+    "headline": "आइपिओ मूल्य निर्धारणमा नयाँ प्रस्ताव",
+    "sent_at": "2026-12-14T02:02:26.590957+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89739",
+    "headline": "NRNA urges to revise labour agreement with Qatar, UAE",
+    "sent_at": "2026-12-14T02:02:26.590986+00:00",
+    "dup": true
   }
 ]
