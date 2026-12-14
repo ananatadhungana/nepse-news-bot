@@ -1,52 +1,5 @@
 [
   {
-    "link": "https://www.thahakhabar.com/detail/313170",
-    "headline": "दूध किसानले सिडिओ कार्यालयमै गोबर खन्याएपछि...",
-    "sent_at": "2026-12-07T12:32:54.883343+00:00"
-  },
-  {
-    "link": "https://newbusinessage.com/story/50934/",
-    "headline": "President, Private Sector Discuss Nepal Infrastructure Summit 2026",
-    "sent_at": "2026-12-07T13:04:09.782151+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230927/",
-    "headline": "१० मेगावाटसम्मका जलविद्युत आयोजनाको पीपीए खुल्यो, ठूला आयोजनाको पनि खोल्ने तयारी",
-    "sent_at": "2026-12-07T13:04:13.479863+00:00"
-  },
-  {
-    "link": "https://www.osnepal.com/detail/595078",
-    "headline": "१० मेगावाटसम्मका आयोजनालाई विद्युत खरिद सम्झौताको बाटो खुल्यो",
-    "sent_at": "2026-12-07T13:04:16.480135+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509360",
-    "headline": "५० लाख नेपाली विदेशमा कार्यरत, १८ लाख खाडी मुलुकमा",
-    "sent_at": "2026-12-07T13:04:17.152664+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510601.html",
-    "headline": "जलविद्युत् क्षेत्रमा निजी लगानीको ढोका खुल्यो: १० मेगावाटसम्मका आयोजनाको पीपीए खुला",
-    "sent_at": "2026-12-07T13:04:20.152833+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/89949/foreign-investment-will-not-come-until-domestic-investors-are-safe-upendra-yadav",
-    "headline": "Uprendra Yadav: Investment Environment and Investor Security Lacking in Nepal",
-    "sent_at": "2026-12-07T13:04:20.869216+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610153/financial-resources-uncertain-budhigandaki-showcase-worth-rs-4-trillion",
-    "headline": "वित्तीय स्रोत अनिश्चित, ४ खर्बको बुढीगण्डकी ‘शोकेस’मा",
-    "sent_at": "2026-12-07T13:04:24.543842+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/07/96931",
-    "headline": "पाँच दिनमै ७५ हजार दर्शक तान्यो अन्तर्राष्ट्रिय व्यापार मेलाले, दुई करोडको कारोबार",
-    "sent_at": "2026-12-07T13:04:28.230624+00:00"
-  },
-  {
     "link": "https://newbusinessage.com/story/50930/",
     "headline": "NEPSE Falls Below 2,600 as Market Declines for Third Straight Day",
     "sent_at": "2026-12-07T13:32:06.507804+00:00",
@@ -7940,5 +7893,53 @@
     "link": "https://bizmandu.com/content/20261214191343.html",
     "headline": "टाइगर टप्स रिसोर्ट सञ्चालनको बाटो खुल्यो, सरकारले हटायो कानुनी अवरोध",
     "sent_at": "2026-12-14T13:32:50.420983+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/51012/",
+    "headline": "Team Ventures’ Investments Reach Rs 1.09 billion, Gains from Stake Sales Total Rs 411 million",
+    "sent_at": "2026-12-14T14:04:35.033665+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261214194655.html",
+    "headline": "आगामी आवका लागि आयोजना माग, विशेष र समपूरक अनुदानलाई केके पेश गर्न सकिन्छ?",
+    "sent_at": "2026-12-14T14:04:38.033865+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232225/",
+    "headline": "चार हजार मेगावाट विद्युत् प्रवाह गर्न सकिने प्रसारण लाइन तयार, २१ दिनभित्र राष्ट्रिय ऊर्जा नीतिको मस्यौदा बन्ने",
+    "sent_at": "2026-12-14T14:04:38.885834+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2077265/multi-rate-study-committee-begins-work-on-vat",
+    "headline": "भ्याटमा बहुदर अध्ययन समितिले थाल्यो काम",
+    "sent_at": "2026-12-14T14:04:42.819531+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/npc-invites-project-proposals-from-provincial-and-local-govts-for-federal-g-14-56.html",
+    "headline": "NPC  invites project proposals from provincial and local govts for federal grants",
+    "sent_at": "2026-12-14T14:04:45.819700+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313623",
+    "headline": "भोटेकोशी पीडितको पुनःलाभ र पुनःनिर्माणमा स्रोतसाधन एकीकृत गर्नू : मन्त्री वादी",
+    "sent_at": "2026-12-14T14:04:46.468869+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261214190424.html",
+    "headline": "वनबाट उत्पादन हुने काठ बिक्रीको बाटो खुल्यो, परिमाण हरेक वर्ष असोजभित्र सार्वजनिक गर्नुपर्ने",
+    "sent_at": "2026-12-14T14:04:50.286952+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/chilime-hydropower-calls-agm-to-approve-dividend-book-closure-set-for-jan-1-51-43.html",
+    "headline": "Chilime Hydropower calls AGM to approve dividend; book closure set for Jan 1",
+    "sent_at": "2026-12-14T14:04:53.287098+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261214185523.html",
+    "headline": "वातावरणीय स्वीकृति प्रक्रिया छोट्याइयो, राष्ट्रिय राजमार्ग र फास्ट ट्र्याकमा अब ईआईए नचाहिने",
+    "sent_at": "2026-12-14T14:04:54.128863+00:00"
   }
 ]
