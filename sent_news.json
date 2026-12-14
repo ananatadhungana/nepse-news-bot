@@ -1,27 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/97274",
-    "headline": "बुटवल पावर कम्पनीले ९ प्रतिशत नगद लाभांश दिने",
-    "sent_at": "2026-12-07T04:02:10.123087+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171008",
-    "headline": "बैंकिङ सुरक्षामै ठूलो धक्का : हिमालयन बैंकबाट करोडौँ रकम बाहिरिएपछि साइबर जोखिममाथि प्रश्न",
-    "sent_at": "2026-12-07T04:02:10.123094+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231783",
-    "headline": "समितिले अझै सुरु गरेन बजेट छानबिन",
-    "sent_at": "2026-12-07T04:02:11.026178+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133273",
-    "headline": "नेपाल फाइनान्सले लाभांश वितरण नगर्ने",
-    "sent_at": "2026-12-07T04:31:52.948331+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2071988/bringing-ordinances-by-bypassing-parliament-is-an-insult-to-parliamentary-supremacy-and-the-people-kc",
     "headline": "संसद् छलेर अध्यादेश ल्याउनु संसदीय सर्वोच्चता र जनतामाथिको अपमान : केसी",
     "sent_at": "2026-12-07T04:31:56.878871+00:00"
@@ -7926,5 +7904,26 @@
     "link": "https://bizmandu.com/content/20261214091919.html",
     "headline": "व्यापक नीतिगत सुधार गर्दा पनि सेयर लगानीकर्ताको मनोबल घट्नुसँग कहाँ छ दीक्षान्त पक्राउको सम्बन्ध?",
     "sent_at": "2026-12-14T04:02:13.998361+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97430",
+    "headline": "भारतसँगको व्यापार सम्झौता नजिक पुगेको ट्रम्पको भनाइ",
+    "sent_at": "2026-12-14T04:31:56.313886+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269356",
+    "headline": "कर्मचारीमाथि सरकारको बढ्दो निगरानी, गोपनीयता हनन हुनेगरी मोबाइल जफत गरेको भन्दै चौतर्फी आलोचना",
+    "sent_at": "2026-12-14T04:31:59.994775+00:00"
+  },
+  {
+    "link": "https://www.myrepublica.nagariknetwork.com/news/disrupting-the-disruptor-nepals-next-transformation-64-10.html",
+    "headline": "Disrupting the Disruptor: Nepal’s Next Transformation",
+    "sent_at": "2026-12-14T04:32:03.667015+00:00"
+  },
+  {
+    "link": "https://www.myrepublica.nagariknetwork.com/news/govts-confiscation-of-mobiles-of-civil-servants-draws-wide-criticism-42-45.html",
+    "headline": "Govt’s seizure of civil servants’ mobile phones draws widespread criticism",
+    "sent_at": "2026-12-14T04:32:06.667184+00:00",
+    "dup": true
   }
 ]
