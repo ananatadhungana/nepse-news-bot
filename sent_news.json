@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://baahrakhari.com/detail/509281",
-    "headline": "केन्टका इलेक्ट्रिक वाटर हिटर नेपाली बजारमा",
-    "sent_at": "2026-12-07T07:02:34.591669+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510374.html",
-    "headline": "पर्यटन बोर्डले ७ महिनापछि आज सीईओ पाउँदै, कसले मार्ला बाजी ?",
-    "sent_at": "2026-12-07T07:02:38.513970+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/68256",
-    "headline": "साढे ४० अर्बको शक्तिखोर परियोजना अघि बढाउँदै सरकार, १३.९ प्रतिशत प्रतिफलको प्रक्षेपण",
-    "sent_at": "2026-12-07T07:02:42.430264+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133288",
-    "headline": "पूर्वाधार सम्मेलन सुरु हुन ४८ घण्टा बाँकी : ५९ कानुन संशोधन गर्ने अध्यादेश भने अझै शीतलनिवासमै",
-    "sent_at": "2026-12-07T07:32:03.761088+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510368.html",
-    "headline": "हिमालयन बैंकको माेबाइल बैंकिङमा साइबर आक्रमण हुँदा करोडौं रुपैयाँ चोरी",
-    "sent_at": "2026-12-07T07:32:07.681796+00:00"
-  },
-  {
     "link": "https://aarthiksansar.com/archives/68281",
     "headline": "३७ खर्बका परियोजना : सुरुङमार्गदेखि स्मार्ट सिटीसम्म",
     "sent_at": "2026-12-07T07:32:11.759311+00:00"
@@ -7929,5 +7904,34 @@
     "link": "https://nepalipaisa.com/news-detail/97434",
     "headline": "भारुको अवमूल्यन रोक्ने नीतिले विदेशी मुद्रा कारोबार घटायो, हेजिङ लागत बढेपछि कम्पनीहरू पछि हट्दै",
     "sent_at": "2026-12-14T07:32:17.973947+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/citizens-capital-signed-an-agreement-with-dibyajyoti-hydropower-for-ipo-issuance-2026-12-14",
+    "headline": "Citizens Capital Signed an Agreement With Dibyajyoti Hydropower For IPO Issuance",
+    "sent_at": "2026-12-14T08:02:33.931758+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261214133822.html",
+    "headline": "एसियन लाइफ इन्स्योरेन्सले विवक झालाई बनायो सीइओ, पुस १ देखि जिम्मेवारी सम्हाल्ने",
+    "sent_at": "2026-12-14T08:02:33.931776+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68711",
+    "headline": "डाँछी–थलीमा कजारिया रमेश टायल्सको नयाँ शोरूम सञ्चालन",
+    "sent_at": "2026-12-14T08:02:34.843993+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/14/97125",
+    "headline": "डाँछी–थलीमा कजारिया रमेश टायल्सको नयाँ शोरूम, देशभर १३० भन्दा बढी आउटलेट",
+    "sent_at": "2026-12-14T08:02:37.844156+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://techpana.com/ispan-denies-collective-internet-price-hike/",
+    "headline": "आईस्पानको स्पष्टीकरणः सामूहिक रूपमा इन्टरनेटको महसुल वृद्धि गर्ने कुनै निर्णय गरेका छैनौं",
+    "sent_at": "2026-12-14T08:02:37.844651+00:00",
+    "dup": true
   }
 ]
