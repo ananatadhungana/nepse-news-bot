@@ -1,35 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/230971/",
-    "headline": "अमेरिकी डलरसहित १६ विदेशी मुद्राको मूल्य घट्यो, कुन मुद्राको विनिमयदर कति ?",
-    "sent_at": "2026-12-08T02:02:36.842362+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510624.html",
-    "headline": "काठमाडौंका १६ क्षेत्रमा बिजुली काटिँदै, बिहान १० देखि बेलुका ५ बजेसम्म बत्ती बन्द",
-    "sent_at": "2026-12-08T02:02:40.516670+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/313190",
-    "headline": "दूध किसानको आन्दोलन : आज देशभर २ घण्टा चक्काजान",
-    "sent_at": "2026-12-08T02:32:21.171663+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/08/1055679/",
-    "headline": "अध्यादेश सत्ता टिकाउन र दल विभाजन गर्न होइन, विकास र समृद्धिका लागि : असिम शाह",
-    "sent_at": "2026-12-08T02:32:24.831594+00:00"
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/giving-up-the-lure-of-foreign-life-to-raise-cattle-earning-more-than-one-and-a-half-lakh-more-monthly.html",
-    "headline": "विदेशको मोह त्यागेर गाईपालन, मासिक डेढ लाख बढी कमाई !",
-    "sent_at": "2026-12-08T02:32:28.486365+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/230997/",
-    "headline": "तीन पुस्तादेखि तरकारी खेतीमा आजादको परिवार, यस वर्ष ६ लाख लगानी",
-    "sent_at": "2026-12-08T02:32:32.138423+00:00"
-  },
-  {
     "link": "https://baahrakhari.com/detail/509395",
     "headline": "अमेरिकाले सात माग पूरा गरे दुई दिनमै होर्मुज जलमार्ग खोल्ने इरानको प्रस्ताव",
     "sent_at": "2026-12-08T02:32:35.839460+00:00"
@@ -7928,5 +7898,37 @@
     "link": "https://www.ratopati.com/story/611801/flood-damaged-timure-health-post-operational",
     "headline": "बाढीले क्षतिग्रस्त टिमुरे स्वास्थ्यचौकी सञ्चालनमा",
     "sent_at": "2026-12-15T02:32:17.224369+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261215084541.html",
+    "headline": "विकास ऋणपत्रबाट १० अर्ब उठाउँदै सरकार, लगानीकर्ताले बुधबार बोलकबोल गर्न पाउने",
+    "sent_at": "2026-12-15T03:02:20.265938+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/15/97146",
+    "headline": "आगामी माघमा ‘द होटल एक्स्पो २०२७’ हुँदै, १५ हजार बढी आगन्तुकको सहभागिता रहने अपेक्षा",
+    "sent_at": "2026-12-15T03:02:23.975957+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611802/barriers-at-border-taxes-on-coral-the-impact-of-inflation-on-the-nepali-market",
+    "headline": "नाकामा अवरोध, कोरलामा कर : नेपाली बजारमा महँगीको मार",
+    "sent_at": "2026-12-15T03:02:27.720952+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90913/barriers-at-border-taxes-on-coral-the-impact-of-inflation-on-the-nepali-market",
+    "headline": "Price Hikes Hit Nepali Market Amidst China Border Disruptions",
+    "sent_at": "2026-12-15T03:02:30.721110+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/269417",
+    "headline": "आगामी माघमा ‘द होटल एक्स्पो २०२७’ हुँदै, ‘स्टल’ बुकिङ खुला",
+    "sent_at": "2026-12-15T03:02:30.721138+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232729",
+    "headline": "लगानी आकर्षणको मञ्च",
+    "sent_at": "2026-12-15T03:02:31.446987+00:00"
   }
 ]
