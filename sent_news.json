@@ -1,47 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/610336/protesting-dairy-farmers-stage-a-roadblock-in-pokhara",
-    "headline": "आन्दोलित दुध किसानले गरे पोखरामा चक्काजाम",
-    "sent_at": "2026-12-08T07:32:07.704311+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/180659/",
-    "headline": "कोशीमा पशु बीमाको अवस्था र समस्या समाधानबारे अभिमुखीकरण",
-    "sent_at": "2026-12-08T07:32:11.496365+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510537.html",
-    "headline": "निजगढ विमानस्थलमा यूएई, जापान र जर्मन कम्पनीको चासो",
-    "sent_at": "2026-12-08T07:32:15.048974+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261208125347.html",
-    "headline": "कर्जा वृद्धिदर चार वर्षयताकै उच्च, ४ महिनामा १.६६ खर्ब प्रवाह, धेरै माग कुन क्षेत्रमा?",
-    "sent_at": "2026-12-08T07:32:18.869461+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231064/",
-    "headline": "सरकारी लगानीका दुई बीमा कम्पनीले पुँजी बढाउने, राष्ट्रिय जीवन बीमाले ३० प्रतिशत शेयर जारी गर्ने",
-    "sent_at": "2026-12-08T07:32:21.869600+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/89999/labor-inspection-in-16-establishments-230-employees-outside-the-social-security-fund-228-do-not-have-appointment-letters",
-    "headline": "16 Establishments Found Violating Labor Laws During Inspection",
-    "sent_at": "2026-12-08T07:32:21.869625+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/610297/money-laundering-law-or-fear",
-    "headline": "सम्पत्ति शुद्धीकरण : कानुन वा त्रास ?",
-    "sent_at": "2026-12-08T07:32:22.830002+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/icra-nepal-assigns-bb-issuer-rating-to-gurkhas-himalayan-hydro-2026-12-08",
-    "headline": "ICRA Nepal Assigns ‘BB’ Issuer Rating to Gurkhas Himalayan Hydro",
-    "sent_at": "2026-12-08T08:02:18.440668+00:00"
-  },
-  {
     "link": "https://www.sharesansar.com/newsdetail/explore-earth-movers-introduces-stonex-surveying-equipment-in-nepal-2026-12-08",
     "headline": "Explore Earth Movers Introduces STONEX Surveying Equipment in Nepal",
     "sent_at": "2026-12-08T08:02:22.477926+00:00"
@@ -7943,5 +7901,47 @@
     "link": "https://www.ratopati.com/story/611848/mp-vidushi-rana-questions-on-declining-provident-fund-returns-low-industrial-investment-and-bad-loans",
     "headline": "सञ्चय कोषको घट्दो प्रतिफल, न्यून औद्योगिक लगानी र खराब कर्जामाथि सांसद विदुषी राणाको प्रश्न",
     "sent_at": "2026-12-15T07:02:50.323805+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/293843-2026-12-15-7-28-34",
+    "headline": "‘मेगा प्रोजेक्टहरू’मा परिचालनका लागि तयार हुँदै ठूला कोषमा थुप्रिएको ११ खर्बको वित्तीय स्रोत",
+    "sent_at": "2026-12-15T07:32:11.375006+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/govt-advancing-ppa-for-50-hydro-projects-2026-12-15",
+    "headline": "Govt Advancing PPA for 50 Hydro Projects",
+    "sent_at": "2026-12-15T07:32:14.375155+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/nepal-hydro-developer-unveils-book-closure-date-for-its-1053-dividend-calls-agm-on-poush-22-2026-12-15",
+    "headline": "Nepal Hydro Developer Unveils Book Closure Date for its 10.53% Dividend; Calls AGM on Poush 22",
+    "sent_at": "2026-12-15T07:32:15.215188+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/more-than-1-5-million-in-annual-income-from-ticket-sales-alone.html",
+    "headline": "टिकट बिक्रीबाट मात्र वार्षिक १५ लाख बढी आम्दानी",
+    "sent_at": "2026-12-15T07:32:19.042472+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/gulmi-produces-oranges-worth-more-than-rs-308-8-million.html",
+    "headline": "Gulmi produces oranges worth more than Rs 308.8 million",
+    "sent_at": "2026-12-15T07:32:22.865174+00:00"
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/15/6-year-import-ban-on-peas-dates-pepper-lifted-restrictions-on-betel-nut-remain/",
+    "headline": "6-year import ban on peas, dates, pepper lifted, restrictions on betel nut remain",
+    "sent_at": "2026-12-15T07:32:26.700950+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/govt-allows-import-of-peas-dates-and-pepper-sets-conditions-for-areca-nuts-and-filament-bulbs.html",
+    "headline": "Govt allows import of peas, dates and pepper, sets conditions for areca nuts and filament bulbs",
+    "sent_at": "2026-12-15T07:32:29.701108+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/90970/coordination-is-being-done-with-the-ministry-of-finance-to-recover-the-debts-of-the-nepal-airlines-corporation-administrator-shrestha",
+    "headline": "Employee Savings Fund Invests Fully in Narrow-body Aircraft, Loan Recovery Satisfactory",
+    "sent_at": "2026-12-15T07:32:30.592476+00:00"
   }
 ]
