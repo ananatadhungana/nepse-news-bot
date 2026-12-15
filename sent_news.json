@@ -1,51 +1,5 @@
 [
   {
-    "link": "https://arthadabali.com/2026/12/08/96943",
-    "headline": "प्रविधि र उत्पादकताको नयाँ अनुभवसहित HONOR का चार उत्पादन नेपालमा",
-    "sent_at": "2026-12-08T06:32:32.817895+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293332-2026-12-8-6-59-49",
-    "headline": "इन्डोनेसियासँग व्यापार, लगानी तथा प्राविधिक सहकार्य विस्तार गर्नेबारे छलफल",
-    "sent_at": "2026-12-08T07:02:43.697693+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/08/share-splits-proposed-to-make-nepal-s-expensive-stocks-more-accessible",
-    "headline": "Share splits proposed to make Nepal’s expensive stocks more accessible",
-    "sent_at": "2026-12-08T07:02:47.583546+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/08/96945",
-    "headline": "तीन महिनामा दमौली राजस्व कार्यालयले सङ्कलन गर्‍यो रु ३ अर्ब ७६ करोड राजस्व",
-    "sent_at": "2026-12-08T07:02:51.343799+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510489.html",
-    "headline": "पूर्व-पश्चिम राजमार्गको गाँठो दाउन्नेमा ११ अर्बको सुरुङ बनाइने: निजी क्षेत्रको लगानी खोजिँदै, सरकारले ४०% हाल्ने",
-    "sent_at": "2026-12-08T07:02:56.550389+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/180654/",
-    "headline": "तीन मन्त्रीसहित शीतलनिवास पुगेका रवि लामिछाने दुई घण्टापछि बाहिरिए",
-    "sent_at": "2026-12-08T07:03:00.609405+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/08/798389/",
-    "headline": "बराह सहकारी ठगी : अध्यक्ष मानबहादुरसहित तीन जना भारतबाट पक्राउ",
-    "sent_at": "2026-12-08T07:03:04.534898+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97311",
-    "headline": "सानिमा बैंक २३औँ वर्षमा प्रवेश",
-    "sent_at": "2026-12-08T07:32:03.267251+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231939",
-    "headline": "बीमा दाबी भुक्तानी सहज बनाउन यातायात व्यवसायीका १९ बुँदे सुझाव",
-    "sent_at": "2026-12-08T07:32:03.916813+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/610336/protesting-dairy-farmers-stage-a-roadblock-in-pokhara",
     "headline": "आन्दोलित दुध किसानले गरे पोखरामा चक्काजाम",
     "sent_at": "2026-12-08T07:32:07.704311+00:00"
@@ -7941,5 +7895,53 @@
     "link": "https://clickmandu.com/2026/12/512394.html",
     "headline": "डीगो र एनएफएलबीच ४६ करोड रुपैयाँको ऐतिहासिक सम्झौता",
     "sent_at": "2026-12-15T06:32:23.806255+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69614",
+    "headline": "HAN to host Hotel Expo 2027 on January 16-17",
+    "sent_at": "2026-12-15T07:02:30.505652+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/32-hydropower-companies-announced-dividend-so-far-10-companies-offering-15-to-21-2026-12-15",
+    "headline": "32 Hydropower Companies Announced Dividend So Far: 10 Companies Offering 15% to 21%",
+    "sent_at": "2026-12-15T07:02:31.402854+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97454",
+    "headline": "बचत फिर्ता नगर्ने सहकारी कारबाहीको दायरामा",
+    "sent_at": "2026-12-15T07:02:35.245296+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232365/",
+    "headline": "बैंकिङ क्षेत्रको साइबर सुरक्षामा नयाँ चुनौती, क्वान्टम प्रविधिको जोखिम सामना गर्न भारतको तयारी",
+    "sent_at": "2026-12-15T07:02:38.871521+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512426.html",
+    "headline": "भारत जाने ८०% निर्यातलाई प्रोत्साहन कटौती, साढे ५ अर्बको अनुदान पनि रोकियो",
+    "sent_at": "2026-12-15T07:02:42.697075+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232371/",
+    "headline": "नेपाल हाइड्रो डेभलपरले १०.५३ प्रतिशत लाभांश पारित गर्न बोलायो साधारण सभा",
+    "sent_at": "2026-12-15T07:02:45.697263+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89800",
+    "headline": "HAN to host Hotel Expo 2027 on January 16-17",
+    "sent_at": "2026-12-15T07:02:45.697291+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232366/",
+    "headline": "श्रीनगर एग्रीटेकले पुस २४ गते साधारण सभा गर्ने, बुक क्लोज कहिले ?",
+    "sent_at": "2026-12-15T07:02:46.509705+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611848/mp-vidushi-rana-questions-on-declining-provident-fund-returns-low-industrial-investment-and-bad-loans",
+    "headline": "सञ्चय कोषको घट्दो प्रतिफल, न्यून औद्योगिक लगानी र खराब कर्जामाथि सांसद विदुषी राणाको प्रश्न",
+    "sent_at": "2026-12-15T07:02:50.323805+00:00"
   }
 ]
