@@ -1,57 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/170990",
-    "headline": "नेपाली बैंकिङको जग बसाल्ने पहिलो गभर्नर को थिए हिमालयशमशेर जबरा ?",
-    "sent_at": "2026-12-08T04:02:23.129878+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/268898",
-    "headline": "देशभर भू-उपयोग वर्गीकरण सम्पन्न गर्ने स्थानीय तह ४२२ पुगे, ५० भन्दा बढी मापदण्ड तयार गर्ने प्रक्रियामा",
-    "sent_at": "2026-12-08T04:32:11.730155+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610299/homestay-business-flourishing-in-danda-bazaar-dhankuta",
-    "headline": "धनकुटाको डाँडाबजारमा होमस्टे व्यवसाय फस्टाउँदै",
-    "sent_at": "2026-12-08T04:32:15.558041+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171075",
-    "headline": "बैंक खाताबाट पैसा हराए के गर्ने ? ठगीमा परे तत्काल १२४७ मा फोन गर्न राष्ट्र बैंकको आग्रह",
-    "sent_at": "2026-12-08T04:32:19.250262+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610296/savings-of-6841-savers-of-troubled-cooperatives-returned",
-    "headline": "समस्याग्रस्त सहकारीका ६ हजार ८४१ बचतकर्ताको बचत फिर्ता",
-    "sent_at": "2026-12-08T04:32:22.782329+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89991/savings-of-6841-savers-of-troubled-cooperatives-returned",
-    "headline": "Problematic Cooperative Depositors Receive Refunds",
-    "sent_at": "2026-12-08T04:32:25.782516+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/savings-of-6841-savers-of-troubled-cooperatives-returned/",
-    "headline": "समस्याग्रस्त सहकारीका ६ हजार ८४१ बचतकर्ताको बचत फिर्ता",
-    "sent_at": "2026-12-08T04:32:25.782548+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171070",
-    "headline": "बैंकिङमा एआईको बढ्दो प्रयोग, ग्राहकको तथ्यांक सुरक्षामा चुनौती",
-    "sent_at": "2026-12-08T04:32:26.529256+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610273/724-kilometers-of-roads-blacktopped-24-projects-worth-65-billion-41-million-left-stranded",
-    "headline": "७२४ किलोमिटर सडक कालोपत्रे, साढे ६ अर्ब ४१ करोडका २४ आयोजना अलपत्र !",
-    "sent_at": "2026-12-08T04:32:30.083973+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/nrb-issues-back-to-back-bonds-raising-npr-60-billion-through-two-offerings-2026-12-08",
-    "headline": "NRB Issues Back to Back Bonds, Raising NPR 60 Billion Through Two Offerings",
-    "sent_at": "2026-12-08T05:02:36.030265+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/610308/what-is-the-price-of-gold-and-silver-today",
     "headline": "आज कति छ सुनचाँदीको भाउ ?",
     "sent_at": "2026-12-08T05:02:39.765282+00:00"
@@ -7935,5 +7883,59 @@
     "link": "https://bankingkhabar.com/archives/171353",
     "headline": "दुई कार्यकालपछि राष्ट्रिय सहकारी बैंकबाट बाहिरिए सीईओ गुरागाईं, राजीनामा स्वीकृत",
     "sent_at": "2026-12-15T04:32:11.146573+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/stock-brokers-association-of-nepal-calls-32nd-agm-with-these-agendas-2026-12-15",
+    "headline": "Stock Brokers Association of Nepal Calls 32nd AGM with these Agendas",
+    "sent_at": "2026-12-15T05:02:25.850061+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/no-dividend-to-jyoti-bikash-bank-shareholders-for-fy-208283-2026-12-15",
+    "headline": "No Dividend To Jyoti Bikash Bank Shareholders for FY 2082/83",
+    "sent_at": "2026-12-15T05:02:29.794232+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133585",
+    "headline": "ज्योति विकास बैंकले लाभांश वितरण नगर्ने",
+    "sent_at": "2026-12-15T05:02:32.794370+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232748",
+    "headline": "मध्यपहाडी लोकमार्गमा पुनः कालोपत्रेको ठेक्का",
+    "sent_at": "2026-12-15T05:02:33.736205+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232754",
+    "headline": "रणबाङ–दरबाङ सडक : म्याद थपियो, भएन काम",
+    "sent_at": "2026-12-15T05:02:37.655197+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611824/banks-cut-interest-rates-in-december-as-well",
+    "headline": "पुसमा पनि बैंकहरूले घटाए ब्याजदर",
+    "sent_at": "2026-12-15T05:02:41.592745+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90935/banks-cut-interest-rates-in-december-as-well",
+    "headline": "Commercial Banks' Interest Rates Decline in Poush",
+    "sent_at": "2026-12-15T05:02:44.592961+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261215103834.html",
+    "headline": "मुद्दती निक्षेपको ब्याजदर १४ बैंकमा यथावत, पाँच वटाले पुसदेखि लागू हुने गरी घटाए",
+    "sent_at": "2026-12-15T05:02:44.592992+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/269436",
+    "headline": "बैंकको ब्याजदर घटनेक्रम जारी, यस्तो छ पुसको लागि बैंकहरुले जारी गरेको नयाँ ब्याजदर",
+    "sent_at": "2026-12-15T05:02:44.592997+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/flood-damaged-beni-bazaar-protection-plan-moves-forward-92-59.html",
+    "headline": "Flood-damaged Beni Bazaar protection plan moves forward",
+    "sent_at": "2026-12-15T05:02:45.528207+00:00"
   }
 ]
