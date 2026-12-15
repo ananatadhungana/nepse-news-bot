@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/12/510618.html",
-    "headline": "मदिराको उत्पादनदेखि विज्ञापनसम्म निगरानी, आउँदैछ नयाँ राष्ट्रिय ऐन",
-    "sent_at": "2026-12-08T01:16:37.291841+00:00"
-  },
-  {
-    "link": "https://www.gorkhapatraonline.com/news/231885",
-    "headline": "उद्योगको माग एकातिर तालिम अर्कातिर",
-    "sent_at": "2026-12-08T01:16:40.291993+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/510622.html",
-    "headline": "मधेसका ८ जिल्लामा १०० स्मार्ट विद्यालय, एउटै विद्यालयमा २७ करोड लगानीको योजना",
-    "sent_at": "2026-12-08T01:31:43.111036+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610268/meeting-of-four-committees-of-the-house-of-representatives-is-underway",
-    "headline": "प्रतिनिधिसभाका चार समितिको बैठक बस्दै",
-    "sent_at": "2026-12-08T01:31:46.773301+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/89965/meeting-of-four-committees-of-the-house-of-representatives-is-underway",
-    "headline": "Four House Committees to Meet Today",
-    "sent_at": "2026-12-08T01:31:49.773480+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231886",
-    "headline": "श्रमिकलाई न करारपत्र न त सुरक्षा",
-    "sent_at": "2026-12-08T01:31:50.442670+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/08/winter-clothes-get-costlier-as-border-closures-push-up-import-costs",
-    "headline": "Winter clothes get costlier as border closures push up import costs",
-    "sent_at": "2026-12-08T02:02:29.866706+00:00"
-  },
-  {
     "link": "https://kathmandupost.com/national/2026/12/08/mahakali-irrigation-canals-run-dry-as-wheat-crops-need-water",
     "headline": "Mahakali irrigation canals run dry as wheat crops need water",
     "sent_at": "2026-12-08T02:02:33.346772+00:00"
@@ -7930,5 +7893,41 @@
     "link": "https://newsofnepal.com/2026/12/15/799863/",
     "headline": "नक्कली बीजकको आशंका, राजस्व छलीदेखि सरकारी भुक्तानीसम्म प्रश्न",
     "sent_at": "2026-12-15T01:32:25.602484+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/15/790380/the-search-for-an-alternative-economy-for-economic-development/",
+    "headline": "आर्थिक विकासको लागि ‘वैकल्पिक अर्थतन्त्र’ को खोजी",
+    "sent_at": "2026-12-15T02:02:16.928117+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611800/three-more-oil-tankers-catch-fire-in-strait-of-hormuz-iran-claims-they-hit-sea-mines",
+    "headline": "स्ट्रेट अफ होर्मुजमा थप तीन तेल ट्यांकरमा आगलागी, समुद्री सुरुङ-माइनमा ठोक्किएको इरानको दाबी",
+    "sent_at": "2026-12-15T02:02:20.694834+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90911/three-more-oil-tankers-catch-fire-in-strait-of-hormuz-iran-claims-they-hit-sea-mines",
+    "headline": "Iran Claims Six Oil Tankers Hit Mines, Ablaze in Strait of Hormuz",
+    "sent_at": "2026-12-15T02:02:23.694989+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232288/",
+    "headline": "आज पाँच संसदीय समितिको बैठक बस्दै, अर्थ समितिमा सञ्चय कोषको लगानी र प्रतिफलबारे छलफल",
+    "sent_at": "2026-12-15T02:02:24.477165+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512363.html",
+    "headline": "डलरदेखि पाउन्डसम्मको यस्तो छ आजको भाउ",
+    "sent_at": "2026-12-15T02:02:28.258005+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/15/799874/",
+    "headline": "विदेशको कमाइमा टिकेको अर्थतन्त्र, विदेशकै संकटले कति दिन धान्ला ?",
+    "sent_at": "2026-12-15T02:02:32.082567+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261215064946.html",
+    "headline": "होटल, पर्यटन र आतिथ्य क्षेत्रका ब्रान्डलाई एउटै थलोमा जोड्दै होटल एक्स्पो आयोजना हुने",
+    "sent_at": "2026-12-15T02:02:35.670984+00:00"
   }
 ]
