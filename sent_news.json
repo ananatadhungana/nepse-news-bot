@@ -1,50 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/610474/production-costs-increased-milk-prices-did-not-increase",
-    "headline": "उत्पादन लागत बढ्यो, दुधको मूल्य बढेन",
-    "sent_at": "2026-12-08T15:04:02.615950+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231183/",
-    "headline": "न्यून भोल्युममा लोअर ब्याण्ड ब्रेकडाउन, यसअघि जस्तै बजार फर्किने संकेत ?",
-    "sent_at": "2026-12-08T15:32:32.231520+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/313235",
-    "headline": "रविको दबाबपछि राष्ट्रपतिले जारी गरे पाँच अध्यादेश, शशांक कांग्रेस सभापति‚ विपक्षीले गरे सरकारको प्रस्ताव अस्वीकार",
-    "sent_at": "2026-12-08T15:32:32.231546+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231986",
-    "headline": "दुग्ध विकास संस्थानका प्रशासकीय अधिकृत पक्राउ",
-    "sent_at": "2026-12-08T15:32:32.231550+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://english.onlinekhabar.com/ddc-employee-arrested.html",
-    "headline": "DDC employee arrested over alleged Rs 121 million embezzlement",
-    "sent_at": "2026-12-08T15:32:32.231553+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/medical/404277",
-    "headline": "भोलिदेखि पूर्वाधार सम्मेलन: को–को आउँदै छन्, के–के विषयमा हुँदै छ छलफल?",
-    "sent_at": "2026-12-08T15:32:32.231556+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/90063/finance-committee-to-conduct-study-and-monitoring-in-all-seven-provinces-within-45-days",
-    "headline": "House Finance Committee to Study/Monitor All Seven Provinces",
-    "sent_at": "2026-12-08T15:32:33.185717+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89528",
-    "headline": "Don't delay construction works: CM Thapamagar",
-    "sent_at": "2026-12-08T15:32:37.113924+00:00"
-  },
-  {
     "link": "https://peoplesreview.com.np/2026/12/08/6841-depositors-of-troubled-cooperatives-receive-savings/",
     "headline": "6,841 depositors of troubled cooperatives receive savings",
     "sent_at": "2026-12-08T15:32:40.114175+00:00",
@@ -7941,5 +7896,49 @@
     "link": "https://www.ratopati.com/story/611995/decision-to-extend-rcod-of-under-construction-hydropower-projects-once",
     "headline": "निर्माणाधीन जलविद्युत् आयोजनाको आरसीओडी एक पटक थप्ने निर्णय",
     "sent_at": "2026-12-15T16:02:43.493154+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232536/",
+    "headline": "आईपीओ निष्कासनको तयारीमा हिमालयन इनर्जी",
+    "sent_at": "2026-12-15T16:32:50.865320+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313699",
+    "headline": "तातोपानी नाका पुस १ देखि खुल्ने",
+    "sent_at": "2026-12-15T16:32:53.865505+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313697",
+    "headline": "इन्धनको मूल्य स्वचालित प्रणाली अनुसार समायोजन हुन सकेको छैन : निगम",
+    "sent_at": "2026-12-15T16:32:53.865538+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/15/skyrocketing-market-price-2/",
+    "headline": "Skyrocketing market price",
+    "sent_at": "2026-12-15T16:32:54.666219+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510212",
+    "headline": "विमान ‘ग्राउण्डेड’ प्रकरणमा सर्वोच्चलाई जवाफ : अर्थले दोष पन्छ्यायो, पर्यटनले उत्पादकलाई देखायो",
+    "sent_at": "2026-12-15T16:32:58.502322+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2077965/tatopani-border-crossing-to-open-for-8-days-from-wednesday",
+    "headline": "तातोपानी नाका बुधरबारदेखि ८ दिन खुल्ने",
+    "sent_at": "2026-12-15T16:33:01.502484+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/15/nepals-foreign-exchange-reserves-exceed-rs-4-2-trillion/",
+    "headline": "Nepal’s foreign exchange reserves exceed Rs. 4.2 trillion",
+    "sent_at": "2026-12-15T16:33:01.502512+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171397",
+    "headline": "पुस १ देखि बिजुलीको बिलमा नयाँ व्यवस्था, १५० युनिटसम्म भ्याट नलाग्ने",
+    "sent_at": "2026-12-15T16:33:02.340701+00:00"
   }
 ]
