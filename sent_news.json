@@ -1,41 +1,5 @@
 [
   {
-    "link": "http://ictsamachar.com//story/100007931",
-    "headline": "डिजिटल सर्भिसेस आईसीटी अवार्ड अन्तर्गत ‘इमर्जिङ सेक्टर’को फाइनलमा तीन कम्पनी, के छन् विशेषता ?",
-    "sent_at": "2026-12-08T09:02:53.267408+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133334",
-    "headline": "निजी क्षेत्रका २५ कम्पनीले पाए विद्युत् व्यापारको आशयपत्र, ऐन संशोधनपछि मात्र लाइसेन्स पाउने",
-    "sent_at": "2026-12-08T09:02:57.481699+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97313",
-    "headline": "हदबन्दी छुटको जग्गा ५० प्रतिशतसम्म धितो राख्न पाइने, यस्ता छन् अन्य कानुनी सुधार ",
-    "sent_at": "2026-12-08T09:03:01.182206+00:00"
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/chairman-of-baraha-cooperative-arrested-after-embezzling-the-savings-of-17000-savers-wife-also-in-police-custody.html",
-    "headline": "१७ हजार बचतकर्ताको बचत हिनामिना गरेर फरार बराह सहकारीका अध्यक्ष पक्राउ, श्रीमती पनि प्रहरी नियन्त्रणमा !",
-    "sent_at": "2026-12-08T09:03:04.713582+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293350-2026-12-8-9-21-49",
-    "headline": "सामान्य अंकले बढ्यो नेप्से, ३ अर्ब ७१ करोडको किनबेच",
-    "sent_at": "2026-12-08T09:32:33.945513+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/08/1055863/",
-    "headline": "राष्ट्रपतिलाई रास्वपा सभापति लामिछानेले भने- लगानी अध्यादेश छिटो जारी गरिदिनुहोस्",
-    "sent_at": "2026-12-08T09:32:36.945709+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261208150717.html",
-    "headline": "महानगरले भृकृटीमण्डपमा ठूला पूर्वाधार बनाउन नदिने, ‘एक्जिविसन’ हल अन्तर्राष्ट्रिय स्तरको बनाउँदै",
-    "sent_at": "2026-12-08T09:32:37.832798+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/510844.html",
     "headline": "पूर्वाधार क्षेत्रमा नागरिक लगानी कोषको लगानी अनिवार्य गर्न ऐनमै व्यवस्था गर्नुपर्छ : विदुषी राणा",
     "sent_at": "2026-12-08T09:32:41.874559+00:00"
@@ -7944,5 +7908,42 @@
     "link": "http://english.ratopati.com/story/90956/etfs-entering-the-capital-market-how-ready-is-the-infrastructure-what-will-be-the-impact",
     "headline": "Nepal's Capital Market Gears Up for Exchange Traded Funds",
     "sent_at": "2026-12-15T08:32:32.297415+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/15/790655/preparations-to-record-office-activities-instructions-to-install-cctv-in-development-offices-across-the-country/",
+    "headline": "कार्यालयका गतिविधि रेकर्ड गर्ने तयारी, देशभरका विकासे अड्डामा सीसीटीभी राख्न निर्देशन",
+    "sent_at": "2026-12-15T09:02:24.122226+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/investors-oppose-licence-restrictions-electricity-law.html",
+    "headline": "Energy investors oppose new licence restrictions under electricity law amendments",
+    "sent_at": "2026-12-15T09:02:27.122392+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512464.html",
+    "headline": "नेपालमा ‘वेडिङ टुरिजम’को सम्भावना: पूर्वाधारदेखि भन्सार सहजीकरणसम्म चुनौती",
+    "sent_at": "2026-12-15T09:02:28.034962+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261215143759.html",
+    "headline": "युनिलिभर नेपालले सीएसआरमा ३.९८ करोड खर्च गर्ने, लेखापरीक्षकको पारिश्रमिक कति?",
+    "sent_at": "2026-12-15T09:02:32.008942+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/90982/mp-acharya-demands-immediate-finalization-of-new-delineation-of-rasuwagadhi-checkpoint-and-highway",
+    "headline": "Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist",
+    "sent_at": "2026-12-15T09:02:35.009100+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/energy-equipment-market-expands-as-tbm-technology-enters-upper-tamor-projec-18-96.html",
+    "headline": "Energy equipment market expands as TBM technology enters Upper Tamor Project",
+    "sent_at": "2026-12-15T09:02:35.958356+00:00"
+  },
+  {
+    "link": "https://techpana.com/nepal-enters-data-center-era/",
+    "headline": "डेटा सेन्टर युगमा नेपालको प्रवेशः एसियाको डिजिटल तथा ग्रिन कम्प्युटिङ हब बन्न सक्ला त अब ?",
+    "sent_at": "2026-12-15T09:02:39.941310+00:00"
   }
 ]
