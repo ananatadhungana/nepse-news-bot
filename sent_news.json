@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://baahrakhari.com/detail/509495",
-    "headline": "ऐन संशोधन नहुँदा निष्क्रिय खाताको रकम राज्यकोषमा ल्याउने घोषणा अलपत्र",
-    "sent_at": "2026-12-08T16:34:02.859391+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610489/government-aims-to-complete-infrastructure-construction-of-bardibas-medical-college-within-three-years-classes-to-begin-at-geta-this-year",
-    "headline": "तीन वर्षभित्र बर्दिवास मेडिकल कलेजको पूर्वाधार निर्माण गरिसक्ने सरकारको लक्ष्य",
-    "sent_at": "2026-12-08T16:34:05.859531+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/ten-newly-appointed-ambassadors-commit-to-be-active-in-expanding-nepali-export-markets/",
-    "headline": "नेपाली निर्यातको बजार विस्तारमा सक्रिय हुने दश नवनियुक्त राजदूतको प्रतिबद्धता",
-    "sent_at": "2026-12-08T16:34:05.859555+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/paddy-production-rises-in-mahottari-output-projected-at-141000-tonnes-73-96.html",
-    "headline": "Paddy production rises in Mahottari, output projected at 141,000 tonnes",
-    "sent_at": "2026-12-08T16:34:05.859561+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261208224425.html",
-    "headline": "स्वदेशी-विदेशी औषधि उद्योगको सहकार्य खुला, अनलाइन फार्मेसी सञ्चालन र नियमन हुने",
-    "sent_at": "2026-12-08T17:02:50.546830+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/231991",
-    "headline": "नेपाल र इन्डोनेसियाको बालीबिच सिधा हवाई उडानमा जोड",
-    "sent_at": "2026-12-08T17:02:54.507049+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/pak-envoy-attends-nepal-chamber-of-commerces-diamond-jubilee-celebration-22-65.html",
-    "headline": "Pak envoy attends Nepal Chamber of Commerce’s Diamond Jubilee celebration",
-    "sent_at": "2026-12-08T17:02:57.507223+00:00",
-    "dup": true
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/231998",
     "headline": "सय अर्ब डलरको अर्थतन्त्रतर्फको यात्रा",
     "sent_at": "2026-12-09T00:31:51.492018+00:00"
@@ -7939,5 +7900,43 @@
     "link": "https://www.setopati.com/kinmel/jewellery/404924",
     "headline": "यी ४ कारणले आगामी वर्ष बढ्न सक्छ सुनको भाउ!",
     "sent_at": "2026-12-16T01:02:21.512654+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/politics/293966-2026-12-16-1-12-2",
+    "headline": "राष्ट्रपतिले संसद् अधिवेशन आह्वान गरेलगत्तै प्रधानमन्त्रीले बोलाएको मन्त्रिपरिषद् बैठक बस्दै",
+    "sent_at": "2026-12-16T01:31:50.709226+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://kathmandupost.com/money/2026/12/16/nepal-moves-to-split-state-owned-power-utility-through-ordinance",
+    "headline": "Nepal moves to split state-owned power utility through ordinance",
+    "sent_at": "2026-12-16T01:31:52.002924+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232546/",
+    "headline": "आज मध्याह्न मन्त्रिपरिषद्को बैठक बस्दै, के छन् एजेन्डा ?",
+    "sent_at": "2026-12-16T01:31:55.003072+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512538.html",
+    "headline": "प्रधानमन्त्री राहत कोषमा झन्डै १९ अर्ब जम्मा, १ अर्ब मात्रै निकासा: कहाँ र कसरी हुँदै छ रकम परिचालन ?",
+    "sent_at": "2026-12-16T01:31:55.506362+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269498",
+    "headline": "आज मन्त्रिपरिषद्को बैठक बस्दै",
+    "sent_at": "2026-12-16T01:31:58.506496+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89826",
+    "headline": "Newspaper’s Struggle For Survival And Role Of TRN",
+    "sent_at": "2026-12-16T01:31:59.209783+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512603.html",
+    "headline": "१८ लाख किलो मासुमा लाग्छ सरकारी छाप तर उपभोक्ताको भान्सासम्म पुग्दैन",
+    "sent_at": "2026-12-16T01:32:02.725189+00:00"
   }
 ]
