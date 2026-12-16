@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/231998",
-    "headline": "सय अर्ब डलरको अर्थतन्त्रतर्फको यात्रा",
-    "sent_at": "2026-12-09T00:31:51.492018+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/509502",
-    "headline": "१४७ रुपैयाँमा झर्‍यो अमेरिकी डलरको मूल्य",
-    "sent_at": "2026-12-09T00:31:55.228447+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293394-2026-12-9-0-42-10",
-    "headline": "विश्वबजार पर्खिरहेको नेपालको पर्यटन",
-    "sent_at": "2026-12-09T00:46:45.808064+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133351",
-    "headline": "२४ जलविद्युत् कम्पनीको लाभांश सार्वजनिक, माउन्टेन इनर्जी र ग्रीन भेन्चर्स अगाडि",
-    "sent_at": "2026-12-09T00:46:49.717961+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133348",
     "headline": "नेपाली प्राइभेट इक्विटीमा ‘नेशनल फन्ड’ र ‘मोगा’ ले गरे ‘ब्रेकथ्रु’ : ४ वर्षको इतिहास उल्ट्याउँदै पहिलो पटक भित्र्याए विदेशी डलर",
     "sent_at": "2026-12-09T00:46:53.599893+00:00"
@@ -7938,5 +7918,27 @@
     "link": "https://clickmandu.com/2026/12/512603.html",
     "headline": "१८ लाख किलो मासुमा लाग्छ सरकारी छाप तर उपभोक्ताको भान्सासम्म पुग्दैन",
     "sent_at": "2026-12-16T01:32:02.725189+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/232559/",
+    "headline": "आजदेखि बैंकहरूको नयाँ ब्याजदर लागू, १० वर्षभन्दा बढी पैसा राख्दा पनि ४.१५ प्रतिशत ब्याज",
+    "sent_at": "2026-12-16T02:02:06.204275+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148537",
+    "headline": "निःशुल्क शिक्षा-स्वास्थ्य, २०० युनिटसम्म बिजुली र जलविद्युतमा हजार कित्ता सेयरको प्रतिबद्धता : कुलमान घिसिङ",
+    "sent_at": "2026-12-16T02:02:06.944247+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/611925/infrastructure-construction-of-shiva-circuit-has-not-started-due-to-budget-and-procedure-issues",
+    "headline": "बजेट र कार्यविधिको उल्झनमा ‘शिव सर्किट’, सुरु भएन पूर्वाधार निर्माण",
+    "sent_at": "2026-12-16T02:02:10.613039+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91002/infrastructure-construction-of-shiva-circuit-has-not-started-due-to-budget-and-procedure-issues",
+    "headline": "Shiv Circuit Project Faces Delays Due to Budget Cuts and Procedural Lags",
+    "sent_at": "2026-12-16T02:02:13.613199+00:00",
+    "dup": true
   }
 ]
