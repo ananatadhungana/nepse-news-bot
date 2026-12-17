@@ -1,52 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/economy/293531-2026-12-10-7-14-43",
-    "headline": "दाउन्ने सुरुङ मार्ग बनाउन कालिका कन्स्ट्रक्सनको चासो, ४ बजे आशयपत्रमा हस्ताक्षर हुने",
-    "sent_at": "2026-12-10T07:32:30.447008+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133432",
-    "headline": "कि बैंक रोज, कि व्यवसाय: राम्रो नियत, तर अपूरो व्यवस्था, व्यवसायी भन्छन् \"एक्जिट पोलिसि खै? \"",
-    "sent_at": "2026-12-10T07:32:34.361836+00:00"
-  },
-  {
-    "link": "https://www.osnepal.com/detail/595236",
-    "headline": "दाउन्नेमा सुरुङमार्ग बनाउन कालिका कन्स्ट्रक्सन इच्छुक, आजै सम्झौता हुँदै",
-    "sent_at": "2026-12-10T07:32:37.362090+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89588",
-    "headline": "Investment-friendly policies and returns to be guaranteed in energy sector",
-    "sent_at": "2026-12-10T07:32:37.362125+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/610822/investment-summit-alone-is-not-enough-now-lets-change-thinking-as-well-as-policies-and-behavior",
-    "headline": "लगानी सम्मेलन मात्रै पर्याप्त छैन, अब सोचका साथै नीति र व्यवहार बदलौँ",
-    "sent_at": "2026-12-10T07:32:38.071491+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/511462.html",
-    "headline": "ऊर्जा क्षेत्रमा लगानी गर्न स्वदेशी तथा विदेशी लगानीकर्तालाई विद्युत नियमन आयोगको आह्वान",
-    "sent_at": "2026-12-10T07:32:41.988157+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/511457.html",
-    "headline": "लगानीको सुरक्षा नभएसम्म निजी क्षेत्रले लगानी गर्दैनन्ः आशिष गजुरेल",
-    "sent_at": "2026-12-10T07:32:47.066997+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/222637/",
-    "headline": "५० प्रतिशत काम पूरा नगरे ठेक्काको म्याद थपिँदैन : सांसद वैदिक",
-    "sent_at": "2026-12-10T07:32:50.965600+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293533-2026-12-10-7-38-14",
-    "headline": "४७ मध्ये २४ परियोजनामा लगानीकर्ता इच्छुक, भारतीय इर्कोनले देखायो निजगढ–वीरगन्ज रेलमार्गमा चासो",
-    "sent_at": "2026-12-10T07:52:40.668948+00:00"
-  },
-  {
     "link": "https://nepalitimes.com/himalaya-airlines-2",
     "headline": "Himalaya Airlines",
     "sent_at": "2026-12-10T07:52:44.336781+00:00"
@@ -7989,5 +7942,53 @@
     "link": "http://english.ratopati.com/story/91241/bhimphedi-kulekhani-tunnel-parliamentary-subcommittees-efforts-on-investment-recovery-and-construction",
     "headline": "Bhimfedi-Kulekhani Tunnel Project Back in Discussion Amidst Investor Refund Talks",
     "sent_at": "2026-12-17T06:47:24.124867+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294096-2026-12-17-7-8-50",
+    "headline": "अरुण तेस्रोमा ऋणदाताको लगानी सुरक्षित गर्ने गरी त्रिपक्षीय सम्झौता, वर्षौंदेखि रोकिएको प्रक्रिया अघि बढ्यो",
+    "sent_at": "2026-12-17T07:16:54.481764+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/612347/government-monitoring-of-170-food-establishments-in-a-single-week-inedible-items-destroyed-action-taken-from-restaurants-to-industries",
+    "headline": "एकै सातामा १७० खाद्य प्रतिष्ठानमा सरकारी अनुगमन :  अखाद्य वस्तु नष्ट, रेस्टुरेन्टदेखि उद्योगसम्म कारबाही",
+    "sent_at": "2026-12-17T07:16:55.264980+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91275/government-monitoring-of-170-food-establishments-in-a-single-week-inedible-items-destroyed-action-taken-from-restaurants-to-industries",
+    "headline": "Food Department Seizes and Destroys Expired and Substandard Goods Worth NPR 167,000",
+    "sent_at": "2026-12-17T07:16:58.265142+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68929",
+    "headline": "सम्पदा लघुवित्तले दियो ३६० कर्मचारीलाई कर्जा असुली र व्यवस्थापनको तालिम",
+    "sent_at": "2026-12-17T07:16:59.002271+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68917",
+    "headline": "युनाइटेड सिमेन्ट किन्नेले जित्न सक्नेछन् आइफोन, मोटरसाइकल र थाइल्याण्ड भ्रमण",
+    "sent_at": "2026-12-17T07:17:02.002417+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/68911",
+    "headline": "आईपीओको आकार बढायो, बैंकको ऋण एकै वर्षमा १.४५ अर्ब घटायो",
+    "sent_at": "2026-12-17T07:17:02.746929+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/nepal-oscillates-between-surplus-and-scarcity",
+    "headline": "Nepal oscillates between surplus and scarcity",
+    "sent_at": "2026-12-17T07:17:06.534728+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261217123321.html",
+    "headline": "कल्याण र सचिनले तयार पारेको फुटबल प्लेटफर्ममा डेढ दर्जन कर्पोरेटको लगानी, शून्यबाट अर्बको बाटोमा",
+    "sent_at": "2026-12-17T07:17:10.262900+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2079021/nea-urges-to-follow-transmission-and-distribution-line-rights-of-way-when-constructing-physical-infrastructure",
+    "headline": "भौतिक संरचना बनाउँदा प्रसारण तथा वितरण लाइन मार्गधिकार पालना गर्न प्राधिकरणको आग्रह",
+    "sent_at": "2026-12-17T07:17:14.002707+00:00"
   }
 ]
