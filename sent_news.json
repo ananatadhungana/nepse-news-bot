@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/180863/",
-    "headline": "ऊर्जा मन्त्री श्रेष्ठ र युएईको नवीकरणीय ऊर्जा कम्पनी मास्दारका सीईओ रमाहीबीच भेटवार्ता",
-    "sent_at": "2026-12-10T09:02:55.708460+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133439",
-    "headline": "कृत्रिम मूल्यवृद्धि र कार्टेलिङ रोक्न आपूर्ति शृंखलाको अध्ययन गरिने",
-    "sent_at": "2026-12-10T09:32:38.836486+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97357",
-    "headline": "सेयरबजार स्थिर, ३ अर्ब ६५ करोडका सेयर किनबेच ",
-    "sent_at": "2026-12-10T09:32:41.836657+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/610852/3-companies-interested-in-dudhkoshi-reservoir-project",
-    "headline": "दुधकोशी जलाशययुक्त आयोजनामा ३ कम्पनीको चासो",
-    "sent_at": "2026-12-10T09:32:42.577411+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/222688/",
-    "headline": "यातायात पूर्वाधारमा नीतिगत र संस्थागत सुधार गरे निजी लगानी आकर्षित हुनसक्ने",
-    "sent_at": "2026-12-10T09:32:46.355973+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/610849/nepali-and-indian-companies-show-interest-in-budhi-gandaki-project-worth-over-400-billion-rupees",
-    "headline": "४ खर्बभन्दा बढी लागतको बुढीगण्डकी आयोजनामा नेपाली र भारतीय कम्पनीको चासो",
-    "sent_at": "2026-12-10T09:32:50.125001+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/medical/404484",
-    "headline": "विद्युत् प्राधिकरणका कार्यकारी निर्देशक श्रेष्ठ भन्छन्– बजार सुनिश्चित नगरी पिपिए विस्तार गर्न कठिन छ",
-    "sent_at": "2026-12-10T09:32:53.125182+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizkhabar.com/269145",
     "headline": "राष्ट्र बैंककै संरक्षणमा चाँदीमा गैरकानूनी कारोबार, आफैले जारी गरेको निर्देशन कार्यन्वयनमा आनाकानी",
     "sent_at": "2026-12-10T09:32:53.827671+00:00"
@@ -7988,5 +7951,41 @@
     "link": "https://www.onlinekhabar.com/2026/12/2079139/the-price-of-23-agricultural-products-has-increased-why-hasnt-the-overall-agricultural-producer-price-increased",
     "headline": "२३ कृषि उपजको भाउ बढ्यो, किन बढेन समग्र कृषि उत्पादक मूल्य ?",
     "sent_at": "2026-12-17T09:02:28.181524+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133710",
+    "headline": "एकै महिनामा ९७ हजार नेपालीले लिए श्रम स्वीकृति: युएई पहिलो रोजाइ, ६४ % दक्ष जनशक्ति बाहिरिए",
+    "sent_at": "2026-12-17T09:32:13.984390+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261217151248.html",
+    "headline": "सेयर बजार शिथिल, कारोबार रकम २.६९ अर्बमा सीमित, नेप्से ७.१८ अंकले ओरालो",
+    "sent_at": "2026-12-17T09:32:17.810998+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/government-bonds",
+    "headline": "Government bonds",
+    "sent_at": "2026-12-17T09:32:21.654495+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/nepal-south-korea",
+    "headline": "Nepal-South Korea",
+    "sent_at": "2026-12-17T09:32:25.479437+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/intercontinental-pkr",
+    "headline": "InterContinental PKR",
+    "sent_at": "2026-12-17T09:32:28.479605+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148590",
+    "headline": "देशभर ६४१ आयोजनाको ठेक्काः करिब ३० अर्ब लागतमा ३५६ आयोजनाको सम्झौता",
+    "sent_at": "2026-12-17T09:32:29.298376+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/ppa-for-hydropower",
+    "headline": "PPA for hydropower",
+    "sent_at": "2026-12-17T09:32:33.113701+00:00"
   }
 ]
