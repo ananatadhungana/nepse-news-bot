@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://aarthiksansar.com/archives/68504",
-    "headline": "रसुवागढी हाइड्रोको सीईओमा विनोद भण्डारी नियुक्त",
-    "sent_at": "2026-12-10T04:02:23.075185+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/68501",
-    "headline": "ग्लोबल आइएमईको सञ्चालकमा विनोद शाह र सजनी नेपाल निर्वाचित",
-    "sent_at": "2026-12-10T04:02:26.728492+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232150",
-    "headline": "मुहान सुकेपछि लोडसेडिङ",
-    "sent_at": "2026-12-10T04:02:30.385414+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/12/231488/",
     "headline": "करोडौं खर्चेर स्तरोन्नति गरिएको भोजपुर विमानस्थलमा सातामा चार उडान मात्रै, विराटनगर उडान ठप्प",
     "sent_at": "2026-12-10T04:02:34.050161+00:00"
@@ -7987,5 +7972,22 @@
     "headline": "Govt mandates digital monitoring system curb fuel misuse in official vehicles",
     "sent_at": "2026-12-17T03:02:20.183175+00:00",
     "dup": true
+  },
+  {
+    "link": "https://www.osnepal.com/detail/595590",
+    "headline": "दूधको मूल्य चार वर्षपछि बढ्यो, शुक्रबारदेखि उपभोक्ताले बढी मूल्य तिर्नुपर्ने तयारी",
+    "sent_at": "2026-12-17T03:32:12.603199+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2078830/are-data-centers-coming-to-manang-and-dolakha-what-will-nepal-gain-and-lose-if-it-does",
+    "headline": "मनाङ र दोलखामा डेटा सेन्टर आउनै लागेको हो? आए नेपालले के पाउँछ, के गुमाउँछ?",
+    "sent_at": "2026-12-17T03:32:12.603220+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/two-arrested-for-alleged-cryptocurrency-trading-worth-rs-14599-million-55-84.html",
+    "headline": "Two arrested for alleged cryptocurrency trading worth Rs 145.99 million",
+    "sent_at": "2026-12-17T03:32:13.500801+00:00"
   }
 ]
