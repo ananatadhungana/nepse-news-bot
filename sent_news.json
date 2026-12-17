@@ -1,57 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/610780/target-of-30000-mw-not-possible-without-opening-ppa-ippan-chairman-dangi",
-    "headline": "पीपीए नखोले ३० हजार मेगावाटको लक्ष्य सम्भव छैन : इप्पान अध्यक्ष डाँगी",
-    "sent_at": "2026-12-10T05:02:39.961930+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90270/target-of-30000-mw-not-possible-without-opening-ppa-ippan-chairman-dangi",
-    "headline": "Independent Power Producers' Association of Nepal Chairman Mohan Kumar Dangi States 30,000 MW Electricity Production Goal Achievable with Private Sector Participation",
-    "sent_at": "2026-12-10T05:02:42.962083+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/511393.html",
-    "headline": "३० हजार मेगावाट विद्युत् उत्पादन गर्न निजी क्षेत्र सक्षम र प्रतिबद्ध छ : अध्यक्ष डाँगी",
-    "sent_at": "2026-12-10T05:02:42.962112+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/610776/nepal-can-become-the-power-bank-of-south-asia-sagar-dhakal",
-    "headline": "नेपाल दक्षिण एशियाको ‘पावर बैंक’ बन्नसक्छ : सागर ढकाल",
-    "sent_at": "2026-12-10T05:02:43.932739+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/68557",
-    "headline": "आठ विषयमा बहस, लगानी सम्झौता हुँदै",
-    "sent_at": "2026-12-10T05:02:47.892595+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/no-dividend-to-nmb-laghubitta-shareholders-for-fy-208384-2026-12-10",
-    "headline": "No Dividend To NMB Laghubitta Shareholders for FY 2083/84",
-    "sent_at": "2026-12-10T05:32:14.521859+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/muktinath-bikas-bank-to-acquire-janaki-finance-and-sindhu-bikas-bank-2026-12-10",
-    "headline": "Muktinath Bikas Bank to Acquire Janaki Finance and Sindhu Bikas Bank",
-    "sent_at": "2026-12-10T05:32:18.257794+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/mahuli-laghubitta-calls-14th-agm-on-poush-18-whens-the-book-closure-2026-12-10",
-    "headline": "Mahuli Laghubitta Calls 14th AGM on Poush 18; When's the Book Closure?",
-    "sent_at": "2026-12-10T05:32:22.010207+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133414",
-    "headline": "प्रि ओपन सेसन अपडेटः साढे ९ अंक घट्यो नेप्से",
-    "sent_at": "2026-12-10T05:32:25.773588+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261210110844.html",
-    "headline": "विद्युत प्राधिकरणले भन्यो- पीपीएका लागि बिजुली बेच्ने बजारको सुनिश्चितता चाहिन्छ",
-    "sent_at": "2026-12-10T05:32:29.536934+00:00"
-  },
-  {
     "link": "https://bankingsamachar.com/news/180821/",
     "headline": "एनएमबि लघुवित्तले लाभांश नदिने",
     "sent_at": "2026-12-10T05:32:32.537115+00:00",
@@ -7990,5 +7938,61 @@
     "link": "https://gorkhapatraonline.com/news/232971",
     "headline": "कोइलावासमा चहलपहल बढ्दै",
     "sent_at": "2026-12-17T04:32:22.219458+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/nrb-restricts-current-account-operations-for-institutional-borrowers-taking-loans-above-rs-10-crore-2026-12-17",
+    "headline": "NRB Restricts Current Account Operations for Institutional Borrowers Taking Loans Above Rs. 10 Crore",
+    "sent_at": "2026-12-17T05:02:11.178608+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/governments-taxpayer-incentive-program-50000-for-bill-payers-1-million-rewards-for-bill-payers.html",
+    "headline": "सरकारको करदाता प्रोत्साहन कार्यक्रमः बिल दिनेलाई ५० हजार, बिल लिनेलाई १० लाख पुरस्कार",
+    "sent_at": "2026-12-17T05:02:11.178628+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512962.html",
+    "headline": "१७० रुपैयाँको म:म किनेकी सन्ध्याले जितिन् १० लाख, पसललाई ५० हजार",
+    "sent_at": "2026-12-17T05:02:11.178634+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/181486/",
+    "headline": "१७० रुपैयाँको मःम किन्दा जनकपुरकी सन्ध्याले जितिन् १० लाख रुपैयाँ",
+    "sent_at": "2026-12-17T05:02:11.178636+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/512954.html",
+    "headline": "लगानीकर्ताको हक संरक्षण गर्न चुकेको धितोपत्र बोर्ड",
+    "sent_at": "2026-12-17T05:02:12.057697+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/economy/405016",
+    "headline": "अरू कर बढ्दा आयकर किन सुस्त, पारिश्रमिक करमा १०.४५ प्रतिशत कमी",
+    "sent_at": "2026-12-17T05:02:15.895640+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269624",
+    "headline": "विद्युत लाइनको मार्गाधिकार मिचेर घर तथा संरचना बनाउन नपाईने, त्यसो गरे कारबाही",
+    "sent_at": "2026-12-17T05:02:18.895830+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/232970",
+    "headline": "प्राकृतिक, धार्मिक र साहसिक पर्यटनको केन्द्र बन्दै पूर्वी नेपाल",
+    "sent_at": "2026-12-17T05:02:19.699029+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612284/diego-becomes-darazs-premier-entertainment-partner",
+    "headline": "दराजको प्रमुख मनोरञ्जन साझेदार बन्यो ‘डीगो’",
+    "sent_at": "2026-12-17T05:02:23.492912+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91231/diego-becomes-darazs-premier-entertainment-partner",
+    "headline": "Daraz Nepal Partners with Digital Entertainment Platform 'dGo'",
+    "sent_at": "2026-12-17T05:02:26.493073+00:00",
+    "dup": true
   }
 ]
