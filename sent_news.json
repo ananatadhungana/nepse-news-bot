@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://bizkhabar.com/269210",
-    "headline": "भिजन लुम्बिनी उर्जाबाट बाहिरिंदै शाइन रेसुङ्गा डेभलपमेन्ट बैंक, ५ लाख कित्ता सेयर बिक्रीमा ल्याउँदै",
-    "sent_at": "2026-12-11T14:03:03.722101+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69531",
-    "headline": "Sebon prepares to introduce ETFs in the stock market",
-    "sent_at": "2026-12-11T14:34:21.079555+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/269207",
-    "headline": "सरकारी कर्मचारीलाई काजमा खटाउँदा कडाइ, भ्रमण प्रतिवेदनपछि मात्रै खर्च भुक्तानी",
-    "sent_at": "2026-12-11T14:34:24.079729+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthasarokar.com/2026/12/on-friday-the-nepse-index-fell-by-9-84-points-with-the-market-at-2591-50-points.html",
     "headline": "शुक्रबार ९.८४ अंकले घट्यो नेप्से परिसूचक, बजार २५९१.५० बिन्दुमा",
     "sent_at": "2026-12-11T14:34:24.079762+00:00",
@@ -7982,5 +7966,20 @@
     "link": "https://risingnepaldaily.com/news/89931",
     "headline": "Special vaccination campaign in floods-hit areas of Dhading",
     "sent_at": "2026-12-18T16:32:03.441326+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510558",
+    "headline": "अटोमोबाइल क्षेत्रलाई आर्थिक विकास र औद्योगिकीकरणको आधारका रूपमा लिनुपर्छ : अग्रवाल",
+    "sent_at": "2026-12-18T17:02:29.449306+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233181",
+    "headline": "बिर्तामोडमा भीषण आगलागी, करोडौंको क्षति अनुमान",
+    "sent_at": "2026-12-18T17:02:33.207683+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/private-dairy-firms-raise-milk-price-to-rs-110-per-litre-63-40.html",
+    "headline": "Private dairy firms raise milk price to Rs 110 per litre",
+    "sent_at": "2026-12-18T17:02:37.001821+00:00"
   }
 ]
