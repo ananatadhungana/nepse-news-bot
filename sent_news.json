@@ -1,48 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2075035/nepal-now-needs-intellectual-remittances",
-    "headline": "नेपाललाई अब चाहिन्छ बौद्धिक रेमिट्यान्स",
-    "sent_at": "2026-12-11T08:32:27.495908+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611014/government-policy-to-allow-brick-burning-only-from-magh-in-the-name-of-pollution-control",
-    "headline": "प्रदूषण नियन्त्रणका नाममा माघदेखिमात्र इँटा पोल्न दिने सरकारी नीति",
-    "sent_at": "2026-12-11T08:32:31.239641+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90420/government-policy-to-allow-brick-burning-only-from-magh-in-the-name-of-pollution-control",
-    "headline": "Government Directs Brick Kilns to Operate Chimneys from January to Control Pollution",
-    "sent_at": "2026-12-11T08:32:34.239950+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://english.onlinekhabar.com/budhi-aama-organic-agro-secures-rs-6-million-investment-from-shark-tank-nepal.html",
-    "headline": "Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal",
-    "sent_at": "2026-12-11T08:32:35.259147+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231793/",
-    "headline": "लक्ष्मी सनराइज बैंकको ५ प्रतिशत बोनस शेयर पारित, चुक्ता पुँजी २८ अर्ब बढी पुग्ने",
-    "sent_at": "2026-12-11T09:02:33.837073+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/269202",
-    "headline": "शनिबार काठमाडौं र ललितपुरका विभिन्न क्षेत्रमा विद्युत् कटौती हुँदै, कुन क्षेत्रमा कति समय बत्ती जाँदैछ ?",
-    "sent_at": "2026-12-11T09:02:36.837246+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/11/789380/dairy-association-establishing-milk-banks-in-all-seven-provinces/",
-    "headline": "सातवटै प्रदेशमा ‘मिल्क बैंक’ स्थापना गर्दै डेरी एसोसिएसन",
-    "sent_at": "2026-12-11T09:02:37.611733+00:00"
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/12/11/incentives-for-it-exporters-prepaid-card-limit-raised-to-10000/",
-    "headline": "Incentives for IT exporters, prepaid card limit raised to $10,000",
-    "sent_at": "2026-12-11T09:02:40.611925+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/12/231769/",
     "headline": "पाँच निर्माण व्यवसायी कालोसूचीमा, दुई वर्षसम्म सार्वजनिक खरिदमा भाग लिन नपाउने",
     "sent_at": "2026-12-11T09:02:41.415228+00:00"
@@ -7994,5 +7951,47 @@
     "link": "https://www.setopati.com/kinmel/medical/405135",
     "headline": "घाम पावरमा डोल्मा फन्डको ४० लाख डलर लगानी",
     "sent_at": "2026-12-18T08:32:28.565192+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/51052/",
+    "headline": "Industrialists Seek Infrastructure, Policy Reforms at Birat Expo 2026",
+    "sent_at": "2026-12-18T09:02:33.008570+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261218143907.html",
+    "headline": "बागमतीमा व्यापारिक फर्म दर्ता र नवीकरण शुल्क फेरियो, पुँजी अनुसार ३० हजारसम्म",
+    "sent_at": "2026-12-18T09:02:33.968947+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/18/97272",
+    "headline": "८० देशमा उपलब्ध डङचेङका १६ नयाँ पावर टुल्स नेपाली बजारमा",
+    "sent_at": "2026-12-18T09:02:37.840057+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/513337.html",
+    "headline": "हिल्टन होटल पुनर्बिमा : हिमालयन रि–सँगको विवाद सल्टाउन माग गर्दै प्राधिकरणमा ओरिएन्टलको निवेदन",
+    "sent_at": "2026-12-18T09:02:41.768024+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/69011",
+    "headline": "कामना सेवा बैंकको चित्रकला प्रतियोगिता सम्पन्न, ८२ बालबालिका सहभागी",
+    "sent_at": "2026-12-18T09:02:45.693734+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/khya-games-secures-rs-20-million-investment-from-all-five-sharks-on-shark-tank-nepal.html",
+    "headline": "Khya: Games secures Rs 20 million investment from all five sharks on Shark Tank Nepal",
+    "sent_at": "2026-12-18T09:02:48.693911+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/18/97268",
+    "headline": "कृषि उपजकाे मूल्यवृद्धि १४ वर्षकै न्यून, यस्ताे छ कारण",
+    "sent_at": "2026-12-18T09:02:49.601500+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/18/791475/construction-of-baddichaur-bidyapur-road-in-surkhet-slows-down-minister-and-secretary-warn-of-contract-termination/",
+    "headline": "सुर्खेतको बड्डीचौर-विद्यापुर सडक निर्माण सुस्त, ठेक्का तोड्ने मन्त्री र सचिवको चेतावनी",
+    "sent_at": "2026-12-18T09:02:53.606357+00:00"
   }
 ]
