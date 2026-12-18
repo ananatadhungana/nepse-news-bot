@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://nepalkhabar.com/economy/293601-2026-12-11-5-18-48",
-    "headline": "आज सुनचाँदीकै मूल्यमा व्यापक गिरावट, कति घट्यो?",
-    "sent_at": "2026-12-11T05:32:22.123026+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007963",
-    "headline": "नयाँ आविष्कार र स्टार्टअपलाई प्रोत्साहन गर्ने लक्ष्यसहित विराट एक्स्पो आयोजना हुँदै",
-    "sent_at": "2026-12-11T05:32:26.040078+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/asha-laghubitta-changes-its-share-ownership-structure-2026-12-11",
-    "headline": "Asha Laghubitta Changes Its Share Ownership Structure",
-    "sent_at": "2026-12-11T05:32:29.951647+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/gold-price-falls-by-rs-7300-in-tola-silver-by-200-2026-12-11",
-    "headline": "Gold Price Falls by Rs. 7300 in Tola; Silver by 200",
-    "sent_at": "2026-12-11T05:32:33.866845+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/jewellery/404557",
-    "headline": "एकैदिन तोलामा ७३ सय रूपैयाँ घट्यो सुनको भाउ, आज कतिमा हुँदैछ किनबेच?",
-    "sent_at": "2026-12-11T05:32:36.867007+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/the-price-of-gold-suddenly-dropped-falling-by-7300-rupees-per-tola-to-248400-rupees.html",
-    "headline": "ह्वात्तै घट्यो सुनको मूल्य, तोलामै ७ हजार ३ सय रुपैयाँले घटेर २ लाख ४८ हजार ४ सय पुग्यो !",
-    "sent_at": "2026-12-11T05:32:36.867040+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/610999/four-months-after-the-bridge-was-washed-away-by-floods-the-dhunge-trishuli-modular-bridge-in-nuwakot-is-operational",
-    "headline": "बाढीले पुल बगाएको चार महिनापछि नुवाकोटमा ढुंगे–त्रिशूली मोडुलर पुल सञ्चालनमा",
-    "sent_at": "2026-12-11T05:32:37.786827+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/90407/four-months-after-the-bridge-was-washed-away-by-floods-the-dhunge-trishuli-modular-bridge-in-nuwakot-is-operational",
     "headline": "Nuwakot's Bidur Municipality Completes Modular Panel Bridge Construction",
     "sent_at": "2026-12-11T05:32:40.787067+00:00",
@@ -7995,5 +7958,41 @@
     "link": "https://www.ratopati.com/story/612511/madhesh-government-requests-application-for-technology-support-for-dalit-women-entrepreneurs",
     "headline": "दलित महिला उद्यमीलाई प्रविधि सहयोगका लागि मधेस सरकारले माग्यो निवेदन",
     "sent_at": "2026-12-18T05:02:37.646731+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/central-bank-to-issue-30-billion-worth-of-bond-for-one-year-maturity-period-2026-12-18",
+    "headline": "Central Bank to Issue 30 Billion Worth of Bond for One Year Maturity Period",
+    "sent_at": "2026-12-18T05:32:06.553682+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/him-parbat-hydropower-limited-ipo-allotment-concludes-lucky-346450-applicants-allotted-10-units-each-via-lottery-system-2026-12-18",
+    "headline": "Him Parbat Hydropower Limited IPO Allotment Concludes: Lucky 346,450 Applicants Allotted 10 Units Each via Lottery System",
+    "sent_at": "2026-12-18T05:32:10.480645+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133740",
+    "headline": "राष्ट्र बैंकले पुस ३ गते ३० अर्ब रुपैयाँको ऋणपत्र जारी गर्दै, बोलकबोल खुला",
+    "sent_at": "2026-12-18T05:32:13.480846+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/313858",
+    "headline": "हरेक वर्ष उही व्यथा : उखुको मूल्य निर्धारणमा फेरि चुक्यो सरकार!",
+    "sent_at": "2026-12-18T05:32:14.410734+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/18/791430/far-western-economic-summit-to-be-held-in-dhangadhi-from-tomorrow-discussing-investment-and-prospects-for-economic-prosperity/",
+    "headline": "धनगढीमा भोलिदेखि सुदूरपश्चिम इकोनोमिक समिट, लगानी र आर्थिक समृद्धिका सम्भावनामाथि बहस हुने",
+    "sent_at": "2026-12-18T05:32:18.313767+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/18/800634/",
+    "headline": "राष्ट्रिय योजना आयोगको पुनर्संरचना जरुरी",
+    "sent_at": "2026-12-18T05:32:22.274673+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/513264.html",
+    "headline": "इन्डोनेसियाका स्वास्थ्यमन्त्री सादिकिन नेपाल भ्रमणमा, चन्द्र ढकालले गरे स्वागत",
+    "sent_at": "2026-12-18T05:32:25.993688+00:00"
   }
 ]
