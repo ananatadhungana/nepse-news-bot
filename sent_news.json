@@ -1,48 +1,5 @@
 [
   {
-    "link": "https://arthakhabar.com/2026/12/11/141489/",
-    "headline": "यस्तो छ, आज तरकारी तथा फलफूलको मूल्य",
-    "sent_at": "2026-12-11T04:02:19.680720+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods",
-    "headline": "IMF approves $105 million emergency financing for Nepal after floods",
-    "sent_at": "2026-12-11T04:31:59.719805+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261211095540.html",
-    "headline": "बाफिया संशोधनले धितो लिलाममा समस्या : बैंकर्स संघले सदस्य बैंकरसँग छलफल गर्दै",
-    "sent_at": "2026-12-11T04:31:59.719830+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231717/",
-    "headline": "एनएमबि बैंक र युवा उद्यमी मञ्च पोखराको सहकार्यमा विशेष भिसा प्लेटिनम क्रेडिट कार्ड",
-    "sent_at": "2026-12-11T04:31:59.719834+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007962",
-    "headline": "नेपाल नै प्रविधि विकासको उपयुक्त गन्तव्य, एआई हब बन्ने सम्भावना :  पोलिगनका सहसंस्थापक नेलवाल",
-    "sent_at": "2026-12-11T04:46:37.229554+00:00"
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/11/141539/",
-    "headline": "नवीकरणीय ऊर्जाको विस्तारसँगै पुराना आयोजना राष्ट्रिय प्रसारणमा जोड्ने अभियानमा छौं : कार्यकारी निर्देशक ढकाल",
-    "sent_at": "2026-12-11T04:46:41.164995+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/central-bank-to-issue-bonds-worth-rs-30-billion-2026-12-11",
-    "headline": "Central Bank to Issue Bonds Worth Rs 30 Billion",
-    "sent_at": "2026-12-11T05:02:02.132076+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231743/",
-    "headline": "बोटलर्स नेपाल तराईले घोषणा गर्‍यो २०० प्रतिशत नगद लाभांश, प्रतिकित्ता २०० रुपैयाँ दिने",
-    "sent_at": "2026-12-11T05:02:05.868957+00:00"
-  },
-  {
     "link": "https://nepalkhabar.com/economy/293601-2026-12-11-5-18-48",
     "headline": "आज सुनचाँदीकै मूल्यमा व्यापक गिरावट, कति घट्यो?",
     "sent_at": "2026-12-11T05:32:22.123026+00:00"
@@ -7996,5 +7953,47 @@
     "link": "https://www.ratopati.com/story/612522/goods-worth-rs-7-billion-imported-from-kailali-customs-exports-limited-to-rs-290-million",
     "headline": "कैलाली भन्सारबाट सात अर्बको सामान आयात, निर्यात २९ करोडमै सीमित",
     "sent_at": "2026-12-18T04:32:10.963534+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/181613/",
+    "headline": "लुम्बिनी विकास बैंकको १० प्रतिशत लाभांश घोषणा",
+    "sent_at": "2026-12-18T05:02:19.144147+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/181605/",
+    "headline": "एसियन लाइफका नवनियुक्त सीईओ झाले सम्हाले कार्यभार",
+    "sent_at": "2026-12-18T05:02:22.676189+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612531/we-are-trying-to-reach-the-main-smuggler-of-22-kg-gold-ssp-khadka",
+    "headline": "२२ केजी सुनको मुख्य तस्करसम्म पुग्न खोज्दैछौँ : एसएसपी खड्का",
+    "sent_at": "2026-12-18T05:02:26.189591+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91390/we-are-trying-to-reach-the-main-smuggler-of-22-kg-gold-ssp-khadka",
+    "headline": "Police Recover 21.75 Kg Gold, Three Chinese Nationals Detained",
+    "sent_at": "2026-12-18T05:02:29.189737+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261218101403.html",
+    "headline": "लुम्बिनी विकास बैंकको लाभांश घोषणा, सेयरधनीलाई ३६ करोड २३ लाखको प्रतिफल",
+    "sent_at": "2026-12-18T05:02:29.189766+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/91382/goods-worth-rs-7-billion-imported-from-kailali-customs-exports-limited-to-rs-290-million",
+    "headline": "Far-Western Nepal's Economy Heavily Reliant on Imports, Exports Lagging",
+    "sent_at": "2026-12-18T05:02:30.164852+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233081/",
+    "headline": "माया खोला हाइड्रोपावरले बोलायो पुस २८ मा साधारणसभा",
+    "sent_at": "2026-12-18T05:02:33.966910+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612511/madhesh-government-requests-application-for-technology-support-for-dalit-women-entrepreneurs",
+    "headline": "दलित महिला उद्यमीलाई प्रविधि सहयोगका लागि मधेस सरकारले माग्यो निवेदन",
+    "sent_at": "2026-12-18T05:02:37.646731+00:00"
   }
 ]
