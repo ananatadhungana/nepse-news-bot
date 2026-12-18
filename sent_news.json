@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://bizkhabar.com/269180",
-    "headline": "अधिकांश म्युचुअल फन्ड फेस भ्यालुभन्दा कम मूल्यमा उपलब्ध, कुनको कति छ न्याभ र मूल्य ?",
-    "sent_at": "2026-12-11T03:32:00.568253+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133454",
-    "headline": "महालक्ष्मी विकास बैंकको लाभांश सुरक्षित गर्ने आज अन्तिम दिन",
-    "sent_at": "2026-12-11T04:02:04.225298+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261211094233.html",
-    "headline": "सर्तसहितको इसीएफपछि मुद्रा कोष अर्को सहयोग नेपाललाई, पौने १६ अर्बको वित्तीय सहायता",
-    "sent_at": "2026-12-11T04:02:08.065295+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/nt-extends-4g-service-to-popular-khumai-danda-trekking-destination-60-21.html",
-    "headline": "NT extends 4G service to popular Khumai Danda trekking destination",
-    "sent_at": "2026-12-11T04:02:11.065435+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/these-5-construction-companies-and-contractors-are-blacklisted/",
-    "headline": "यी ५ निर्माण कम्पनी र ठेकेदार कालोसूचीमा",
-    "sent_at": "2026-12-11T04:02:11.917214+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261211092428.html",
-    "headline": "पैसाको स्रोत सुनिश्चित गरेर भेरी करिडोरमा लगानी प्रस्ताव, एनआरएनलाई अल्फा प्लसले सघाउने",
-    "sent_at": "2026-12-11T04:02:15.790830+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90388/five-construction-companies-blacklisted",
-    "headline": "Public Procurement Monitoring Office Blacklists Five Construction Companies and Suppliers",
-    "sent_at": "2026-12-11T04:02:18.790984+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthakhabar.com/2026/12/11/141489/",
     "headline": "यस्तो छ, आज तरकारी तथा फलफूलको मूल्य",
     "sent_at": "2026-12-11T04:02:19.680720+00:00"
@@ -7997,5 +7960,41 @@
     "link": "https://bizpati.com/2026/12/233068/",
     "headline": "सरकारी स्वामित्वको कृषि विकास बैंकलाई ‘बैंक अफ द इयर २०२६’ अवार्ड",
     "sent_at": "2026-12-18T04:02:30.580586+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294171-2026-12-18-4-4-20",
+    "headline": "काभ्रेको मादनकुँडारी ३३/११ केभी सबस्टेसन सञ्चालनको तयारी",
+    "sent_at": "2026-12-18T04:31:51.866837+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97509",
+    "headline": "बैंक अफ जापानद्वारा ३१ वर्षयताकै उच्च ब्याजदर कायम, थप वृद्धि गर्ने सङ्केत",
+    "sent_at": "2026-12-18T04:31:55.712895+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510472",
+    "headline": "इरानले एकैदिन गर्‍यो कम्तीमा आठ तेल ट्यांकरमाथि आक्रमण",
+    "sent_at": "2026-12-18T04:31:59.420891+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612529/construction-of-bagmatis-administrative-structure-preparations-to-issue-contracts-for-the-construction-of-11-buildings-at-a-cost-of-7-billion",
+    "headline": "बागमतीको प्रशासनिक संरचना निर्माण : ११ भवन बनाउन ७ अर्ब लागतमा ठेक्का निकाल्ने तयारी",
+    "sent_at": "2026-12-18T04:32:03.255195+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91388/construction-of-bagmatis-administrative-structure-preparations-to-issue-contracts-for-the-construction-of-11-buildings-at-a-cost-of-7-billion",
+    "headline": "Bagmati Province Government Prepares to Tender Rs 7 Billion Administrative Complex",
+    "sent_at": "2026-12-18T04:32:06.255350+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/612528/gold-comes-to-nepal-by-flying-rolling-and-walking",
+    "headline": "नेपालमा सुन उडेर, गुडेर र हिँडेर पनि आउँछ",
+    "sent_at": "2026-12-18T04:32:07.120658+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612522/goods-worth-rs-7-billion-imported-from-kailali-customs-exports-limited-to-rs-290-million",
+    "headline": "कैलाली भन्सारबाट सात अर्बको सामान आयात, निर्यात २९ करोडमै सीमित",
+    "sent_at": "2026-12-18T04:32:10.963534+00:00"
   }
 ]
