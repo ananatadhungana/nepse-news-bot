@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2075359/rice-prices-soar-in-season-cumin-seeds-are-cheap-in-india",
-    "headline": "सिजनमै आकासियो धानको भाउ, भारतकै भरमा जिरा मसिनो",
-    "sent_at": "2026-12-11T13:03:28.955493+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611147/mayor-hamal-clarifies-that-ownership-does-not-exist-until-land-is-surveyed-urges-not-to-buy-or-sell",
-    "headline": "जग्गा नापजाँच हुँदैमा स्वामित्व नहुने मेयर हमालको स्पष्टोक्ति, खरिदबिक्री नगर्न आग्रह",
-    "sent_at": "2026-12-11T13:03:32.712583+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/511753.html",
-    "headline": "प्रवासको सीप, ज्ञान र पुँजीलाई नेपालसँग जोड्न निवर्तमान अध्यक्ष ढकालको आग्रह",
-    "sent_at": "2026-12-11T13:03:35.712721+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/511747.html",
-    "headline": "व्यापार मेलाबाट आर्थिक अवसरको मञ्च बन्दै विराट एक्स्पो, उद्योगदेखि स्टार्टअपसम्म जोड्ने प्रयास",
-    "sent_at": "2026-12-11T13:03:36.648490+00:00"
-  },
-  {
     "link": "https://nepalkhabar.com/politics/293653-2026-12-11-13-23-13",
     "headline": "अमेरिकी कम्पनीलाई डेटा सेन्टर बनाउन दिने सहमति राष्ट्रहित विपरीत: नेकपा",
     "sent_at": "2026-12-11T13:32:19.131883+00:00",
@@ -7982,5 +7961,26 @@
     "link": "https://bankingkhabar.com/archives/171515",
     "headline": "हिमाली विपद्ले बढाउँदै आर्थिक जोखिम, अन्तर्राष्ट्रिय सहयोग खोज्दै नेपाल",
     "sent_at": "2026-12-18T14:02:43.440259+00:00"
+  },
+  {
+    "link": "https://techpana.com/nepal-data-center-water-glacier-concerns/",
+    "headline": "नेपालमा बन्ने डेटा सेन्टरले पानी सिध्याउने र हिमाल पगाल्ने चिन्ता\nकति जायज अनि कति भ्रम ?",
+    "sent_at": "2026-12-18T14:31:59.153843+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/over-15000-tourists-trek-through-manang-mustang-route-in-eight-months-17-75.html",
+    "headline": "Over 15,000 tourists trek through Manang-Mustang route in eight months",
+    "sent_at": "2026-12-18T14:32:02.878223+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/18/97291",
+    "headline": "रेमिट्यान्स, ब्याजदर वा बालेन सरकारको नीति:  घरजग्गा मार्केट बुम हुनुका कारण के ?",
+    "sent_at": "2026-12-18T14:32:06.562843+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/gham-power-secures-4-million-investment-from-dolma-impact-fund-ii-to-expand-81-94.html",
+    "headline": "Gham Power secures $4 million investment from Dolma Impact Fund II to expand industrial solar projects",
+    "sent_at": "2026-12-18T14:32:09.563009+00:00",
+    "dup": true
   }
 ]
