@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://www.gorkhapatraonline.com/news/232458",
-    "headline": "होटल तथा लजमा सुरक्षा व्यवस्थामा कडाइ गर्न सरकारको निर्देशन",
-    "sent_at": "2026-12-12T18:46:28.336635+00:00",
-    "dup": true
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133493",
     "headline": "पुँजी कोषको दबाबमा वाणिज्य बैंक: एनआइसी र हिमालयनपछि अब कसले ल्याउला हकप्रद शेयर ?",
     "sent_at": "2026-12-13T00:02:01.214761+00:00"
@@ -7991,6 +7985,12 @@
     "link": "https://www.gorkhapatraonline.com/news/233288",
     "headline": "सिन्डिकेट अन्त्य नहुन्जेल मलेसियामा कामदार पठाउदैनौँ : श्रम मन्त्री यादव",
     "sent_at": "2026-12-19T20:16:32.900454+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.myrepublica.nagariknetwork.com/news/govt-mulls-building-dry-port-in-kimathanka-as-rani-kimathanka-highway-const-15-95.html",
+    "headline": "Govt mulls building dry port in Kimathanka as Rani–Kimathanka highway construction speeds up",
+    "sent_at": "2026-12-19T21:02:02.856488+00:00",
     "dup": true
   }
 ]
