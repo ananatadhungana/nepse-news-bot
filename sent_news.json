@@ -1,32 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133502",
-    "headline": "२१ बुँदे पूँजीबजार सुधार ‘लगभग सम्पन्न’ भएको अर्थमन्त्रीको दाबी, लगभग सम्पन्न भएकै हो त ?",
-    "sent_at": "2026-12-12T00:46:22.668717+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/153001/",
-    "headline": "डलरसहित सबैजसो विदेशी मुद्राको मूल्य घट्यो, पाउन्ड १ रुपैयाँ ७० पैसाले सस्तियो",
-    "sent_at": "2026-12-12T00:46:26.324442+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89665",
-    "headline": "Gold shortage spurs black market trade",
-    "sent_at": "2026-12-12T01:02:06.148642+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232369",
-    "headline": "सञ्चालनमा आउँदै ‘नेप्से प्लस’",
-    "sent_at": "2026-12-12T01:31:51.682190+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/expansion-of-trading-companies-in-egg-marketing-claims-to-benefit-farmers-and-consumers/",
-    "headline": "अण्डा बजारीकरणमा ट्रेडिङ कम्पनीको विस्तार, किसान र उपभोक्तालाई लाभ पुग्ने दाबी",
-    "sent_at": "2026-12-12T01:31:51.682215+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizmandu.com/content/20261212070035.html",
     "headline": "काठमाडौंमा थप बिजुली भित्र्याउन सकिने, प्रसारण क्षमता ६०० बाट ११०० एम्पियरमा अपग्रेड",
     "sent_at": "2026-12-12T01:31:53.186141+00:00"
@@ -7977,5 +7950,33 @@
     "link": "https://arthakhabar.com/2026/12/19/144288/",
     "headline": "गोरखाको पुल पूर्ण रूपमा अवरोध, नारायणगढ–मुग्लिन खण्डमा दिउँसो सवारी बन्द रहने",
     "sent_at": "2026-12-19T02:47:01.020907+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233280/",
+    "headline": "बैंकिङ प्रणालीबाट तरलता खिच्न राष्ट्र बैंकले ल्यायो ३० अर्बको एकवर्षे ऋणपत्र",
+    "sent_at": "2026-12-19T03:02:05.480052+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233208",
+    "headline": "स्याङ्जामा सुन्तलाको उत्पादकत्व ११ प्रतिशतले घट्यो",
+    "sent_at": "2026-12-19T03:02:06.499825+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233277/",
+    "headline": "मारुती सिमेन्टले आईपीओका लागि आवेदन दिएको तीन वर्ष पुग्न लाग्यो, अझै पहिलो चरणमै",
+    "sent_at": "2026-12-19T03:02:10.474736+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510569",
+    "headline": "सुन्तला",
+    "sent_at": "2026-12-19T03:02:13.475105+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/89949",
+    "headline": "Beni-Darbang road remains in disrepair",
+    "sent_at": "2026-12-19T03:02:13.475135+00:00",
+    "dup": true
   }
 ]
