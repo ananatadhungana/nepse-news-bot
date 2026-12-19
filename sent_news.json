@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/232400",
-    "headline": "जलविद्युत् आयोजना अध्ययन सुरु",
-    "sent_at": "2026-12-12T04:04:09.540516+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232397",
-    "headline": "छानबिन समितिले माग्यो विवरण",
-    "sent_at": "2026-12-12T04:04:13.475169+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231874/",
-    "headline": "बिचौलियाको तह घटाउँदै अण्डाको बजारीकरण, किसानबाट सिधै उपभोक्तासम्म पुर्‍याइने",
-    "sent_at": "2026-12-12T04:04:17.393723+00:00"
-  },
-  {
     "link": "https://risingnepaldaily.com/news/89681",
     "headline": "Hetauda Industrial Estate needs more power",
     "sent_at": "2026-12-12T04:04:21.317971+00:00"
@@ -7978,5 +7963,22 @@
     "link": "https://nepalpress.com/2026/12/19/791742/second-phase-of-rip-2-green-plus-launched-to-strengthen-nepals-energy-sector/",
     "headline": "नेपालको ऊर्जा क्षेत्र सुदृढ बनाउन रिप २, ग्रीन प्लसको दोस्रो चरण सुरु",
     "sent_at": "2026-12-19T05:01:53.966313+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133764",
+    "headline": "नयाँ अनुसन्धानको खुलासाः एआईसँग सोधेर शेयर बजारमा लगानी गर्ने लगानीकर्ताको संख्या हवात्तै बढ्यो, परिणाम के?",
+    "sent_at": "2026-12-19T05:31:51.814208+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/19/791761/far-west-economic-summit-begins-inaugurated-by-provincial-chief-miyan/",
+    "headline": "सुदूरपश्चिम इकोनोमिक समिट सुरु, प्रदेश प्रमुख मियाँले गरे उद्घाटन",
+    "sent_at": "2026-12-19T05:31:54.814469+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510578",
+    "headline": "सिद्धबाबा क्षेत्रमा पुस ७ देखि राति सडक बन्द, पाल्पा–बुटवल यात्रा प्रभावित हुने",
+    "sent_at": "2026-12-19T05:31:54.814501+00:00",
+    "dup": true
   }
 ]
