@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/231911/",
-    "headline": "विदाको दिनपनि निजि क्षेत्रका कुरा सुन्न छलफलमा जुट्यो सरकार, सुझाव कानुनमै समेट्ने तयारी",
-    "sent_at": "2026-12-12T16:01:56.884295+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007978",
-    "headline": "१० रुपैयाँभन्दा कममै एक जीबी डेटा, नेपाल टेलिकमको सस्तो प्याक कसरी लिने ?",
-    "sent_at": "2026-12-12T16:31:53.600599+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007977",
-    "headline": "फिनटेक एलायन्स नेपालको अध्यक्षमा देवेन्द्र खड्का निर्वाचित",
-    "sent_at": "2026-12-12T16:31:57.378664+00:00"
-  },
-  {
     "link": "https://bizpati.com/2026/12/231914/",
     "headline": "फिनटेक एलायन्स नेपालको अध्यक्षमा देवेन्द्र खड्का निर्वाचित",
     "sent_at": "2026-12-12T16:32:00.378822+00:00",
@@ -7990,5 +7975,22 @@
     "link": "https://bizmandu.com/content/20261219133121.html",
     "headline": "भोटेकोशी बाढी प्रभावितलाई बुधबारभित्र ‘न्यानो राहत’ वितरण गर्न ५ जिल्लामा परिपत्र",
     "sent_at": "2026-12-19T16:02:05.235859+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/19/1059834/",
+    "headline": "गृहमन्त्री गुरुङद्वारा बाढी प्रभावित क्षेत्रको अवलोकन",
+    "sent_at": "2026-12-19T16:31:52.201260+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612883/home-minister-gurung-inspects-flood-affected-areas",
+    "headline": "गृहमन्त्री गुरुङद्वारा बाढी प्रभावित क्षेत्रको अवलोकन",
+    "sent_at": "2026-12-19T16:31:55.201415+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/91600/home-minister-gurung-inspects-flood-affected-areas",
+    "headline": "Home Minister Sudhan Gurung Visits Rasuwa Flood-Affected Areas, Reviews Relief Efforts",
+    "sent_at": "2026-12-19T16:31:55.201451+00:00",
+    "dup": true
   }
 ]
