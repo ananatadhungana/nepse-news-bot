@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://www.thahakhabar.com/detail/313460",
-    "headline": "मध्यपूर्वको तनाव मत्थर हुने अपेक्षासँगै कच्चा तेलको मूल्यमा उच्च गिरावट",
-    "sent_at": "2026-12-12T04:31:45.847933+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/611244/economic-journalism-should-play-a-role-in-creating-a-positive-economic-environment-rajendra-malla",
-    "headline": "आर्थिक पत्रकारिताले सकारात्मक आर्थिक वातावरण निर्माणमा भूमिका खेल्नुपर्छ : राजेन्द्र मल्ल",
-    "sent_at": "2026-12-12T04:31:46.527971+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232404",
-    "headline": "सडक निर्माण प्रक्रिया अगाडि बढ्ने",
-    "sent_at": "2026-12-12T04:31:50.214231+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/153009/",
-    "headline": "भोटेकोशी बाढीले अर्थतन्त्रको वृद्धिदर एक प्रतिशत बिन्दुले घटाउने, निजी क्षेत्रको क्षति २ खर्ब ५४ अर्ब",
-    "sent_at": "2026-12-12T04:31:53.214396+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/12/141873/",
-    "headline": "नेपालमा माछापालनको प्रचुर सम्भावना, परम्परागत खेतीबाट व्यावसायिक उत्पादनतर्फ जानुपर्ने सुझाव",
-    "sent_at": "2026-12-12T04:31:53.935219+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293677-2026-12-12-4-53-6",
-    "headline": "गलत नगरी लगानी गरेकाहरू अनुसन्धानबाट डराउनु पर्दैन : सञ्चारमन्त्री",
-    "sent_at": "2026-12-12T05:02:10.097075+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171243",
-    "headline": "बाह्य क्षेत्र बलियो रहे पनि आन्तरिक अर्थतन्त्र सुधार्न आवश्यक : डेपुटी गभर्नर रावल",
-    "sent_at": "2026-12-12T05:02:14.023375+00:00"
-  },
-  {
     "link": "https://bankingsamachar.com/news/181019/",
     "headline": "नाफिज महासभामा नविल बैंक सम्मानित",
     "sent_at": "2026-12-12T05:02:17.930564+00:00"
@@ -7979,5 +7942,44 @@
     "link": "https://bizmandu.com/content/20261219114207.html",
     "headline": "धुलिखेल-खावा सडक विस्तार तीव्र गतिमा अघि बढाइँदै, सोमबारदेखि २० दिन आवागमन बन्द",
     "sent_at": "2026-12-19T06:02:18.171687+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233242",
+    "headline": "१६ वर्षपछि पूर्णरुपमा सञ्चालनका लागि तयार भयो १३२ केभी सिँगटी र लामोसाँघु सबस्टेसन",
+    "sent_at": "2026-12-19T06:31:55.525418+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612784/roads-are-being-blocked-for-seven-hours-a-day-in-the-area-around-the-under-construction-siddha-baba-tunnel",
+    "headline": "निर्माणाधीन सिद्धबाबा सुरुङमार्ग आसपास क्षेत्रमा दैनिक सात घण्टा सडक अवरुद्ध हुँदै",
+    "sent_at": "2026-12-19T06:31:59.302819+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91543/roads-are-being-blocked-for-seven-hours-a-day-in-the-area-around-the-under-construction-siddha-baba-tunnel",
+    "headline": "Siddhababa Tunnel Construction to Cause Nightly Road Closures",
+    "sent_at": "2026-12-19T06:32:02.302975+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/19/791775/singati-and-lamosanghu-substations-coming-into-operation-after-16-years/",
+    "headline": "१६ वर्षपछि सञ्चालनमा आउँदै सिँगटी र लामोसाँघु सबस्टेसन",
+    "sent_at": "2026-12-19T06:32:02.303049+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.osnepal.com/detail/595723",
+    "headline": "किसानका समस्या समाधान गर्न मन्त्रीद्वयद्वारा सिँचाइ आयोजनाको अनुगमन",
+    "sent_at": "2026-12-19T06:32:03.077818+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91541/nepali-technology-smart-bank-win-special-award-on-international-stage",
+    "headline": "Swift Technology's 'Smart Bank' Wins Special Award at Asia Pacific ICT Alliance Awards 2026",
+    "sent_at": "2026-12-19T06:32:06.077972+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/19/more-than-2000-public-companies-remain-outside-nepals-otc-market/",
+    "headline": "More than 2,000 public companies remain outside Nepal’s OTC market",
+    "sent_at": "2026-12-19T06:32:06.077999+00:00",
+    "dup": true
   }
 ]
