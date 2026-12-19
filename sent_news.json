@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://techpana.com/ride-sharing-public-transport-hotline/",
-    "headline": "राइड शेयरिङ र सार्वजनिक यातायातसम्बन्धी गुनासो सुन्ने हटलाइन ११३७ सञ्चालनमा",
-    "sent_at": "2026-12-12T03:02:19.712258+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293674-2026-12-12-3-19-11",
-    "headline": "कालीमाटीमा आलु र प्याजको मूल्य घट्यो, काउली र परबलको बढ्यो",
-    "sent_at": "2026-12-12T03:32:17.214078+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2075606/silver-diaspora-a-billion-dollar-opportunity-for-nepal",
-    "headline": "सिल्भर डायस्पोरा : नेपाललाई अर्बौं डलरको अवसर",
-    "sent_at": "2026-12-12T04:04:05.830843+00:00"
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/232400",
     "headline": "जलविद्युत् आयोजना अध्ययन सुरु",
     "sent_at": "2026-12-12T04:04:09.540516+00:00"
@@ -7978,5 +7962,21 @@
     "headline": "Malaysia Employment Process Halted Amidst Syndicate and Fraud Allegations",
     "sent_at": "2026-12-19T04:31:57.640641+00:00",
     "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/269763",
+    "headline": "दालचिनी र टिमुर बेच्न कानुनी झन्झट, बिचौलियामार्फत कम मूल्यमा बिक्री गर्नुपर्ने किसानको बाध्यता",
+    "sent_at": "2026-12-19T05:01:50.099388+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/513481.html",
+    "headline": "पालुङ्गोको मूल्य २००, सिताके च्याउ १ हजार रुपैयाँ किलो",
+    "sent_at": "2026-12-19T05:01:53.099526+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/19/791742/second-phase-of-rip-2-green-plus-launched-to-strengthen-nepals-energy-sector/",
+    "headline": "नेपालको ऊर्जा क्षेत्र सुदृढ बनाउन रिप २, ग्रीन प्लसको दोस्रो चरण सुरु",
+    "sent_at": "2026-12-19T05:01:53.966313+00:00"
   }
 ]
