@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://www.eadarsha.com/nep/217588.html",
-    "headline": "पोखराका उद्योगी व्यवसायीसँग अर्थमन्त्रीकाे अन्तरक्रिया",
-    "sent_at": "2026-12-11T17:31:57.297202+00:00"
-  },
-  {
-    "link": "https://www.eadarsha.com/nep/217593.html",
-    "headline": "कुर्दाकुर्दै बित्यो दुई दशक, बन्ने भयो दुम्कीबास–त्रिवेणी सडक",
-    "sent_at": "2026-12-11T23:31:48.341821+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611197/dumre-besisahar-road-to-be-closed-for-seven-and-a-half-hours-daily",
-    "headline": "डुम्रे–बेँसीसहर सडक दैनिक साढे सात घण्टा बन्द हुने",
-    "sent_at": "2026-12-11T23:46:40.260508+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611202/78-percent-of-sanga-dhulikhel-road-expansion-work-completed-seven-months-required",
-    "headline": "साँगा–धुलिखेल सडक विस्तारको ७८ प्रतिशत काम सम्पन्न, सात महिना समय माग",
-    "sent_at": "2026-12-12T00:02:15.506115+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611201/beni-darwang-road-work-remains-incomplete-despite-6-extensions",
-    "headline": "६ पटक म्याद थप्दा पनि बेनी–दरवाङ सडकको काम अधुरै",
-    "sent_at": "2026-12-12T00:02:19.502194+00:00"
-  },
-  {
     "link": "https://risingnepaldaily.com/news/89663",
     "headline": "Govt signals investment-friendly shift with reforms at NIS",
     "sent_at": "2026-12-12T00:02:23.384302+00:00"
@@ -7974,5 +7949,32 @@
     "headline": "Kathmandu Valley Power Supply Disruption Scheduled December 20-29",
     "sent_at": "2026-12-19T02:02:22.971793+00:00",
     "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/612750/nepal-has-experienced-physical-development-but-the-foundation-for-the-future-has-not-been-laid-dr-suryaraj-acharya",
+    "headline": "नेपालमा भौतिक विकास त भयो, तर भविष्यको जग हाल्न सकिएन : डा. सूर्यराज आचार्य",
+    "sent_at": "2026-12-19T02:31:47.596517+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91511/nepal-has-experienced-physical-development-but-the-foundation-for-the-future-has-not-been-laid-dr-suryaraj-acharya",
+    "headline": "Infrastructure Development Lacks Future-Oriented Thinking and Long-Term Planning, Says Infrastructure Expert Dr. Surya Raj Acharya",
+    "sent_at": "2026-12-19T02:31:50.596695+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/19/800564/",
+    "headline": "१० करोडमाथि कर्जा लिने संस्थाको बैंक खाता खोल्ने व्यवस्थामा कडाइ",
+    "sent_at": "2026-12-19T02:31:51.529574+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/513473.html",
+    "headline": "काठमाडौं-निजगढ द्रुतमार्ग: ९ वर्षको खोकना विवाद टुंगिदै, अब नयाँ रेखांकन हुने",
+    "sent_at": "2026-12-19T02:31:54.529723+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.osnepal.com/detail/595712",
+    "headline": "हरित युरियादेखि औद्योगिक ऊर्जासम्म : आयात घटाउन हाइड्रोजनको भूमिका कति ?",
+    "sent_at": "2026-12-19T02:31:55.196986+00:00"
   }
 ]
