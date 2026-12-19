@@ -1,32 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/gold-price-drops-by-rs-7300-per-tola-in-nepali-market-37-24.html",
-    "headline": "Gold price drops by Rs 7,300 per tola in Nepali market",
-    "sent_at": "2026-12-11T14:34:27.795165+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/293658-2026-12-11-14-52-14",
-    "headline": "भोटेकोसी बाढीबाट ४ खर्ब ७२ अर्बको क्षति, पुनर्निर्माण गर्न ७ खर्ब ६६ अर्ब आवश्यक",
-    "sent_at": "2026-12-11T15:03:21.003876+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69532",
-    "headline": "Korea and Nepal launch USD 10 million Agriculture Value Chain Project in Lumbini",
-    "sent_at": "2026-12-11T15:03:24.004073+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69530",
-    "headline": "Nepal-India: Ink to impact",
-    "sent_at": "2026-12-11T15:03:24.953445+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611168/rk-sharmas-idea-to-make-the-association-free-from-political-interference-put-forward-9-national-priorities",
-    "headline": "संघलाई राजनीतिक हस्तक्षेपमुक्त बनाउन आरके शर्माको धारणा, अघि सारे ९ राष्ट्रिय प्राथमिकता",
-    "sent_at": "2026-12-11T15:03:39.949407+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/90508/rk-sharmas-idea-to-make-the-association-free-from-political-interference-put-forward-9-national-priorities",
     "headline": "Former NRNA President RK Sharma Calls for Political Non-Interference and Investment in National Development",
     "sent_at": "2026-12-11T15:03:42.949590+00:00",
@@ -7979,5 +7952,31 @@
     "link": "https://rajdhanidaily.com/id/153266/",
     "headline": "वैदेशिक रोजगारीमा जाने मुलुकका मुद्रा मिश्रित, रियाल स्थिर हुँदा रिंगेट र वन घटे",
     "sent_at": "2026-12-19T00:16:28.003255+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133766",
+    "headline": "कारोबार र परिसूचक दुवैमा गिरावट, तरलता र कारोबार गतिविधिमा पनि थप संकुचन",
+    "sent_at": "2026-12-19T00:46:34.681569+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261219063058.html",
+    "headline": "कोशी प्रदेशमा धानखेतीको क्षेत्रफल खुम्चिँदै गएपनि उत्पादन ३.८३ प्रतिशतले बढ्यो",
+    "sent_at": "2026-12-19T00:46:38.456128+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233189",
+    "headline": "अलैँचीले भित्र्यायो चौँतिस करोड",
+    "sent_at": "2026-12-19T00:46:42.220055+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/612730/25-years-of-chinas-wto-membership-why-couldnt-nepal-benefit",
+    "headline": "चीनको डब्ल्यूटीओ सदस्यताको २५ वर्ष : नेपालले किन लिन सकेन लाभ ?",
+    "sent_at": "2026-12-19T00:46:45.992674+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91491/25-years-of-chinas-wto-membership-why-couldnt-nepal-benefit",
+    "headline": "China's WTO Anniversary Sparks Discussion on Nepal's Economic Gains",
+    "sent_at": "2026-12-19T00:46:48.992841+00:00",
+    "dup": true
   }
 ]
