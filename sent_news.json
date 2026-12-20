@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.himalkhabar.com/145040",
-    "headline": "जनप्रतिनिधिले पारित गरेको बजेटमा सरकारको तजबिज",
-    "sent_at": "2026-12-14T02:31:47.892938+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512072.html",
-    "headline": "तपाईंको डिजिटल कारोबार कति असुरक्षित ? यस्तो छ बैंक नै स्क्यामर बन्दा उजागर भएको तीतो यथार्थ",
-    "sent_at": "2026-12-14T02:31:51.547492+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2076714/fire-breaks-out-in-gurjudhara-kathmandu-estimated-to-cause-damage-worth-rs-6-million",
-    "headline": "काठमाडौंको गुर्जुधारामा आगलागी, ६० लाख बराबरको क्षति भएको अनुमान",
-    "sent_at": "2026-12-14T02:31:55.199171+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/232096/",
-    "headline": "कतारसँगको श्रम सम्झौता पुनरावलोकन गर्न सभामुख अर्यालको आग्रह, कतार पनि सकारात्मक",
-    "sent_at": "2026-12-14T02:31:58.199400+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2076521/a-startup-started-with-a-savings-of-rs-100000-and-invested-rs-150000-in-it",
     "headline": "१ लाखको बचतबाट सुरु स्टार्टअपमा डेढ करोडको ‘लाली’",
     "sent_at": "2026-12-14T02:31:58.704859+00:00"
@@ -7994,6 +7973,29 @@
     "link": "http://english.ratopati.com/story/91684/when-will-the-issue-regarding-the-qualifications-of-governor-poudel-who-has-been-given-priority-be-resolved",
     "headline": "Supreme Court Delay in Governor Qualification Case Poses Risk of Case Dismissal",
     "sent_at": "2026-12-20T13:32:07.287552+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613056/taans-48th-general-assembly-keshav-pandey-elected-as-chairman",
+    "headline": "टानको ४८औँ साधारणसभा : अध्यक्षमा केशव पाण्डे निर्वाचित",
+    "sent_at": "2026-12-20T14:02:17.035315+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/20/801111/",
+    "headline": "मधेशमा ढल्यो यादव नेतृत्वको सरकार : मध्यवधिको खतरा कायमै",
+    "sent_at": "2026-12-20T14:02:20.035633+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261220192526.html",
+    "headline": "‘सरकारले निर्धारण गरेको मूल्यमा दूध बेच्न नसकिने भएर थपेका हौं,’ डीडीसीका महाप्रवन्धक पाण्डे",
+    "sent_at": "2026-12-20T14:02:20.035697+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613052/case-filed-against-shankarlal-agrawal-after-exceeding-the-time-limit-risking-trial-as-punishment",
+    "headline": "शंकरलाल अग्रवाललाई हदम्याद नाघेर मुद्दा दायर, पुर्पक्ष नै सजाय बन्ने जोखिम",
+    "sent_at": "2026-12-20T14:02:20.035704+00:00",
     "dup": true
   }
 ]
