@@ -1,57 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/232476",
-    "headline": "क्लिङ्कर ढुवानीमा विद्युतीय टिप्पर",
-    "sent_at": "2026-12-13T01:31:53.824291+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232475",
-    "headline": "विद्युत् व्यापारमा निजी लगानीलाई प्रवेश",
-    "sent_at": "2026-12-13T01:31:56.824448+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232473",
-    "headline": "सुपर न्यादीको जलमार्ग परीक्षण सुरु",
-    "sent_at": "2026-12-13T01:31:57.701740+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/13/97099",
-    "headline": "एउटै कृषि समूहले बेच्यो सात लाखको अकबरे खुर्सानी, बजारीकरणको छैन चिन्ता",
-    "sent_at": "2026-12-13T02:01:56.632157+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261213071744.html",
-    "headline": "सुन्धारा घटनापछि सरकारले भन्यो : होटलदेखि स्पामा ग्राहक र भिजिटरको विवरण अनिर्वाय राख्नुपर्ने",
-    "sent_at": "2026-12-13T02:01:59.632341+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231952/",
-    "headline": "गाउँमा घट्दै कोदोको उत्पादन, सहरका पाँचतारे होटलसम्म बढ्दै माग",
-    "sent_at": "2026-12-13T02:31:47.793784+00:00"
-  },
-  {
-    "link": "https://www.bbc.com/nepali/articles/cqx2x6rr3xk7o?at_medium=RSS&at_campaign=rss",
-    "headline": "बाढीले समाप्त पारेको त्रिशूलीको रैथाने 'असला माछा फर्किन्छ' तर कहिले",
-    "sent_at": "2026-12-13T02:31:51.586922+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611398/lets-form-a-government-that-creates-prosperity-not-development-spending",
-    "headline": "विकास खर्च गर्ने होइन, समृद्धि सिर्जना गर्ने सरकार बनाऔँ",
-    "sent_at": "2026-12-13T02:31:55.379744+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/13/799425/",
-    "headline": "नेपालमा खाद्य, जल र ऊर्जा संकटको खतरा",
-    "sent_at": "2026-12-13T02:31:59.210866+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/231937/",
-    "headline": "गेटा विश्वविद्यालय यसै वर्ष सञ्चालन हुन्छ, अनशन तोडेर सहकार्य गर्न डा. केसीलाई शिक्षामन्त्रीको आग्रह",
-    "sent_at": "2026-12-13T02:32:02.808034+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/611395/dalit-entrepreneurs-now-get-up-to-rs-5-lakh-in-grants-extensive-changes-in-working-procedures",
     "headline": "दलित उद्यमीलाई अब ५ लाखसम्म अनुदान, कार्यविधिमा व्यापक हेरफेर",
     "sent_at": "2026-12-13T02:32:06.578328+00:00"
@@ -7991,5 +7939,59 @@
     "link": "https://clickmandu.com/2026/12/513524.html",
     "headline": "डलर १५८ रुपैयाँ, पाउण्ड १८९ रुपैयाँ पुग्दा कुन विदेशी मुद्रा कति महँगो ?",
     "sent_at": "2026-12-20T01:02:45.839591+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294297-2026-12-20-1-9-35",
+    "headline": "स्याउ बेचेर जुम्ला भित्रियो ६६ करोड",
+    "sent_at": "2026-12-20T01:31:50.515130+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/20/791919/19000-households-in-jumla-engaged-in-apple-farming-sold-apples-worth-665-million/",
+    "headline": "जुम्लाका १९ हजार घरपरिवार स्याउ खेतीमा, बेचे साढे ६६ करोडको स्याउ",
+    "sent_at": "2026-12-20T01:31:50.515153+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/20/800959/",
+    "headline": "विदेशपछि गाउँमै उद्यम, ट्याक्टरदेखि थ्रेसरसम्म",
+    "sent_at": "2026-12-20T01:31:51.968619+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233307",
+    "headline": "बेतबाँसका सामानसँगै मेसिन डिजाइन",
+    "sent_at": "2026-12-20T01:31:55.537562+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/513531.html",
+    "headline": "किसानलाई ७ रुपैयाँ, उपभोक्तालाई २० रुपैयाँको भार : कति पुग्यो दूधको मूल्य ?",
+    "sent_at": "2026-12-20T01:31:58.537692+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261220070458.html",
+    "headline": "अमेरिकी डलरको बिक्री मूल्य आज १४८ रुपैयाँ, अन्य विदेशी मुद्राको विनिमय दर कति?",
+    "sent_at": "2026-12-20T01:31:58.537720+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/20/800952/",
+    "headline": "विद्युत् क्षेत्रमा संरचनात्मक सुधार",
+    "sent_at": "2026-12-20T01:31:59.287030+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233306",
+    "headline": "सिँचाइ बढेपछि उत्पादनमा सुधार",
+    "sent_at": "2026-12-20T01:32:03.106987+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233305",
+    "headline": "प्राङ्गारिक मल उत्पादन गर्नेलाई सरकारको अनुदान",
+    "sent_at": "2026-12-20T01:32:06.856699+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261220065404.html",
+    "headline": "मधेस प्रदेशमा ५ महिनामा पुँजीगत खर्च ४ प्रतिशत, सरकार अस्थिर रहँदा खर्च प्रभावित",
+    "sent_at": "2026-12-20T01:32:10.599400+00:00"
   }
 ]
