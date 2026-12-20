@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://arthakhabar.com/2026/12/13/142182/",
-    "headline": "नेपाल–कोरिया पर्यटन सम्बन्ध विस्तारमा कोटानको भूमिका महत्वपूर्ण, हिमाल सुरक्षामा सहकार्य आवश्यक",
-    "sent_at": "2026-12-13T04:32:05.557903+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89704",
-    "headline": "Factory blast injures hundreds",
-    "sent_at": "2026-12-13T04:32:09.276321+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations",
-    "headline": "Domestic airlines ordered to provide meals for long delays, full refunds for cancellations",
-    "sent_at": "2026-12-13T05:02:16.217746+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611423/floods-cause-damage-of-rs-30-billion-to-roads-and-bridges-alone-requiring-rs-376-billion-for-reconstruction-alone",
-    "headline": "बाढीले सडक र पुलमा मात्रै ३० अर्बको क्षति, पुनर्निर्माणमा मात्रै ३ खर्ब ७६ अर्ब चाहिने",
-    "sent_at": "2026-12-13T05:02:19.985555+00:00"
-  },
-  {
-    "link": "https://www.gorkhapatraonline.com/news/232524",
-    "headline": "पहिरोका कारण कालीगण्डकी करिडोर अवरुद्ध",
-    "sent_at": "2026-12-13T05:02:23.929744+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90705/floods-cause-damage-of-rs-30-billion-to-roads-and-bridges-alone-requiring-rs-376-billion-for-reconstruction-alone",
-    "headline": "Rasuwa-Bhote Koshi Flood Causes Over NPR 174 Billion Damage to Infrastructure",
-    "sent_at": "2026-12-13T05:02:26.929900+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/90704/bhotekoshi-flood-causes-rs-473-billion-in-damage-economic-contraction-expected-to-be-1-percentage-point",
-    "headline": "National Planning Commission Report Details Unprecedented Flood Damage in Nepal",
-    "sent_at": "2026-12-13T05:02:26.929930+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthasarokar.com/2026/12/e-sewa-broke-down-again-users-started-saying-no-matter-what-day-it-is-the-temperature-of-esewa-remains-the-same.html",
     "headline": "फेरि बिग्रियो इसेवा, प्रयोगकर्ताहरु भन्नथाले- ‘दिन जुनसुकै होस्, इसेवाको पारा उस्तै झुर’",
     "sent_at": "2026-12-13T05:02:27.876292+00:00"
@@ -7996,5 +7959,43 @@
     "link": "https://www.gorkhapatraonline.com/news/233310",
     "headline": "जैमिनीको संशोधित बजेट ७८ करोड १२ लाख",
     "sent_at": "2026-12-20T03:02:06.212752+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294301-2026-12-20-3-13-21",
+    "headline": "कालीमाटीमा आलुको भाउ किलोको ४२, लोकल गोलभेँडाको २५",
+    "sent_at": "2026-12-20T03:31:39.144126+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233328/",
+    "headline": "पछिल्ला २४ घण्टाका ‘ट्रेन्डिङ’ समाचार: भोटेकोशीको राहतदेखि ईभीको सुरक्षासम्म, होर्मुजमा थपियो तेल ढुवानीको जोखिम",
+    "sent_at": "2026-12-20T03:31:39.993263+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/ifa-nepals-first-inaugural-conference-concluded-extensive-discussion-on-tax-topics.html",
+    "headline": "आईएफए नेपालद्वारा प्रथम उद्घाटन सम्मेलन सम्पन्न, करका विषयमा व्यापक छलफल",
+    "sent_at": "2026-12-20T03:31:43.741570+00:00"
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148652",
+    "headline": "उखुको मूल्यप्रति असन्तुष्टि जनाउँदै किसान आन्दोलित, सिरहामा सुगर मिलको गेटमै धर्ना",
+    "sent_at": "2026-12-20T03:31:46.741720+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233326/",
+    "headline": "भोटेकोशी बाढीबाट विस्थापित २८३६ परिवारलाई राहत दिन २८ करोड ३६ लाख आवश्यक",
+    "sent_at": "2026-12-20T03:31:46.741749+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2080635/nepal-leads-in-indian-currency-reserves-with-the-national-bank-holding-859-billion-indian-rupees",
+    "headline": "भारु सञ्चितिमा नेपाल अग्रस्थानमा, राष्ट्र बैंकसँग ८ खर्ब ५९ अर्ब बराबरको भारतीय रुपैयाँ",
+    "sent_at": "2026-12-20T03:31:47.537084+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233321/",
+    "headline": "अधिकांश विदेशी मुद्राको विनिमयदर स्थिर, बहराइन दिनारको मूल्य सामान्य बढ्यो",
+    "sent_at": "2026-12-20T03:31:51.195338+00:00"
   }
 ]
