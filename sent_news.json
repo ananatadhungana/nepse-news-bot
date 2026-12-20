@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://baahrakhari.com/detail/509986",
-    "headline": "चार महिनामै बिमितले नवीकरणमा तिरे सात अर्ब बढी रकम",
-    "sent_at": "2026-12-13T15:02:29.528836+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/13/1057850/",
-    "headline": "बाढी प्रभावित दुई हजार १६७ लाभग्राहीसँग अनुदान सम्झौता",
-    "sent_at": "2026-12-13T15:02:33.430518+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2076612/finance-minister-says-government-will-address-problems-of-real-estate-entrepreneurs",
-    "headline": "अर्थमन्त्री भन्छन्- सरकारले घरजग्गा व्यवसायीका समस्या सम्बोधन गर्छ",
-    "sent_at": "2026-12-13T15:02:36.430663+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/611559/grant-agreements-signed-with-2167-flood-affected-beneficiaries",
-    "headline": "बाढी प्रभावित दुई हजार १६७ लाभग्राहीसँग अनुदान सम्झौता",
-    "sent_at": "2026-12-13T15:02:36.430689+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89728",
-    "headline": "Govt ready to solve problems facing realty businesspersons: Finance Minister",
-    "sent_at": "2026-12-13T15:31:48.077429+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2076628/the-government-itself-entered-the-fray-to-trade-in-gravel-and-stones",
-    "headline": "गिट्टी-ढुङ्गा व्यापार गर्न सरकार आफैं उत्रियो मैदानमा",
-    "sent_at": "2026-12-13T15:31:49.109501+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/tourism/404764",
-    "headline": "अब उडान २ घण्टा ढिला भए खाना खुवाउनुपर्ने, अर्कोमा पठाउँदा थप शुल्क लिन नपाइने",
-    "sent_at": "2026-12-13T15:31:52.109775+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizmandu.com/content/20261213185504.html",
     "headline": "‘बिल्ड नेपाल एक्स्पो’ २० हजारले गरे अवलोकन, घरजग्गा व्यवसायी कारोबार बढ्नेमा आशावादी",
     "sent_at": "2026-12-13T16:01:53.425945+00:00"
@@ -7995,5 +7956,41 @@
     "link": "https://www.ratopati.com/story/613026/schedule-of-farmers-march-in-8-districts-of-madhesh-made-public",
     "headline": "मधेसका ८ जिल्लामा किसान मार्चको कार्यतालिका सार्वजनिक",
     "sent_at": "2026-12-20T11:32:36.356868+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613036/khukuri-business-from-identity-to-income",
+    "headline": "पहिचानदेखि आम्दानीसम्म खुकुरी व्यवसाय",
+    "sent_at": "2026-12-20T12:02:39.160604+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/513739.html",
+    "headline": "जापानीभन्दा सस्तो चिनियाँ ऋणः १.४९ प्रतिशतको कीर्तिमानी बोन्ड प्रतिफल मजबुती हो कि आर्थिक थकानको संकेत ?",
+    "sent_at": "2026-12-20T12:02:43.203259+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613025/when-will-the-issue-regarding-the-qualifications-of-governor-poudel-who-has-been-given-priority-be-resolved",
+    "headline": "‘अग्राधिकार’ पाएको गभर्नर पौडेलको योग्यतासम्बन्धी मुद्दाले कहिले पाउँछ निकास ?",
+    "sent_at": "2026-12-20T12:02:47.084717+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233389",
+    "headline": "लुम्बिनीमा आर्थिक विकास र पर्यटनसम्बन्धी परियोजना  सञ्चालन हुँदै",
+    "sent_at": "2026-12-20T12:02:50.974274+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233388",
+    "headline": "बदलिएको जीवनः बिदेशबाट फर्केर सफल उद्यमी",
+    "sent_at": "2026-12-20T12:02:53.974470+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.setopati.com/global/europe/405278",
+    "headline": "नेपाली मूलका उद्यमी खनालले बेलायतको केयर होममा थपे दुई अर्ब लगानी",
+    "sent_at": "2026-12-20T12:02:54.881506+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/269856",
+    "headline": "शौर्य सिमेन्टको उपहार योजना सार्वजनिक, १०० बोरा खरिदमा स्क्र्याच कुपन",
+    "sent_at": "2026-12-20T12:02:58.783358+00:00"
   }
 ]
