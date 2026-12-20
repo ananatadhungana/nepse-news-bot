@@ -1,50 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/govt-plans-to-commit-three-years-budget-at-once-to-accelerate-infrastructur-79-55.html",
-    "headline": "Govt plans to commit three years’ budget at once to accelerate infrastructure projects: FinMin Wagle",
-    "sent_at": "2026-12-13T13:31:58.735099+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/12/13/imf-to-provide-us-205-m-emergency-loan/",
-    "headline": "IMF to provide US$ 205 M emergency loan",
-    "sent_at": "2026-12-13T13:31:58.735126+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97418",
-    "headline": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-    "sent_at": "2026-12-13T14:02:17.450496+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611554/ecb-expected-to-end-year-with-another-interest-rate-hike",
-    "headline": "ईसीबीले अर्को ब्याजदर वृद्धिसहित वर्षको अन्त्य गर्ने अपेक्षा",
-    "sent_at": "2026-12-13T14:02:21.025219+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90774/ecb-expected-to-end-year-with-another-interest-rate-hike",
-    "headline": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-    "sent_at": "2026-12-13T14:02:24.025391+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232573",
-    "headline": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-    "sent_at": "2026-12-13T14:02:24.025423+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261213194117.html",
-    "headline": "घरजग्गा व्यवसायीलाई अर्थमन्त्रीको आश्वासन, ‘व्यवसाय चलायमान बनाउन नीतिगत सुधार गर्छौं’",
-    "sent_at": "2026-12-13T14:02:24.803774+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611552/rain-causes-damage-worth-crores-to-bankes-brick-industry",
-    "headline": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-    "sent_at": "2026-12-13T14:02:27.803914+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizmandu.com/content/20261213192249.html",
     "headline": "कमर्सियल सवारीसाधनको छुट्टै एक्स्पो गर्ने तयारीमा नाइमा, अनलाइनमार्फत गर्दैछ सर्वेक्षण",
     "sent_at": "2026-12-13T14:02:28.581316+00:00"
@@ -7998,5 +7953,47 @@
     "link": "https://bankingsamachar.com/news/181832/",
     "headline": "‘जलविद्युत् क्षेत्रको पुँजी तीन वर्षदेखि रोकिएको छ, ४० अर्बभन्दा बढी लगानी अलपत्र छ’",
     "sent_at": "2026-12-20T10:32:26.504815+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/51063/",
+    "headline": "Government releases Rs 285.3 million in relief for 2,853 flood-hit families",
+    "sent_at": "2026-12-20T11:02:43.507511+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/153312/",
+    "headline": "३३ हजारभन्दा बढी करदाताले लिए कर छुट सुविधा, साढे ५ अर्ब मिनाहा",
+    "sent_at": "2026-12-20T11:02:47.368381+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91682/34000-people-availed-tax-exemption-facility-as-per-the-finance-act-2083",
+    "headline": "33,713 Taxpayers Utilize Tax Exemptions Worth NPR 5.65 Billion",
+    "sent_at": "2026-12-20T11:02:50.368521+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/181857/",
+    "headline": "उद्यमशीलता र औद्योगिकीकरणका लागि सरकार र निजी क्षेत्रबीच सहकार्य आवश्यक छ : अध्यक्ष श्रेष्ठ",
+    "sent_at": "2026-12-20T11:02:51.066854+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/20/792025/balen-government-fails-to-control-the-impact-of-price-hikes-from-transportation-to-food/",
+    "headline": "यातायातदेखि भान्सासम्म महँगीको मार- नियन्त्रणमा असफल बालेन सरकार",
+    "sent_at": "2026-12-20T11:02:54.813246+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613005/power-cuts-for-infrastructure-upgrades-or-an-excuse-for-unannounced-load-shedding",
+    "headline": "पूर्वाधार स्तरोन्नतिका लागि विद्युत् कटौती कि अघोषित लोडसेडिङको बहाना ?",
+    "sent_at": "2026-12-20T11:02:58.505689+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91676/power-cuts-for-infrastructure-upgrades-or-an-excuse-for-unannounced-load-shedding",
+    "headline": "Electricity Demand Surges in Nepal Amidst Cold Weather, Causing Power Outages",
+    "sent_at": "2026-12-20T11:03:01.505860+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/91678/balaju-substation-undergoing-repairs-power-supply-to-resume-by-this-evening",
+    "headline": "Nepal Electricity Authority Continues Repair Work at Balaju Substation",
+    "sent_at": "2026-12-20T11:03:02.227925+00:00"
   }
 ]
