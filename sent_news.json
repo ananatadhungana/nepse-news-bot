@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://www.gorkhapatraonline.com/news/232521",
-    "headline": "उद्योग थपिएपछि थप विद्युत् आवश्यक",
-    "sent_at": "2026-12-13T05:02:35.886461+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007980",
-    "headline": "नेपालमा इन्टरप्राइज प्रविधि बजार विस्तार गर्दै लेनोभो, सर्भरदेखि एआई पूर्वाधारसम्मका समाधानमा जोड",
-    "sent_at": "2026-12-13T05:32:14.727226+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100007976",
-    "headline": "वैदेशिक रोजगारीका पीडितको उजुरी अब अनलाइनबाटै, ५६५ जनालाई प्रशिक्षण",
-    "sent_at": "2026-12-13T05:32:18.573216+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/611434/floods-cause-loss-of-700000-workdays-of-employment-367-percent-of-households-unemployed",
     "headline": "बाढीले ७ लाख कार्यदिनको रोजगारी गुम्यो, ३६.७ प्रतिशत घरमुली बेरोजगार",
     "sent_at": "2026-12-13T05:32:29.706215+00:00"
@@ -7998,5 +7983,20 @@
     "link": "https://bizpati.com/2026/12/233330/",
     "headline": "मोबाइल बैंकिङबाट पैसा चोरी भयो भने के गर्ने? बैंकमा उजुरीदेखि रकम फिर्तासम्मको प्रक्रिया बुझौँ",
     "sent_at": "2026-12-20T03:46:32.685104+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261220094218.html",
+    "headline": "साफ्टा सुविधामा भन्सारको कडाइ, व्यवसायी भन्छन्- राजस्व बढाउन सहुलियत रोक्न खोजियो",
+    "sent_at": "2026-12-20T04:02:10.645457+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/jewellery/405220",
+    "headline": "डलर २१ महिनाकै उच्च, सुनको भाउ लगातार दोस्रो साता पनि घट्यो",
+    "sent_at": "2026-12-20T04:02:14.552703+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/govt-construction-company-to-take-over-long-stalled-bridges-including-kanka-93-54.html",
+    "headline": "Govt construction company to take over long-stalled bridges, including Kankai",
+    "sent_at": "2026-12-20T04:02:18.472773+00:00"
   }
 ]
