@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/232310/",
-    "headline": "बन्दीपुर केबलकारले पुस २७ गते साधारण सभा गर्ने, लाभांश प्रस्ताव छैन",
-    "sent_at": "2026-12-15T04:02:13.792368+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2077491/dhulikhel-khawa-road-section-to-be-upgraded-by-closing-vehicles-from-20th-december",
-    "headline": "६ पुसदेखि सवारी बन्द गरेर धुलिखेल–खावा सडकखण्ड स्तरोन्नति गरिँदै",
-    "sent_at": "2026-12-15T04:31:52.014267+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232745",
-    "headline": "निर्माणको गति लिँदै नारायणी पुल",
-    "sent_at": "2026-12-15T04:31:55.695741+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/232321/",
-    "headline": "पुँजीबजार बिहानी अपडेट : लाभांशदेखि आईपीओसम्म, के–के हुँदैछ आज ?",
-    "sent_at": "2026-12-15T04:31:59.542381+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611816/dhulikhel-khawa-road-section-being-closed-for-upgrading",
-    "headline": "धुलिखेल–खावा सडकखण्ड स्तरोन्नतिका लागि बन्द गरिँदै",
-    "sent_at": "2026-12-15T04:32:02.542552+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/90927/dhulikhel-khawa-road-section-being-closed-for-upgrading",
-    "headline": "Arniko Highway Section in Dhulikhel-Khawa to Close for Upgradation",
-    "sent_at": "2026-12-15T04:32:02.542591+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171359",
-    "headline": "पूँजीबजार सुधारका तीन कामको समयसीमा आज सकिँदै, कति भयो प्रगति?",
-    "sent_at": "2026-12-15T04:32:03.406716+00:00"
-  },
-  {
     "link": "https://bankingkhabar.com/archives/171356",
     "headline": "बैंकिङ क्षेत्रमा शाखा पुनर्संरचना तीव्र, राष्ट्र बैंकको नीतिपछि १५० शाखा गाभिए",
     "sent_at": "2026-12-15T04:32:07.290735+00:00"
@@ -7991,5 +7954,41 @@
     "link": "https://bizpati.com/2026/12/233658/",
     "headline": "बैंकिङ प्रणालीमा तरलता साढे २ खर्ब नजिक",
     "sent_at": "2026-12-21T14:03:27.856866+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233660/",
+    "headline": "दूधको मूल्य बढ्नु अपराध होइन : प्रल्हाद दाहाल",
+    "sent_at": "2026-12-21T14:32:30.403527+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2081863/despite-fertilizer-shortage-and-initial-drought-rice-production-reaches-record-high",
+    "headline": "मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च",
+    "sent_at": "2026-12-21T14:32:31.288895+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314066",
+    "headline": "अर्थमन्त्रीको आह्वानमा भोटेकोशी बाढीपछिको अवस्थाबारे छलफल",
+    "sent_at": "2026-12-21T14:32:34.860619+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2081765/load-shedding-in-the-capital-as-neas-estimates-do-not-match",
+    "headline": "हिउँदमा बिजुली नपुग्ने थाहा थियो, विकल्प नखोजी प्राधिकरणले लोडसेडिङ गरिदियो",
+    "sent_at": "2026-12-21T14:32:38.673919+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/economy/405360",
+    "headline": "कम्पनी ऐनको मस्यौदामा राखिएका यी प्रावधानबाट झस्कियो निजी क्षेत्र, १३ व्यवस्था हटाउन सुझाव",
+    "sent_at": "2026-12-21T14:32:42.261751+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233525",
+    "headline": "बागमती प्रदेशसभाको बजेट अधिवेशन मध्यरातिबाट अन्त्य हुँदै",
+    "sent_at": "2026-12-21T14:32:46.111707+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/21/792463/where-was-the-1-9-billion-rupees-released-for-flood-victims-spent-with-list/",
+    "headline": "बाढीपीडितका लागि निकासा भएको १ अर्ब ९० करोड कहाँ–कहाँ खर्च भयो ? (सूचिसहित)",
+    "sent_at": "2026-12-21T14:32:49.918938+00:00"
   }
 ]
