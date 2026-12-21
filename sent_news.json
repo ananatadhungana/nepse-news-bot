@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://www.thahakhabar.com/detail/313643",
-    "headline": "तोलामा १६ सयले घट्यो आज सुन",
-    "sent_at": "2026-12-15T05:32:00.255362+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/gold-price-dropped-by-1600-rupees.html",
-    "headline": "सुनको मूल्य १६ सय रुपैयाँले घट्यो",
-    "sent_at": "2026-12-15T05:32:00.255366+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261215111036.html",
-    "headline": "फर्स्ट माइक्रोफाइनान्समा तीन सञ्चालक चुनिए, ग्लोबल आइएमईका राजा अर्याल अध्यक्ष",
-    "sent_at": "2026-12-15T05:32:01.031741+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/gold-price-falls-4.html",
-    "headline": "Gold price falls by Rs 1,600 per tola, silver drops by Rs 70",
-    "sent_at": "2026-12-15T05:32:04.031914+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261215110009.html",
-    "headline": "नेसनल हाइड्रो डेभलपरको साधारण सभा पुस २२ गते, १०% बोनस सेयरको प्रस्ताव पारित गर्ने",
-    "sent_at": "2026-12-15T05:32:04.763714+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90936/notice-to-submit-claims-for-those-missing-in-the-suwa-bhotekoshi-floods",
-    "headline": "National Disaster Risk Reduction and Management Authority Issues Urgent Notice Regarding Missing Persons in Rasuwa-BhoteKoshi Flood",
-    "sent_at": "2026-12-15T05:32:08.506691+00:00"
-  },
-  {
     "link": "https://risingnepaldaily.com/news/89790",
     "headline": "Morang farmers shun organic fertiliser despite shortages",
     "sent_at": "2026-12-15T05:32:12.235045+00:00"
@@ -7992,5 +7959,39 @@
     "link": "https://www.bbc.com/nepali/articles/c9n77lrznj4eo?at_medium=RSS&at_campaign=rss",
     "headline": "चिनियाँ सामान नेपालमा किन 'महँगिँदै', चीनले भन्सारमा लिएको शुल्क कस्तो?",
     "sent_at": "2026-12-21T15:02:46.574130+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2081886/doubts-in-gold-and-silver-trade-no-quality-assurance",
+    "headline": "सुनचाँदी कारोबारमा शङ्कैशङ्का, छैन गुणस्तर सुनिश्चितता",
+    "sent_at": "2026-12-21T15:32:04.977990+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/daily-turnover-records-mere-rs-314-billion-as-nepse-falls-to-3-month-low-29-24.html",
+    "headline": "Daily turnover records mere Rs 3.14 billion as NEPSE falls to 3-month low",
+    "sent_at": "2026-12-21T15:32:07.978142+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/farmers-welcome-increase-in-milk-prices-50-18.html",
+    "headline": "Farmers welcome increase in milk prices",
+    "sent_at": "2026-12-21T15:32:07.978178+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/21/792368/citizens-home-loan-facility-loan-of-up-to-rs-50-million-at-low-interest-rate-repayable-over-25-years/",
+    "headline": "‘सिटिजन्स होम लोन’ सुविधा : सस्तो ब्याजदरमै ५ करोडसम्म कर्जा, २५ वर्षसम्म तिर्नमिल्ने व्यवस्था",
+    "sent_at": "2026-12-21T15:32:08.589256+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html",
+    "headline": "Public procurement hurdles threaten Kathmandu’s capital spending, says Deputy Mayor Dangol",
+    "sent_at": "2026-12-21T15:32:11.589439+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html",
+    "headline": "NEPSE falls to lowest level since September 11",
+    "sent_at": "2026-12-21T15:32:11.589469+00:00",
+    "dup": true
   }
 ]
