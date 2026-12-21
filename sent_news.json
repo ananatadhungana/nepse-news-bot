@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/232726",
-    "headline": "गतिशील मुद्राको प्रभाव",
-    "sent_at": "2026-12-15T02:32:13.481271+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611801/flood-damaged-timure-health-post-operational",
-    "headline": "बाढीले क्षतिग्रस्त टिमुरे स्वास्थ्यचौकी सञ्चालनमा",
-    "sent_at": "2026-12-15T02:32:17.224369+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261215084541.html",
-    "headline": "विकास ऋणपत्रबाट १० अर्ब उठाउँदै सरकार, लगानीकर्ताले बुधबार बोलकबोल गर्न पाउने",
-    "sent_at": "2026-12-15T03:02:20.265938+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/15/97146",
-    "headline": "आगामी माघमा ‘द होटल एक्स्पो २०२७’ हुँदै, १५ हजार बढी आगन्तुकको सहभागिता रहने अपेक्षा",
-    "sent_at": "2026-12-15T03:02:23.975957+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611802/barriers-at-border-taxes-on-coral-the-impact-of-inflation-on-the-nepali-market",
-    "headline": "नाकामा अवरोध, कोरलामा कर : नेपाली बजारमा महँगीको मार",
-    "sent_at": "2026-12-15T03:02:27.720952+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90913/barriers-at-border-taxes-on-coral-the-impact-of-inflation-on-the-nepali-market",
-    "headline": "Price Hikes Hit Nepali Market Amidst China Border Disruptions",
-    "sent_at": "2026-12-15T03:02:30.721110+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizkhabar.com/269417",
     "headline": "आगामी माघमा ‘द होटल एक्स्पो २०२७’ हुँदै, ‘स्टल’ बुकिङ खुला",
     "sent_at": "2026-12-15T03:02:30.721138+00:00",
@@ -7996,5 +7965,35 @@
     "link": "https://clickmandu.com/2026/12/514045.html",
     "headline": "साहस ऊर्जालाई हकप्रद सेयर निष्कासनको अनुमति",
     "sent_at": "2026-12-21T12:32:52.946031+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233647/",
+    "headline": "तीन कम्पनीको झन्डै २ अर्बको आईपीओ आउँदै",
+    "sent_at": "2026-12-21T13:04:08.576566+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/21/801298/",
+    "headline": "नेपाल–चाइना चेम्बरको साधारण सभाप्रति बोर्ड सदस्य शेर्पाको आपत्ति, पारदर्शिताको माग",
+    "sent_at": "2026-12-21T13:04:14.764075+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2081048/disappointment-in-five-sectors-of-the-stock-market-banking-raising-hope",
+    "headline": "सेयर बजारका पाँच सेक्टरमा निराशा, आशा जगाउँदै बैंकिङ",
+    "sent_at": "2026-12-21T13:04:18.498998+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233640/",
+    "headline": "कानुन व्यवसायीलाई पुँजी बजारको प्रशिक्षण दिँदै धितोपत्र बोर्ड, आईपीओदेखि दोस्रो बजारसम्म छलफल",
+    "sent_at": "2026-12-21T13:04:22.271220+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2081719/the-ordinance-appears-to-be-trying-to-untie-a-big-knot-by-changing-the-tax-law",
+    "headline": "अध्यादेशबाट कर कानुन फेरबदलले ठूलो गाँठो फुकाउन खोजेको देखिन्छ",
+    "sent_at": "2026-12-21T13:04:38.502526+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html",
+    "headline": "As study destinations shift, Nepal’s overseas education bill keeps rising",
+    "sent_at": "2026-12-21T13:04:42.262902+00:00"
   }
 ]
