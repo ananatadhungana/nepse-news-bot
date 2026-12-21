@@ -1,33 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/232656",
-    "headline": "ठेक्कामा मिलेमतोको आशङ्कामा कर्मचारीका मोबाइल जाँचिँदै",
-    "sent_at": "2026-12-14T09:02:28.782568+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512250.html",
-    "headline": "नेपाल ग्यासले नष्ट गर्‍यो कुच्चिएका र म्याद नाघेका १ हजार ५४० सिलिन्डर",
-    "sent_at": "2026-12-14T09:02:28.782576+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232655",
-    "headline": "उखुको मूल्य एक हजार २५ रुपियाँ कायम गर्न किसानको माग",
-    "sent_at": "2026-12-14T09:02:30.667947+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611678/concerns-about-increased-risk-from-syarse-river-blocked-by-dry-landslide",
-    "headline": "सुक्खा पहिरोले थुनिएको स्यार्से खोलाबाट जोखिम बढ्ने चिन्ता",
-    "sent_at": "2026-12-14T09:02:34.366944+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/90855/concerns-about-increased-risk-from-syarse-river-blocked-by-dry-landslide",
-    "headline": "Dry Landslide Blocks Syarse River, Locals Fear Flood Risk",
-    "sent_at": "2026-12-14T09:02:37.367094+00:00",
-    "dup": true
-  },
-  {
     "link": "https://english.onlinekhabar.com/man-arrested-in-kathmandu-with-60-grams-of-gold-after-returning-from-qatar.html",
     "headline": "Man arrested in Kathmandu with 60 grams of gold after returning from Qatar",
     "sent_at": "2026-12-14T09:02:40.481769+00:00"
@@ -7996,5 +7968,33 @@
     "link": "https://www.thahakhabar.com/detail/314023",
     "headline": "पाँच रुपैयाँ मूल्य बढ्दा पनि किसान उत्साही",
     "sent_at": "2026-12-21T04:32:20.501481+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171572",
+    "headline": "निर्माण क्षेत्रमा बैंकको कर्जा झन्डै ३४ अर्बले बढ्यो, कुन बैंकको लगानी कति ?",
+    "sent_at": "2026-12-21T05:02:16.458617+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/temporary-vehicle-crossing-established-over-budhi-gandaki-river-using-concrete-pipes.html",
+    "headline": "Temporary vehicle crossing established over Budhi Gandaki River using concrete pipes",
+    "sent_at": "2026-12-21T05:02:19.458809+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261221102603.html",
+    "headline": "एसवाई प्यानलले इकमर्समा थप लगानी नगर्ने, अघि बढायो सहायक कम्पनी बन्दको प्रक्रिया",
+    "sent_at": "2026-12-21T05:02:20.247008+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233544/",
+    "headline": "निर्माण क्षेत्रमा बैंकहरूको कर्जा ३४ अर्बले बढ्यो, कुन बैंकको कति ?",
+    "sent_at": "2026-12-21T05:02:23.247154+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171568",
+    "headline": "बाढीपीडितको बीमा रकम अड्कियो, ५० प्रतिशत अग्रिम भुक्तानीमै संकट !",
+    "sent_at": "2026-12-21T05:02:23.247184+00:00",
+    "dup": true
   }
 ]
