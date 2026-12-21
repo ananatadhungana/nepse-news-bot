@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261214120641.html",
-    "headline": "निर्जीवन बीमा कम्पनीका सीइओहरुको संगठनमा अशोक खड्का अध्यक्ष, उपाध्यक्षमा पन्त",
-    "sent_at": "2026-12-14T06:32:05.217957+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2076836/what-will-the-future-of-the-nepali-capital-market-be-like",
     "headline": "कस्तो होला नेपाली पूँजी बजारको भविष्य ?",
     "sent_at": "2026-12-14T06:32:09.019673+00:00"
@@ -7996,6 +7991,12 @@
     "link": "https://clickmandu.com/2026/12/513792.html",
     "headline": "नेपालमै बसेर विदेशी कम्पनीमा काम गर्न पाइने,घुमन्ते श्रमिकका लागि छुट्टै भिसा व्यवस्था प्रस्ताव",
     "sent_at": "2026-12-21T02:02:07.806648+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/daily-power-cuts-planned-in-various-parts-of-kathmandu-until-december-27-18-78.html",
+    "headline": "Daily power cuts planned in various parts of Kathmandu until December 27",
+    "sent_at": "2026-12-21T02:16:38.624299+00:00",
     "dup": true
   }
 ]
