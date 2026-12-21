@@ -1,66 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/232709",
-    "headline": "विकासलाई गति दिन छुट्टै ‘प्राधिकरण’",
-    "sent_at": "2026-12-15T01:02:26.887160+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512342.html",
-    "headline": "३६ हजार हेक्टरमा सिँचाइ पुर्‍याउने बबई आयोजना अन्तिम चरणमा, २६ अर्ब खर्चिँदै",
-    "sent_at": "2026-12-15T01:02:30.595115+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/bhotekoshi-flood-cause-rs-47267-billion-in-losses-recovery-needs-exceed-rs--44-29.html",
-    "headline": "Bhotekoshi flood cause Rs 472.67 billion in losses; recovery needs exceed Rs 706 billion",
-    "sent_at": "2026-12-15T01:02:33.595271+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261215062038.html",
-    "headline": "नेपाली अर्थतन्त्रको वास्तविक तस्बिर : बाह्य स्थिरता, आन्तरिक कमजोरी र समृद्धिको अधुरो यात्रा",
-    "sent_at": "2026-12-15T01:02:34.308637+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/153096/",
-    "headline": "प्रदूषणको कारक बन्दै एनसेल डाटा सेन्टर : थरथरी हल्लिन्छन् स्थानीयका घर, धुवाँ र आवाजको सास्ती उस्तै",
-    "sent_at": "2026-12-15T01:02:38.105150+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/15/nepal-opens-electricity-trade-and-transmission-projects-to-private-sector-1797297079",
-    "headline": "Nepal opens electricity trade and transmission projects to private sector",
-    "sent_at": "2026-12-15T01:32:07.117119+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/social/404859",
-    "headline": "बिर्ता उन्मूलनको ६७ वर्षपछि जग्गा दर्ता खुल्यो, शुल्क र दस्तुर तोकियो",
-    "sent_at": "2026-12-15T01:32:10.823337+00:00"
-  },
-  {
-    "link": "https://www.bbc.com/nepali/articles/c3grevd4ede0o?at_medium=RSS&at_campaign=rss",
-    "headline": "इम्बोस्ड नम्बरप्लेट जडान ठप्प, 'अदालतको फैसलाको प्रतीक्षा'",
-    "sent_at": "2026-12-15T01:32:14.556044+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512355.html",
-    "headline": "गत वर्षकै ३२ करोड बक्यौता, नयाँ मूल्य नतोकिँदा उखु किसान असन्तुष्ट",
-    "sent_at": "2026-12-15T01:32:18.239994+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232717",
-    "headline": "हस्तकलाका सामग्री निर्यात बढ्दै",
-    "sent_at": "2026-12-15T01:32:21.918161+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/15/799863/",
-    "headline": "नक्कली बीजकको आशंका, राजस्व छलीदेखि सरकारी भुक्तानीसम्म प्रश्न",
-    "sent_at": "2026-12-15T01:32:25.602484+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/15/790380/the-search-for-an-alternative-economy-for-economic-development/",
-    "headline": "आर्थिक विकासको लागि ‘वैकल्पिक अर्थतन्त्र’ को खोजी",
-    "sent_at": "2026-12-15T02:02:16.928117+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/611800/three-more-oil-tankers-catch-fire-in-strait-of-hormuz-iran-claims-they-hit-sea-mines",
     "headline": "स्ट्रेट अफ होर्मुजमा थप तीन तेल ट्यांकरमा आगलागी, समुद्री सुरुङ-माइनमा ठोक्किएको इरानको दाबी",
     "sent_at": "2026-12-15T02:02:20.694834+00:00"
@@ -7992,5 +7931,71 @@
     "link": "https://bankingsamachar.com/news/181972/",
     "headline": "एस के टी नेपालले भित्र्यायो थाइ मिनी टिलर, पेट्रोलबाट चल्ने, मूल्य ५० हजार रुपैयाँ",
     "sent_at": "2026-12-21T11:32:48.196396+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100008085",
+    "headline": "नेपाल–भारत पीटुपी भुक्तानी प्रणालीमा महालक्ष्मी विकास बैंकको सफल परिक्षण",
+    "sent_at": "2026-12-21T12:02:33.898675+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69802",
+    "headline": "Government yet to adjust fuel prices despite cheaper oil imports",
+    "sent_at": "2026-12-21T12:02:34.767846+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133848",
+    "headline": "कानून व्यवसायी र न्याय क्षेत्रका सरोकारवालालाई पूँजी बजारसम्बन्धी प्रशिक्षण",
+    "sent_at": "2026-12-21T12:02:37.768003+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514035.html",
+    "headline": "‘किसान उत्पादन गर्छन्, उद्योग कच्चा पदार्थ खोज्दै विदेश भौँतारिन्छन्’",
+    "sent_at": "2026-12-21T12:02:38.610183+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html",
+    "headline": "Sugarcane farmers announce relay hunger strike, mill shutdown over prices",
+    "sent_at": "2026-12-21T12:02:41.610340+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233623/",
+    "headline": "बंगलादेशको कुल व्यापारमा नेपालको हिस्सा एक प्रतिशतभन्दा कम, व्यापार विस्तार गर्न राजदूत रहमानको जोड",
+    "sent_at": "2026-12-21T12:02:41.610366+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/269938",
+    "headline": "पूँजी बजारका कानुनी मुद्दामा कानून व्यवसायीलाई प्रशिक्षण, न्याय क्षेत्र र नियामकबीच सहकार्यमा जोड",
+    "sent_at": "2026-12-21T12:02:41.610370+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/181993/",
+    "headline": "एमबीए अध्ययनका लागि ६ विद्यार्थीलाई छात्रवृत्ति दिने लक्ष्मी सन्राइज बैंक र पोखरा विश्वविद्यालयबीच सम्झौता",
+    "sent_at": "2026-12-21T12:02:42.610840+00:00"
+  },
+  {
+    "link": "https://techpana.com/ncell-fined-network-outage/",
+    "headline": "झन्डै ४ घण्टा नेटवर्क ठप्प भएपछि एनसेललाई ५० हजार जरिवाना, सेवाग्राहीलाई क्षतिपूर्ति दिन नियामकको निर्देशन",
+    "sent_at": "2026-12-21T12:02:46.416241+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261221172256.html",
+    "headline": "सेयर बजार ओरालो लाग्दा ३८.९ प्रतिशतले घट्यो पुँजीगत लाभकर, मंसिरमा जम्मा ३७.४९ करोड",
+    "sent_at": "2026-12-21T12:02:49.416395+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/224318/",
+    "headline": "ईभी बजारमा सात सिटे गाडीको प्रतिस्पर्धा बढ्दै, महिन्द्राले ल्याउँदै ‘बिकन’",
+    "sent_at": "2026-12-21T12:02:50.398902+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/21/97371",
+    "headline": "सडक निर्माणले मनकामना केबलकारको समय फेरियो, यस्तो छ नयाँ तालिका",
+    "sent_at": "2026-12-21T12:02:54.258064+00:00"
   }
 ]
