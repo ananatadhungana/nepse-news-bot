@@ -1,56 +1,5 @@
 [
   {
-    "link": "https://www.bbc.com/nepali/articles/cmn80w9vz247o?at_medium=RSS&at_campaign=rss",
-    "headline": "विपक्षीको मागबमोजिम संसद् अधिवेशन बोलाइयो, छलफलका विषय केके",
-    "sent_at": "2026-12-15T15:03:14.507018+00:00"
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/12/15/tatopani-khasa-trade-point-to-reopen-for-two-weeks-in-december/",
-    "headline": "Tatopani-Khasa trade point to reopen for two weeks in December",
-    "sent_at": "2026-12-15T15:03:17.507173+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2077847/balance-of-payments-situation-at-3-5-trillion-surplus",
-    "headline": "शोधनान्तर स्थिति साढे ३ खर्ब बचतमा",
-    "sent_at": "2026-12-15T15:03:17.507204+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2077814/inflation-on-the-rise-reaching-6-08-percent-in-kartik",
-    "headline": "चुलिँदै महँगी, कात्तिकमा पुग्यो ६.०८ प्रतिशत",
-    "sent_at": "2026-12-15T15:03:17.507211+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/tatopani-border-crossing-to-reopen-for-10-days-in-december-18-90.html",
-    "headline": "Tatopani border crossing to reopen for 10 days in December",
-    "sent_at": "2026-12-15T15:03:17.507214+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171368",
-    "headline": "पुसमा पनि घट्यो बैंकहरूको ब्याजदर, मुद्दती निक्षेपमा औसत ३.८४९ प्रतिशत मात्रै",
-    "sent_at": "2026-12-15T15:03:17.507306+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171366",
-    "headline": "रेमिट्यान्सको बलियो साथले अर्थतन्त्रमा सुधार, शोधनान्तर बचत ३ खर्ब ५४ अर्ब नाघ्यो",
-    "sent_at": "2026-12-15T15:03:17.507310+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2077771/global-equity-funds-solar-energy-investment-reaches-227-5-mw",
-    "headline": "ग्लोबल इक्विटी फन्डको सौर्य ऊर्जा लगानी २२७.५ मेगावाट पुग्यो",
-    "sent_at": "2026-12-15T15:03:18.687573+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611990/npc-decides-to-keep-petroleum-product-prices-unchanged",
-    "headline": "पेट्रोलियम पदार्थको मूल्य यथावत् राख्ने निगमको निर्णय",
-    "sent_at": "2026-12-15T15:32:59.583008+00:00"
-  },
-  {
     "link": "https://www.thahakhabar.com/detail/313696",
     "headline": "विदेशी सञ्चिति पर्याप्त : राष्ट्र बैंक",
     "sent_at": "2026-12-15T15:33:02.583173+00:00",
@@ -7996,5 +7945,53 @@
     "link": "https://bizmandu.com/content/20261222150147.html",
     "headline": "सार्वजनिक सवारी देशभर २ लाख ११ हजार, तीन पांग्रेको हिस्सा सबैभन्दा धेरै २४ प्रतिशत",
     "sent_at": "2026-12-22T09:32:46.012530+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/22/police-file-report-on-rs246-million-irregularities-at-ddc",
+    "headline": "Police file report on Rs246 million irregularities at DDC",
+    "sent_at": "2026-12-22T10:03:36.527696+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newbusinessage.com/story/51085/",
+    "headline": "NEPSE edges 0.29% higher",
+    "sent_at": "2026-12-22T10:03:36.527715+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/icra-nepal-reaffirms-rapti-hydros-b-rating-withdraws-aviyan-laghubittas-rating-2026-12-22",
+    "headline": "ICRA Nepal Reaffirms Rapti Hydro’s B+ Rating, Withdraws Aviyan Laghubitta’s Rating",
+    "sent_at": "2026-12-22T10:03:37.385231+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133891",
+    "headline": "ढुवानी अनुगमनमा कडाइ, कर छली गर्नेलाई २५ हजारसम्म जरिवाना प्रस्ताव",
+    "sent_at": "2026-12-22T10:03:41.177276+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/22/one-rupee-earned-exports-6-rupees-32/",
+    "headline": "निर्यातबाट एक रुपैयाँ आम्दानी, आयातमा ६ रुपैयाँ ३२ पैसा खर्च",
+    "sent_at": "2026-12-22T10:03:44.996133+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314114",
+    "headline": "उद्योगमन्त्री र साउदी अरबका राजदूतबीच शिष्टाचार भेट",
+    "sent_at": "2026-12-22T10:03:48.850567+00:00"
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/22/145553/",
+    "headline": "सेवा अवरुद्ध गरेपछि एनसेलमाथि प्राधिकरणको कारबाही",
+    "sent_at": "2026-12-22T10:03:52.691180+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233616",
+    "headline": "उद्योगमन्त्री र साउदी अरबका राजदूतबिच शिष्टाचार भेट",
+    "sent_at": "2026-12-22T10:03:55.691331+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://techpana.com/mandatory-ebilling-telecom-internet-providers/",
+    "headline": "टेलिकम र इन्टरनेट सेवाप्रदायकको बिलिङ सिधै राजस्व प्रणालीमा जोड्न सिफारिस, ई-बिलिङ अनिवार्य गरिँदै",
+    "sent_at": "2026-12-22T10:03:56.532358+00:00"
   }
 ]
