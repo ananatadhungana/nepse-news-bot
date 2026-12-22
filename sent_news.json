@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/181391/",
-    "headline": "नेपाल बाहिरबाट बारम्बार सिस्टममा आक्रमणको प्रयास भएको इसेवाको दाबी, अवरुद्ध सेवा पुनः सञ्चालन",
-    "sent_at": "2026-12-16T07:02:44.997209+00:00",
-    "dup": true
-  },
-  {
     "link": "http://english.ratopati.com/story/91100/dipayal-the-bustling-regional-headquarters-is-becoming-deserted",
     "headline": "Dipayal's Economic Activity Declines After Capital Shift",
     "sent_at": "2026-12-16T07:02:45.705968+00:00"
@@ -7988,5 +7982,11 @@
     "link": "https://www.ratopati.com/story/613574/over-rs-1329-million-in-relief-distributed-to-bhotekoshi-flood-victims-in-rasuwa",
     "headline": "भोटेकोशी बाढीपीडितलाई रसुवामा १३ करोड २९ लाखभन्दा बढी राहत वितरण",
     "sent_at": "2026-12-22T17:32:12.275135+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294545-2026-12-22-23-0-24",
+    "headline": "जापानी येन र साउदी रियालको मूल्य घट्दा महँगिए सबै विदेशी मुद्रा",
+    "sent_at": "2026-12-22T23:02:10.792230+00:00",
+    "dup": true
   }
 ]
