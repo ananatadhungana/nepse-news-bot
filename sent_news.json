@@ -1,51 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/611939/inflation-reaches-608-percent-in-kartik-prices-of-ghee-and-fruits-increase-at-high-rate",
-    "headline": "कात्तिकमा मुद्रास्फीति ६.०८ प्रतिशत पुग्यो, घ्यूतेल र फलफूलको मूल्य उच्च दरमा वृद्धि",
-    "sent_at": "2026-12-15T11:02:41.403802+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/society/293931-2026-12-15-11-28-20",
-    "headline": "पुसमा १० दिन तातोपानी नाका खुल्ने",
-    "sent_at": "2026-12-15T11:32:07.789424+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/15/remittance-inflows-rise-23-3-percent-to-rs847-55-billion",
-    "headline": "Remittance inflows rise 23.3 percent to Rs847.55 billion",
-    "sent_at": "2026-12-15T11:32:11.567765+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133614",
-    "headline": "प्राथमिक निष्कासन नियम सुधारमा नेपाल र  बंगलादेश: बंगलादेशमा खुला अडान र स्पष्ट समयसीमा, नेपालमा ‘अघोषित’ रोक र अन्योल",
-    "sent_at": "2026-12-15T11:32:15.247562+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133611",
-    "headline": "अरुणोदय डिस्टिलरीले बारामा नयाँ प्लान्ट बनाउँदै, दैनिक २० हजार लिटर स्प्रिट उत्पादन गर्ने लक्ष्य",
-    "sent_at": "2026-12-15T11:32:19.001012+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261215171311.html",
-    "headline": "एन-ट्याग अब ढुवानीका साधनमा पनि, ट्रिपर तथा ट्रक व्यवसायी समितिसँग प्रभु बैंकको सम्झौता",
-    "sent_at": "2026-12-15T11:32:22.780790+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611948/six-people-including-ddcs-acting-deputy-general-manager-arrested",
-    "headline": "डीडीसीका निमित्त नायब महाप्रबन्धक अधिकारीसहित ६ जना पक्राउ",
-    "sent_at": "2026-12-15T11:32:26.557932+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69624",
-    "headline": "Aryal appointed as Chair of Citizen Investment Trust",
-    "sent_at": "2026-12-15T12:02:28.871397+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133615",
-    "headline": "घट्दो ब्याजदरलाई शेयर बजारको रिजेक्सन: कारोबार रकम ५०% ले खुम्चियो",
-    "sent_at": "2026-12-15T12:02:31.871577+00:00",
-    "dup": true
-  },
-  {
     "link": "https://baahrakhari.com/detail/510199",
     "headline": "निजी क्षेत्रले बढाए कर्जा,चार महिनामा १ खर्ब ९६ अर्ब ऋण प्रवाह",
     "sent_at": "2026-12-15T12:02:32.878275+00:00"
@@ -7991,5 +7945,53 @@
     "link": "https://arthadabali.com/2026/12/22/97392",
     "headline": "विमानस्थलमा धनी सुदूरपश्चिम, वर्षौंदेखि उड्दैनन् जहाज",
     "sent_at": "2026-12-22T06:03:13.988645+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/shree-investment-finance-unveils-book-closure-for-its-4-cash-dividend-calls-agm-on-poush-29-2026-12-22",
+    "headline": "Shree Investment Finance Unveils Book Closure For it's 4% Cash Dividend ; Calls AGM on Poush 29",
+    "sent_at": "2026-12-22T06:32:40.175364+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/224417/",
+    "headline": "माग पूरा नभएपछि उखु किसान रिले अनसनमा",
+    "sent_at": "2026-12-22T06:32:43.175552+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514186.html",
+    "headline": "प्राइम कमर्सियल बैंकले २९ पुसमा बोलायो वार्षिक साधारणसभा, ४.२१% लाभांश पारित गर्ने",
+    "sent_at": "2026-12-22T06:32:43.704392+00:00"
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148741",
+    "headline": "प्रशासनको निर्देशन अटेर गर्दै रौतहटका आठ इँट्टा उद्योगले पुसमै थाले उत्पादन",
+    "sent_at": "2026-12-22T06:32:47.404189+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613391/sugarcane-farmers-begin-relay-hunger-strike",
+    "headline": "उखु किसानले थाले रिले अनसन",
+    "sent_at": "2026-12-22T06:32:50.404359+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90062",
+    "headline": "Finance Minister urges practical approach to amend financial laws",
+    "sent_at": "2026-12-22T06:32:51.490398+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514182.html",
+    "headline": "ठेक्का तोड्ने मन्त्रीको लम्सालको चेतावनीपछि नारायणीमा बन्दै गरेको सिग्नेचर पुलको काम तीव्र",
+    "sent_at": "2026-12-22T06:32:55.197852+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2082109/siraha-farmers-on-relay-hunger-strike-to-increase-sugarcane-prices",
+    "headline": "उखुको मूल्य बढाउन सिरहाका किसानको रिले अनसनमा",
+    "sent_at": "2026-12-22T06:32:58.197999+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90056",
+    "headline": "Agriculture producer price growth hits 14-year low",
+    "sent_at": "2026-12-22T06:32:59.132604+00:00"
   }
 ]
