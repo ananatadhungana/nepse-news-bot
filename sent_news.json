@@ -1,48 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/four-months-inflation-average-at-619-percent-four-fold-of-last-year-17-85.html",
-    "headline": "Four-month average inflation reaches 6.19%, four times higher than a year ago",
-    "sent_at": "2026-12-15T17:02:42.113563+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232821",
-    "headline": "बेथितिमाथि प्रविधिको निगरानी",
-    "sent_at": "2026-12-16T00:02:06.000256+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133610",
-    "headline": "लघुवित्तको लाभांशमा खडेरी, कुनै समय ५० प्रतिशत बाँड्ने संस्थाहरू अहिले किन खुम्चिए?",
-    "sent_at": "2026-12-16T00:32:00.578808+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/89820",
-    "headline": "Energy Ministry achieves progress  in energy, irrigation infrastructure",
-    "sent_at": "2026-12-16T00:32:04.235271+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/510221",
-    "headline": "अमेरिकी डलरको मूल्य १४६ रुपैयाँमा झर्‍यो",
-    "sent_at": "2026-12-16T00:32:07.891883+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512598.html",
-    "headline": "डलरदेखि दिनारसम्मको भाउ कति महँगो ?",
-    "sent_at": "2026-12-16T01:02:16.710898+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232827",
-    "headline": "खुल्यो केराउ र मरीचको आयात",
-    "sent_at": "2026-12-16T01:02:16.710920+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232825",
-    "headline": "ग्यास पाइपलाइनको ‘डिपिआर’ बन्दै",
-    "sent_at": "2026-12-16T01:02:17.620147+00:00"
-  },
-  {
     "link": "https://himalpress.com/2026/12/how-much-is-the-dollar-worth-today-9/",
     "headline": "कति छ आज डलरको भाउ?",
     "sent_at": "2026-12-16T01:02:20.620387+00:00",
@@ -7990,5 +7947,47 @@
     "link": "https://techpana.com/nepal-telecom-recharge-validity/",
     "headline": "नेपाल टेलिकमका मोबाइल ग्राहकले रिचार्ज भ्यालिडिटीबारे जान्नैपर्ने कुरा",
     "sent_at": "2026-12-22T11:04:42.870944+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294488-2026-12-22-11-23-43",
+    "headline": "नेपालीको सेयर बढाएर सरकारले निकाल्यो एनसेल जोगाउने यस्तो जुक्ति",
+    "sent_at": "2026-12-22T11:32:20.403828+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/nepses-liquidity-paradox-why-record-cheap-money-has-failed-to-ignite-nepals-stock-market-2026-12-22",
+    "headline": "NEPSE's Liquidity Paradox: Why Record-Cheap Money Has Failed to Ignite Nepal's Stock Market",
+    "sent_at": "2026-12-22T11:32:24.354084+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/yadea-nepal-holds-first-dealers-meet-award-winners-to-visit-china-headquarters-2026-12-22",
+    "headline": "YADEA Nepal Holds First Dealers Meet, Award Winners to Visit China Headquarters",
+    "sent_at": "2026-12-22T11:32:28.282607+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133895",
+    "headline": "कच्चा तेलको आयातले अर्जेन्टिना बन्यो नेपालको तेस्रो ठूलो व्यापार साझेदार, निर्यातमा भारतपछि अमेरिका प्रमुख गन्तव्य",
+    "sent_at": "2026-12-22T11:32:31.282771+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613512/a-proposal-of-urgent-public-importance-was-submitted-to-parliament-demanding-price-rise-control-worker-protection-and-a-fair-tax-system",
+    "headline": "मूल्यवृद्धि नियन्त्रण, श्रमजीवीको सुरक्षा र न्यायपूर्ण कर प्रणालीको माग गर्दै संसद्‍मा पुर्‍याइयो जरुरी सार्वजनिक महत्त्वको प्रस्ताव",
+    "sent_at": "2026-12-22T11:32:32.226335+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91838/a-proposal-of-urgent-public-importance-was-submitted-to-parliament-demanding-price-rise-control-worker-protection-and-a-fair-tax-system",
+    "headline": "Federal Parliament Secretariat Receives Urgent Public Importance Proposal on Price Hikes and Tax System",
+    "sent_at": "2026-12-22T11:32:35.226604+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/182092/",
+    "headline": "चेक बाउन्स हुँदा कालोसूचीदेखि सम्पत्तिसम्म जोखिममा, सावधानी अपनाउन राष्ट्र बैंकको आग्रह",
+    "sent_at": "2026-12-22T11:32:36.163987+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2082384/government-tells-educational-consultancies-to-provide-services-as-per-the-act",
+    "headline": "शैक्षिक कन्सल्टेन्सीलाई सरकारले भन्यो- ऐनबमोजिम सेवा प्रदान गर्नू",
+    "sent_at": "2026-12-22T11:32:40.225698+00:00"
   }
 ]
