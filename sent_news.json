@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/12/512689.html",
-    "headline": "सरकारले एकैपल्ट थप्यो सबै आयोजनाको आरसीओडी, थपिएको म्यादसम्मको हर्जना प्रबर्द्धकले तिर्नुपर्ने",
-    "sent_at": "2026-12-16T06:32:27.593031+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/232666/",
-    "headline": "ङादी ग्रुप पावरले लाभांश दिने, राख्यो हकप्रद सेयर जारी गर्ने प्रस्ताव",
-    "sent_at": "2026-12-16T06:32:31.303521+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261216115905.html",
-    "headline": "पूर्वअर्थमन्त्री पुन चीन भ्रमणमा, कुनमिङका लगानीकर्तासँग गरे नेपालमा लगानीको आग्रह",
-    "sent_at": "2026-12-16T06:32:35.011821+00:00"
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/rana-agrees-to-step-down-as-ceo-of-himalayan-bank.html",
-    "headline": "हिमालयन बैंकको सिइओ पद छाड्न राणा सहमत !",
-    "sent_at": "2026-12-16T06:32:38.727987+00:00"
-  },
-  {
-    "link": "https://newbusinessage.com/story/51034/",
-    "headline": "Nepal’s changing demographics call for microfinance sector overhaul: Bhatta",
-    "sent_at": "2026-12-16T07:02:38.303472+00:00"
-  },
-  {
     "link": "https://newbusinessage.com/story/51033/",
     "headline": "Microfinance must prioritise rural enterprise over shareholder returns: Lamsal",
     "sent_at": "2026-12-16T07:02:41.996997+00:00"
@@ -7985,6 +7960,33 @@
     "link": "https://myrepublica.nagariknetwork.com/news/nepals-trade-deficit-soars-by-rs-87068-billion-as-export-growth-records-one-63-45.html",
     "headline": "Nepal’s trade deficit soars by Rs 870.68 billion as export growth records one-sixth of import",
     "sent_at": "2026-12-22T16:32:30.201192+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69852",
+    "headline": "Private land to be acquired for permanent resettlement of Bhote Koshi flood survivors",
+    "sent_at": "2026-12-22T17:02:30.303432+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261222224419.html",
+    "headline": "सुरक्षित र जिम्मेवार ढंगले विद्युतीय सवारी चलाउन नाइमाको सुझाव",
+    "sent_at": "2026-12-22T17:02:31.083235+00:00"
+  },
+  {
+    "link": "https://nepalsamaya.com/detail/148761",
+    "headline": "जलवायु परिवर्तनका कारण हिमाली नदीमा विपद्को जोखिम बढ्दै, तीन तहका सरकारबीच समन्वय आवश्यक [भिडियो]",
+    "sent_at": "2026-12-22T17:02:34.802379+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510958",
+    "headline": "बीपी राजमार्ग निर्धारित समयमै सम्पन्न गर्ने सहमति",
+    "sent_at": "2026-12-22T17:02:38.639368+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613568/bp-highway-reconstruction-agreed-to-be-completed-on-time-urges-implementation-of-special-price-adjustment",
+    "headline": "बीपी राजमार्गको पुनर्निर्माण तोकिएकै समयमा सक्ने सहमति, ‘विशेष मूल्य समायोजन’ कार्यान्वयन गर्न आग्रह",
+    "sent_at": "2026-12-22T17:02:41.639462+00:00",
     "dup": true
   }
 ]
