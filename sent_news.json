@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/kinmel/banking/404957",
-    "headline": "नेपाल एसबिआई बैंकको साधारण सभाले पारित गऱ्यो साढे ८ प्रतिशत लाभांश",
-    "sent_at": "2026-12-16T07:32:42.623266+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingsamachar.com/news/181381/",
-    "headline": "‘बैंकिङ्ग  क्षेत्र र पुँजी बजार प्रतिस्पर्धी होइनन्, परिपूरक हुन्’",
-    "sent_at": "2026-12-16T07:32:43.533847+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232880",
-    "headline": "सिंहदरबारमा मन्त्रीपरिषद् बैठक सुरु",
-    "sent_at": "2026-12-16T07:32:46.533977+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/510270",
-    "headline": "उत्ताउलो राजनीति कि अर्थतन्त्र केन्द्रित चुनावी बहस ?",
-    "sent_at": "2026-12-16T07:32:47.535860+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/181376/",
-    "headline": "‘प्रवर्द्धकलाई मात्रै दोष दिएर जलविद्युत् क्षेत्र अघि बढ्दैन’",
-    "sent_at": "2026-12-16T07:32:51.498568+00:00"
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/12/16/road-accidents-cost-nepal-an-estimated-rs-350-billion-annually/",
-    "headline": "Road accidents cost Nepal an estimated Rs 350 billion annually",
-    "sent_at": "2026-12-16T07:32:54.498709+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91106/council-of-ministers-meeting-begins",
-    "headline": "Cabinet Meeting Begins",
-    "sent_at": "2026-12-16T07:32:54.498735+00:00",
-    "dup": true
-  },
-  {
     "link": "https://clickmandu.com/2026/12/512709.html",
     "headline": "दुर्गा प्रसाईंले बैंकिङ कसूरको मुद्दा जिते, भन्छन्: केपी ओलीले फसाउन खोजेका थिए, अदालतले न्याय दियो",
     "sent_at": "2026-12-16T07:32:55.376566+00:00"
@@ -7988,6 +7949,46 @@
     "link": "http://english.ratopati.com/story/91851/house-of-representatives-meeting-underway-more-than-a-dozen-ordinances-likely-to-be-tabled-on-agenda",
     "headline": "Parliament Session to Convene at 2 PM Wednesday, Over a Dozen Ordinances to be Presented",
     "sent_at": "2026-12-23T00:31:54.498878+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294550-2026-12-23-0-29-21",
+    "headline": "यस वर्ष धान उत्पादन ३ लाख ७० हजार टन बढ्ने अनुमान",
+    "sent_at": "2026-12-23T00:46:50.752664+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.setopati.com/politics/405459",
+    "headline": "विपक्षीको समावेदनपछि आह्वान भएको प्रतिनिधि सभा बैठक आज,  ११ अध्यादेश पेस गर्ने सम्भावित कार्यसूची",
+    "sent_at": "2026-12-23T00:46:50.752682+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/23/792739/farmers-in-bara-are-leaving-the-land-they-have-been-tilling-for-generations/",
+    "headline": "पुस्तौँदेखि जोतेको जग्गाबाट बाहिरिए बाराका किसान",
+    "sent_at": "2026-12-23T00:46:51.527921+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/23/special-session-house-representatives-begins-today-15/",
+    "headline": "प्रतिनिधिसभाको विशेष अधिवेशन आजदेखि, १५ वटा अध्यादेश कार्यसूचीमा",
+    "sent_at": "2026-12-23T00:46:54.528092+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510963",
+    "headline": "संसद्को विशेष अधिवेशन आजबाट सुरु हुँदै, बैठकको कार्यसूची भने छैन तय",
+    "sent_at": "2026-12-23T00:46:54.528118+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233660",
+    "headline": "स्थानीय तहका कारण अनुदान वितरणमा ढिलाइ",
+    "sent_at": "2026-12-23T00:46:55.243301+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314146",
+    "headline": "आजदेखि प्रतिनिधिसभाको बैठक सुरु हुँदै",
+    "sent_at": "2026-12-23T00:46:58.243466+00:00",
     "dup": true
   }
 ]
