@@ -1,117 +1,5 @@
 [
   {
-    "link": "https://nepalipaisa.com/news-detail/97481",
-    "headline": "फ्याट र एसएनएफका आधारमा दूधको मूल्य निर्धारण, किसानलाई लागतअनुसार उचित मूल्य",
-    "sent_at": "2026-12-16T15:32:33.812054+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/16/791048/ministerial-discussion-on-financial-sustainability-and-service-improvement-of-health-insurance/",
-    "headline": "स्वास्थ्य बिमाको वित्तीय दिगोपन र सेवा सुधारमा मन्त्रिस्तरीय छलफल",
-    "sent_at": "2026-12-16T15:32:34.763619+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/510331",
-    "headline": "७०० मेगावाट नजिक पुग्यो काठमाडौंको विद्युत् माग, साँझको खपत घटाउन आग्रह",
-    "sent_at": "2026-12-16T15:32:37.763767+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalkhabar.com/politics/294058-2026-12-16-15-42-13",
-    "headline": "सांसदका नाममा रकम विनियोजन नगर्न सर्वोच्चको परमादेश",
-    "sent_at": "2026-12-16T16:02:55.080654+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171441",
-    "headline": "सिभिल बैंक मर्जरले थलियो हिमालयन बैंक, अशोक राणाको नेतृत्वमा झन् धराशायी बन्यो पुरानो साख !",
-    "sent_at": "2026-12-16T16:02:56.191328+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2078749/sosify-receives-10-million-rupees-investment-from-shark-tank-nepal",
-    "headline": "शार्क ट्यांक नेपालबाट ‘सोसिफाई’ ले पायो १ करोड लगानी",
-    "sent_at": "2026-12-16T16:03:00.291120+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2078743/pari-cosmetics-receives-rs-40-million-investment-from-shark-tank-nepal-valuation-at-rs-400-million",
-    "headline": "‘परी कस्मेटिक्स’ ले पायो शार्क ट्यांक नेपालबाट ४ करोड लगानी, भ्यालुएसन ४० करोड",
-    "sent_at": "2026-12-16T16:03:04.131748+00:00"
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/16/800292/",
-    "headline": "सिद्धार्थ बैंकले ल्यायो ‘सिद्धार्थ स्मार्ट बिज कर्जा’, पाँच लाखसम्म बिना धितो ऋण पाइने",
-    "sent_at": "2026-12-16T16:34:42.942413+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/232925",
-    "headline": "दाङमा माछा उत्पादन वृद्धि",
-    "sent_at": "2026-12-16T17:02:47.609267+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/510341",
-    "headline": "आतिफ अस्लमको कन्सर्टको टिकटमा एनसेलका  ग्राहकलाई एक हजार रुपैयाँ छुट",
-    "sent_at": "2026-12-16T18:02:23.845929+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/17/1059003/",
-    "headline": "महाकाली करिडोर निर्माणको काम सुस्त",
-    "sent_at": "2026-12-17T00:30:50.248341+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133671",
-    "headline": "१९ वाणिज्य बैंकको लाभांश चित्र: पाँचको बढ्यो, आठको घट्यो, दुईको शून्य, चारकाे अझै घाेषणा हुन बाँकी",
-    "sent_at": "2026-12-17T00:46:32.671773+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612247/lamjung-earns-rs-340-million-by-selling-cardamom",
-    "headline": "अलैँची बेचेर लमजुङले कमायो ३४ करोड",
-    "sent_at": "2026-12-17T01:02:12.668819+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91195/lamjung-earns-rs-340-million-by-selling-cardamom",
-    "headline": "Lamjung Earns Rs 342 Million from Cardamom Sales",
-    "sent_at": "2026-12-17T01:02:15.668981+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512906.html",
-    "headline": "विदेशबाट फर्किएका युवालाई अलैँचीले बनायो करोडौँको उद्यमी, लमजुङमा ३४ करोड भित्रियो",
-    "sent_at": "2026-12-17T01:02:15.669012+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512904.html",
-    "headline": "कुवेती दिनार ४७६ रुपैयाँ नाघ्यो, डलर १४७ रुपैयाँ ६५ पैसामा",
-    "sent_at": "2026-12-17T01:02:16.352066+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/17/korean-firm-offers-nepali-brick-industry-a-cleaner-option",
-    "headline": "Korean firm offers Nepali brick industry a cleaner option",
-    "sent_at": "2026-12-17T01:32:11.826442+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133674",
-    "headline": "करदातालाई राहत: जरिवाना तथा ब्याज मिनाहाको म्याद पुस मसान्तसम्म र आयकर दाखिलाको म्याद चैत्र मसान्तसम्म थप",
-    "sent_at": "2026-12-17T01:32:15.446335+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612253/ordinance-paves-the-way-for-unbundling-in-the-electricity-authority-path-to-reform-or-risk-of-uncertainty",
-    "headline": "अध्यादेशले खुल्यो प्राधिकरणमा ‘अनबन्डलिङ’को बाटो : सुधारको बाटो कि अनिश्चयको जोखिम ?",
-    "sent_at": "2026-12-17T01:32:18.446491+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512917.html",
-    "headline": "सरकारी मूल्य कुर्दाकुर्दै किसानको धान घरमै थन्कियो, खरिद कोटा आधा कटौती",
-    "sent_at": "2026-12-17T01:32:19.260010+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91200/farmers-in-confusion-as-rice-is-not-purchased-from-the-food-system",
-    "headline": "Food Management and Trade Company Delays Paddy Purchase in Banke, Farmers Uncertain",
-    "sent_at": "2026-12-17T01:32:22.260226+00:00",
-    "dup": true
-  },
-  {
     "link": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html",
     "headline": "The global oil slump has yet to reach Nepal’s petrol pumps",
     "sent_at": "2026-12-17T01:32:22.260256+00:00",
@@ -7953,5 +7841,125 @@
     "link": "https://clickmandu.com/2026/12/514646.html",
     "headline": "८७ वर्ष पुरानो विराटनगर जुट मिलमा निजी लगानी भित्र्याउँदै सरकार, ३५ वर्ष सञ्चालनको प्रस्ताव",
     "sent_at": "2026-12-23T10:02:50.267130+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69878",
+    "headline": "15 ordinances presented in the House of Representatives",
+    "sent_at": "2026-12-23T10:32:39.243350+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newbusinessage.com/story/51093/",
+    "headline": "NEPSE Gains 0.18%",
+    "sent_at": "2026-12-23T10:32:39.243368+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/nabil-banks-nbank-completes-four-years-introduces-make-it-happen-tagline-2026-12-23",
+    "headline": "Nabil Bank’s nBank Completes Four Years, Introduces ‘Make It Happen’ Tagline",
+    "sent_at": "2026-12-23T10:32:39.243374+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/15-ordinances-presented-in-the-house-of-representatives-2026-12-23",
+    "headline": "15 Ordinances presented in the House of Representatives",
+    "sent_at": "2026-12-23T10:32:39.243377+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/182223/",
+    "headline": "सन सेक्युरिटिजद्वारा त्रिभुवन विश्वविद्यालयका एमबीए विद्यार्थीलाई प्राविधिक विश्लेषणसम्बन्धी कार्यशाला",
+    "sent_at": "2026-12-23T10:32:40.002951+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613746/nepal-telecom-expands-4g-service-to-rural-settlements-of-jhapa-sunsari-and-udayapur",
+    "headline": "झापा, सुनसरी र उदयपुरका ग्रामीण बस्तीमा नेपाल टेलिकमको फोरजी सेवा विस्तार",
+    "sent_at": "2026-12-23T10:32:43.739221+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/511036",
+    "headline": "बिर्तामोडमा सार्वजनिक भयो चेरी क्यू, पूर्वी नेपालमा विद्युतीय एसयूभीको बजार विस्तार",
+    "sent_at": "2026-12-23T10:32:47.456764+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/224678/",
+    "headline": "बिर्तामोडमा सार्वजनिक भयो चेरीको नयाँ मोडल ‘क्यू’",
+    "sent_at": "2026-12-23T10:32:50.456916+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234056/",
+    "headline": "नेपाल टेलिकमले विस्तार गर्‍यो फोरजी सेवा",
+    "sent_at": "2026-12-23T10:32:50.456940+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514595.html",
+    "headline": "खर्बौंको पुँजी बन्धक बनाउने आईजिन विवादमा अदालतको फैसला: निर्णय गर्ने जिम्मा नियामकको",
+    "sent_at": "2026-12-23T10:32:50.456948+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/23/97452",
+    "headline": "शेयर बजारमा सामान्य वृद्धि, ४ अर्ब ३१ करोडको कारोबार",
+    "sent_at": "2026-12-23T10:32:50.456954+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613733/moderate-growth-in-the-stock-market-banking-sector-starts-to-shine",
+    "headline": "सेयर बजारमा सामान्य वृद्धि, चम्किन थाल्यो बैंकिङ क्षेत्र",
+    "sent_at": "2026-12-23T10:32:50.456978+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/91926/moderate-growth-in-the-stock-market-banking-sector-starts-to-shine",
+    "headline": "Share Market Index Rises Slightly",
+    "sent_at": "2026-12-23T10:32:50.456983+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/182218/",
+    "headline": "नेप्सेमा सामान्य वृद्धि, कारोबार रकम ४ अर्ब",
+    "sent_at": "2026-12-23T10:32:50.456987+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261223152026.html",
+    "headline": "वाणिज्य बैंकले बढाए सेयर बजार, सूचकमा ४.८२ अंकको सुधार, ४ अर्ब ३१ करोडको कारोबार",
+    "sent_at": "2026-12-23T10:32:50.456991+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514644.html",
+    "headline": "नेप्सेमा सामान्य अंकको सुधार, ४ अर्ब ३१ करोडको कारोबार",
+    "sent_at": "2026-12-23T10:32:50.456996+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/270100",
+    "headline": "नेप्से ४.८२ अंकले बढ्यो, ४ अर्ब ३१ करोडको कारोबार",
+    "sent_at": "2026-12-23T10:32:50.457000+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/23/145923/",
+    "headline": "मन्त्री पुनले पेस गरे विज्ञान, प्रविधि तथा नवप्रवर्तनसम्बन्धी दुई अध्यादेश",
+    "sent_at": "2026-12-23T10:32:51.213271+00:00"
+  },
+  {
+    "link": "https://kathmandupress.com/detail/132829",
+    "headline": "विद्युत् क्षेत्रमा स्वदेशी तथा विदेशी लगानी आकर्षित गर्ने अध्यादेश प्रतिनिधिसभामा पेस",
+    "sent_at": "2026-12-23T10:32:54.947116+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234045/",
+    "headline": "विद्युत् क्षेत्रमा स्वदेशी तथा विदेशी लगानी आकर्षित गर्ने अध्यादेश प्रतिनिधिसभामा पेस",
+    "sent_at": "2026-12-23T10:32:57.947275+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/iedi-to-establish-national-mentorship-network-to-support-startups.html",
+    "headline": "IEDI to establish National Mentorship Network to support startups",
+    "sent_at": "2026-12-23T10:32:58.707608+00:00"
   }
 ]
