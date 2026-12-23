@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/12/512851.html",
-    "headline": "महासंघ र बिमस्टेक बैठक : व्यापार र लगानी विस्तारमा जोड",
-    "sent_at": "2026-12-16T11:33:00.737480+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512847.html",
-    "headline": "१० करोडभन्दा बढी ऋण लिनेले सोही बैंकमा मात्रै चल्ती खाता खोल्नुपर्ने",
-    "sent_at": "2026-12-16T11:33:03.737639+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/612176/inflation-of-111-percent-surges-above-6-percent-in-a-single-year-a-blow-to-monetary-policy-target",
-    "headline": "१.११ प्रतिशतको महँगी एकैवर्ष ६ प्रतिशतमाथि उक्लियो, मौद्रिक नीतिको लक्ष्यमा धक्का",
-    "sent_at": "2026-12-16T11:33:03.737671+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91159/inflation-of-111-percent-surges-above-6-percent-in-a-single-year-a-blow-to-monetary-policy-target",
-    "headline": "Inflation Rises to 6.08% in Kartik Amidst Economic Shifts",
-    "sent_at": "2026-12-16T11:33:03.737676+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/512844.html",
-    "headline": "पहिलोपटक घर किन्नेलाई ४० वर्षसम्मको कर्जा सुविधा, राष्ट्र बैंकले गर्‍यो एकीकृत निर्देशन संशोधन",
-    "sent_at": "2026-12-16T11:33:03.737680+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261216170047.html",
-    "headline": "हिमालयन बैंकमा नयाँ सीइओ छान्न समिति, इन्भेस्टमेन्ट र सिटिजन्स बैंक पनि नयाँ कार्यकारीको खोजीमा",
-    "sent_at": "2026-12-16T11:33:04.767811+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91158/as-the-date-of-the-meat-inspection-act-approaches-there-is-no-address-for-slaughterhouses-and-human-resources",
-    "headline": "Federal Government to Implement Meat Inspection Act Outside Kathmandu Valley from January 15",
-    "sent_at": "2026-12-16T11:33:08.816308+00:00"
-  },
-  {
     "link": "https://newbusinessage.com/story/51037/",
     "headline": "Microfinance Sector Urged to Move Beyond Traditional Lending",
     "sent_at": "2026-12-16T12:02:58.950948+00:00",
@@ -7966,5 +7927,41 @@
     "link": "https://bizpati.com/2026/12/233947/",
     "headline": "उद्यमीको लगानी र सम्पत्तिको सुरक्षा पनि मानवअधिकारकै विषय हो : चन्द्र ढकाल",
     "sent_at": "2026-12-23T06:47:29.405344+00:00"
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/contempt-of-court-case-filed-against-citizens-bank-ceo-if-convicted-he-could-face-jail-time.html",
+    "headline": "सिटिजन्स बैंकका सिइओमाथि अदालतको अवहेलना मुद्दा दर्ता, कसुर प्रमाणित भए हुन सक्छ जेल सजाय !",
+    "sent_at": "2026-12-23T07:02:37.033567+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233964/",
+    "headline": "म्यानमारबाट दुई अर्बको आयात, नेपालबाट ८२ लाखको मात्रै निर्यात, व्यापार विस्तारमा महासंघको जोड",
+    "sent_at": "2026-12-23T07:02:40.920686+00:00"
+  },
+  {
+    "link": "https://techpana.com/telecom-authority-orders-uninterrupted-mobile-network/",
+    "headline": "बत्ती जाँदा पनि मोबाइल नेटवर्कमा अवरोध नहुने व्यवस्था गर्न दूरसञ्चार प्राधिकरणको निर्देशन",
+    "sent_at": "2026-12-23T07:02:44.828811+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/510998",
+    "headline": "बिजुली काटेर के गर्दैछ प्राधिकरण ? बढ्दो पावर कटले लोडसेडिङको झल्को",
+    "sent_at": "2026-12-23T07:02:48.887757+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613663/case-in-consumer-court-against-milk-loot-claim-of-rs-50-million-each-against-the-corporation-and-the-general-manager",
+    "headline": "दुधको ‘लुट’ विरुद्ध उपभोक्ता अदालतमा मुद्दा : संस्थान र महाप्रबन्धकविरुद्ध ५-५ करोडको दाबी",
+    "sent_at": "2026-12-23T07:02:52.994422+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91893/case-in-consumer-court-against-milk-loot-claim-of-rs-50-million-each-against-the-corporation-and-the-general-manager",
+    "headline": "Consumer Court Lawsuit Filed Against Dairy Development Institute for Unfair Price Hike and Substandard Milk",
+    "sent_at": "2026-12-23T07:02:55.994583+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.osnepal.com/detail/595939",
+    "headline": "वर्षौको अन्धकारपछि उज्यालियो डोटीको बडीकेदारको मार्कोट, वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्रको पहलमा २९० घरधुरी बने अन्धकारमुक्त",
+    "sent_at": "2026-12-23T07:02:56.959996+00:00"
   }
 ]
