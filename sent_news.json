@@ -1,58 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/612130/sugarcane-price-fixed-at-rs-650-per-quintal",
-    "headline": "उखुको मूल्य प्रतिक्विन्टल ६५० रुपैयाँ निर्धारण",
-    "sent_at": "2026-12-16T09:03:06.353049+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91132/sugarcane-price-fixed-at-rs-650-per-quintal",
-    "headline": "Government Sets Sugarcane Price at Rs 650 Per Quintal",
-    "sent_at": "2026-12-16T09:03:06.353079+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/612129/government-increases-milk-prices",
-    "headline": "सरकारले बढायो दुधको मूल्य",
-    "sent_at": "2026-12-16T09:03:06.353084+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/612128/we-have-increased-the-housing-reconstruction-grant-to-800000-and-we-are-making-the-process-of-concessional-loans-easier",
-    "headline": "‘आवास पुनर्निर्माण अनुदान बढाएर ८ लाख पुर्‍याएका हौँ ,सहुलियत ऋणको प्रक्रिया सहज बनाउँछौँ’",
-    "sent_at": "2026-12-16T09:03:06.353089+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91131/we-have-increased-the-housing-reconstruction-grant-to-800000-and-we-are-making-the-process-of-concessional-loans-easier",
-    "headline": "Flood Victims' Housing Grant Increased to NPR 8 Lakh Amidst Rising Inflation",
-    "sent_at": "2026-12-16T09:03:06.353093+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261216142440.html",
-    "headline": "साञ्जेन र तादीको १४६ मेगावाट बिजुली काठमाडौं ल्याउन वैकल्पिक प्रसारणलाइन, जेठसम्म सम्पन्न गरिने",
-    "sent_at": "2026-12-16T09:03:07.336512+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/16/government-raises-raw-milk-purchase-price-to-rs72-per-litre",
-    "headline": "Government raises raw milk purchase price to Rs72 per litre",
-    "sent_at": "2026-12-16T09:32:36.007988+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97475",
-    "headline": "लगातार तीनदिन घटेर बुधबार उकालो लाग्यो नेप्से",
-    "sent_at": "2026-12-16T09:32:36.008011+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/232699/",
-    "headline": "नेप्सेमा सामान्य सुधार",
-    "sent_at": "2026-12-16T09:32:36.008015+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/12/232700/",
     "headline": "सिटिजन्स बैंक र इसेवाबीच भर्चुअल क्रेडिट कार्ड सेवा सञ्चालन गर्ने सम्झौता",
     "sent_at": "2026-12-16T09:32:36.734499+00:00"
@@ -7979,5 +7926,54 @@
     "link": "https://arthasarokar.com/2026/12/breaking-dda-report-of-muktinath-and-sindhu-final-swap-ratio-reduced-by-10-rupees-recommended-10060.html",
     "headline": "BREAKING: मुक्तिनाथ र सिन्धुको डीडीए रिपोर्ट फाइनल, १० रुपैयाँ घटाएर स्वाप रेसियो १००:६० सिफारिस !",
     "sent_at": "2026-12-23T04:02:33.485947+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294561-2026-12-23-4-15-49",
+    "headline": "विमानस्थल भन्सारबाट एजेण्ट र यूनियनका कार्यालय हटाउन ३ दिनको अल्टिमेटम",
+    "sent_at": "2026-12-23T04:32:01.456373+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133908",
+    "headline": "सिटिजन लाइफ इन्स्योरेन्सले कति दिँदैछ लाभांश?",
+    "sent_at": "2026-12-23T04:32:05.324842+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97585",
+    "headline": "कृषि विकास बैंकले नगद लाभांश दिने",
+    "sent_at": "2026-12-23T04:32:09.228061+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/224495/",
+    "headline": "ऊर्जा मन्त्री श्रेष्ठद्वारा दोधारा चाँदनी सुक्खा बन्दरगाहको निरीक्षण",
+    "sent_at": "2026-12-23T04:32:12.917243+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/23/792874/three-day-ultimatum-to-remove-agents-and-union-offices-at-airport-customs/",
+    "headline": "विमानस्थल भन्सारमा एजेण्ट र यूनियनका कार्यालय हटाउन तीन दिने अल्टिमेटम",
+    "sent_at": "2026-12-23T04:32:15.917403+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233697",
+    "headline": "खोटाङका तीन नाकामा बेलिब्रिज",
+    "sent_at": "2026-12-23T04:32:16.987292+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/182106/",
+    "headline": "अर्थमन्त्रीको निरीक्षणपछि विमानस्थल भन्सारमा अनावश्यक स्थान ओगटेका एजेण्ट र यूनियनका कार्यालय हटाउन तीन दिने अल्टिमेटम",
+    "sent_at": "2026-12-23T04:32:19.987442+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613621/three-day-ultimatum-to-remove-agents-and-union-offices-from-airport-customs",
+    "headline": "विमानस्थल भन्सारबाट एजेन्ट र युनियनका कार्यालय हटाउन तीन दिने अल्टिमेटम",
+    "sent_at": "2026-12-23T04:32:19.988588+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/91863/three-day-ultimatum-to-remove-agents-and-union-offices-from-airport-customs",
+    "headline": "Customs Office Ultimatum to Clear Agent Desks",
+    "sent_at": "2026-12-23T04:32:19.988593+00:00",
+    "dup": true
   }
 ]
