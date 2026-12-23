@@ -1,22 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133658",
-    "headline": "सरकारले बढायो दूधको मूल्य",
-    "sent_at": "2026-12-16T09:02:50.457201+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133657",
-    "headline": "मासिक १५० युनिटसम्म विद्युत खपतमा भ्याट छुट दिने मन्त्रिपरिषद् बैठकको निर्णय",
-    "sent_at": "2026-12-16T09:02:51.411092+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/269557",
-    "headline": "उखु र दूधको न्यूनतम मूल्य बढ्यो, उखु प्रतिक्विन्टल ६५० र दूध प्रतिलिटर ७२ रुपैयाँ",
-    "sent_at": "2026-12-16T09:02:54.411272+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizmandu.com/content/20261216144057.html",
     "headline": "सरकारले कच्चा दूधको मूल्य लिटरमा ७ रुपैयाँ बढायो, किसानले अब ७२ रुपैयाँ पाउने",
     "sent_at": "2026-12-16T09:02:54.411300+00:00",
@@ -7986,5 +7969,22 @@
     "link": "https://clickmandu.com/2026/12/514453.html",
     "headline": "मलेसियामा नेपाली श्रमिक अभावले उद्योग प्रभावित, भर्ना खुलाउन सरकारलाई दबाब",
     "sent_at": "2026-12-23T02:32:21.368193+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613613/kmcs-revenue-collection-increases-by-104-billion-crores-from-last-year",
+    "headline": "कामपाको राजस्व सङ्कलन गत वर्षभन्दा १ अर्ब ४ करोडले वृद्धि",
+    "sent_at": "2026-12-23T03:02:16.193092+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/23/97432",
+    "headline": "भोटेकोशी विपत्तिपछि २ करोड १६ लाख डलर सहायता, कहाँ पुग्याे प्रक्रिया ?",
+    "sent_at": "2026-12-23T03:02:19.193249+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/maw-vriddhi-opens-nepals-largest-ev-commercial-service-center-technical-aca-18-57.html",
+    "headline": "MAW Vriddhi opens Nepal’s largest EV commercial service center, technical academy in Pepsicola",
+    "sent_at": "2026-12-23T03:02:19.193276+00:00",
+    "dup": true
   }
 ]
