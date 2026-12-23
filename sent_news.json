@@ -1,47 +1,5 @@
 [
   {
-    "link": "https://kathmandupost.com/national/2026/12/16/new-ordinance-offers-no-route-to-reopening-chitwan-s-former-jungle-hotels",
-    "headline": "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
-    "sent_at": "2026-12-16T11:04:14.826884+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/health/2026/12/16/bird-flu-detected-at-seven-sites-in-kathmandu-valley-since-mid-july",
-    "headline": "Bird flu detected at seven sites in Kathmandu Valley since mid-July",
-    "sent_at": "2026-12-16T11:04:18.509996+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/prime-minister-shah-appeals-to-register-public-grievances-though-hello-sarkar-2026-12-16",
-    "headline": "Prime Minister Shah Appeals to Register Public Grievances Though HELLO SARKAR",
-    "sent_at": "2026-12-16T11:04:23.860715+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/government-tightens-fuel-regulations-pams-mandatory-audit-of-logbooks/",
-    "headline": "सरकारी इन्धनमा कडाइ : पीएएमएस अनिवार्य, लगबुकको लेखापरीक्षण",
-    "sent_at": "2026-12-16T11:04:26.860894+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.myrepublica.nagariknetwork.com/news/daily-turnover-edges-up-to-rs-342-billion-as-nepse-inclines-391-points-69-97.html",
-    "headline": "Daily turnover edges up to Rs 3.42 billion as NEPSE inclines 3.91 points",
-    "sent_at": "2026-12-16T11:04:26.860926+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133667",
-    "headline": "नेक्सजेन म्यानेजमेन्टको खुद नाफा ३५ लाख, चुक्ता पुँजी ५० करोड",
-    "sent_at": "2026-12-16T11:32:48.662548+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/269582",
-    "headline": "१० करोडमाथिका ऋणीलाई अर्को बैंकमा चल्ती खाता खोल्न रोक, पहिलो घर कर्जाको अवधि ४० वर्षसम्म",
-    "sent_at": "2026-12-16T11:32:52.621561+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612179/ppp-model-has-not-been-successful-in-any-sector-in-nepal-mp-pandey",
-    "headline": "नेपालमा पीपीपी मोडल कुनै क्षेत्रमा सफल भएन : सांसद पाण्डे",
-    "sent_at": "2026-12-16T11:32:56.684113+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/512851.html",
     "headline": "महासंघ र बिमस्टेक बैठक : व्यापार र लगानी विस्तारमा जोड",
     "sent_at": "2026-12-16T11:33:00.737480+00:00"
@@ -7966,5 +7924,47 @@
     "link": "https://bizpati.com/2026/12/233942/",
     "headline": "सार्वजनिक यातायातको वार्षिक कारोबार साढे ५ खर्ब, ६३ हजार सवारीसाधन अझै ऋणमा",
     "sent_at": "2026-12-23T06:17:25.380289+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/himalayan-everest-insurance-decides-not-to-distribute-dividend-for-fy-208283-2026-12-23",
+    "headline": "Himalayan Everest Insurance Decides Not to Distribute Dividend For FY 2082/83",
+    "sent_at": "2026-12-23T06:47:10.928003+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/muktinath-bikas-bank-sets-10033-swap-ratio-for-janaki-finance-and-10060-for-sindhu-bikas-bank-know-whats-this-means-2026-12-23",
+    "headline": "Muktinath Bikas Bank Sets 100:33 Swap Ratio for Janaki Finance and 100:60 for Sindhu Bikas Bank: Know What's This Means",
+    "sent_at": "2026-12-23T06:47:13.928127+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613661/river-level-has-risen-by-40-feet-rehabilitation-is-not-possible-without-study-pradya-regmi",
+    "headline": "नदीको सतह ४० फिटसम्म उठ्यो, अध्ययनबिना पुनर्वास सम्भव छैन : प्रजिअ रेग्मी",
+    "sent_at": "2026-12-23T06:47:14.616496+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613659/hetauda-sub-metropolitan-city-74-percent-budget-spent-in-five-years",
+    "headline": "हेटौँडा उपमहानगर : पाँच वर्षमा ७४ प्रतिशत बजेट खर्च",
+    "sent_at": "2026-12-23T06:47:18.300338+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91889/hetauda-sub-metropolitan-city-74-percent-budget-spent-in-five-years",
+    "headline": "Hetauda Sub-Metropolitan City Spends 74.42% of Budget in Five Years",
+    "sent_at": "2026-12-23T06:47:21.300510+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/270085",
+    "headline": "७७ करोड ७७ लाखमा निर्माणको ठेक्का सम्झौता भएको भरतपुर ‘सिटीहल’ पुनः नक्सांकन गरी काम थालियो",
+    "sent_at": "2026-12-23T06:47:21.991467+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314167",
+    "headline": "आमसञ्चारसम्बन्धि ऐन : सञ्चारमाध्यममा वैदेशिक लगानी पूर्ण रूपमा निषेध, सरकारले विज्ञापन र अनुदान रोक्न सक्ने",
+    "sent_at": "2026-12-23T06:47:25.691472+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/233947/",
+    "headline": "उद्यमीको लगानी र सम्पत्तिको सुरक्षा पनि मानवअधिकारकै विषय हो : चन्द्र ढकाल",
+    "sent_at": "2026-12-23T06:47:29.405344+00:00"
   }
 ]
