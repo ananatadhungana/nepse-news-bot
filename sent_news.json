@@ -1,62 +1,5 @@
 [
   {
-    "link": "http://english.ratopati.com/story/91329/ministry-of-innovations-programs-gaining-momentum-20-research-grant-proposals-approved",
-    "headline": "Government Intensifies Science, Technology, and Innovation Programs",
-    "sent_at": "2026-12-17T12:32:42.403414+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/232941/",
-    "headline": "आईसीएफसी फाइनान्सका ग्राहकलाई अल्फा केयरमा १५ प्रतिशतसम्म छुट",
-    "sent_at": "2026-12-17T12:32:43.330985+00:00"
-  },
-  {
-    "link": "https://nepalitimes.com/imf-funding",
-    "headline": "IMF Funding",
-    "sent_at": "2026-12-17T12:32:47.280966+00:00"
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/17/143856/",
-    "headline": "साकोस शिखर गोष्ठी : १४ हजारभन्दा बढी साकोसमार्फत सात खर्बको वित्तीय कारोबार",
-    "sent_at": "2026-12-17T12:32:51.218627+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233043",
-    "headline": "भैरहवामा युवा उद्यमशीलता सम्मेलन हुँदै",
-    "sent_at": "2026-12-17T13:02:38.043817+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2079280/changes-in-policy-arrangements-in-the-capital-market-no-boost-to-morale",
-    "headline": "पूँजीबजारमा नीतिगत व्यवस्थाका चाङ, बढेन मनोबल",
-    "sent_at": "2026-12-17T13:02:41.968962+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/232964/",
-    "headline": "हिमपर्वत हाइड्रोपावरको आईपीओ शुक्रबार बाँडफाँड, झन्डै साढे १९ लाखको हात खाली हुने",
-    "sent_at": "2026-12-17T13:02:46.058191+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233042",
-    "headline": "धान बिक्रीका दुई सय ५१ किसानले लिए टोकन",
-    "sent_at": "2026-12-17T13:02:49.993748+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612445/hetauda-dhalkebar-inruwa-400-kv-transmission-line-to-be-operational-at-full-capacity-after-13-years",
-    "headline": "१३ वर्षपछि पूर्ण क्षमतामा सञ्चालनमा आउँदै हेटौँडा–ढल्केबर–इनरुवा ४०० केभी प्रसारण लाइन",
-    "sent_at": "2026-12-17T13:02:54.114648+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2079353/both-nepal-telecom-and-ncell-are-reluctant-to-invest-in-5g",
-    "headline": "५-जीमा लगानी गर्न नेपाल टेलिकम र एनसेल दुवै अनिच्छुक",
-    "sent_at": "2026-12-17T13:02:58.074955+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/koshi/294142-2026-12-17-13-11-29",
-    "headline": "व्यवसायीमैत्री कानुन निर्माण र निजी क्षेत्रको संरक्षणमा लाग्छु: सभामुख अर्याल",
-    "sent_at": "2026-12-17T13:32:45.762020+00:00",
-    "dup": true
-  },
-  {
     "link": "https://clickmandu.com/2026/12/513195.html",
     "headline": "२४ वर्षको अलमलपछि अन्ततः बालेन सरकारले खोल्ने भयो ब्याड बैंक, बैंकिङ क्षेत्रलाई बम्पर राहत",
     "sent_at": "2026-12-17T13:32:46.525572+00:00"
@@ -7950,5 +7893,65 @@
     "link": "https://www.onlinekhabar.com/2026/12/2083642/banks-can-only-lend-at-33-percent-of-their-capacity-due-to-capital-pressure",
     "headline": "पूँजीकोष दबाबका कारण बैंकहरूले क्षमताको ३३ प्रतिशत मात्रै कर्जा दिन सक्ने",
     "sent_at": "2026-12-24T07:32:40.706377+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514797.html",
+    "headline": "विश्वभर बैंकमाथि एआई–निर्देशित साइबर हमला, कति सुरक्षित छ नेपालीको पैसा ?",
+    "sent_at": "2026-12-24T08:02:27.401847+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/613923/bagmati-province-government-ensures-multi-year-budget-for-three-strategic-roads",
+    "headline": "तीन रणनीतिक सडकलाई बागमती प्रदेश सरकारको बहुवर्षे बजेट सुनिश्चितता",
+    "sent_at": "2026-12-24T08:02:31.209593+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/24/97490",
+    "headline": "बागमती प्रदेशको राजस्वमा वृद्धि, विकास बजेट खर्चमा किन देखिएन गति ?",
+    "sent_at": "2026-12-24T08:02:35.117992+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2083635/road-reaches-burma-in-panchthar-hopes-for-development-rise",
+    "headline": "पाँचथरको बर्मेमा सडक पुग्यो, विकासको आशा पलायो",
+    "sent_at": "2026-12-24T08:02:38.917343+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/511125",
+    "headline": "किन्न हतार चलाउन बेवास्ता !",
+    "sent_at": "2026-12-24T08:02:42.515208+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/240-billion-flood-to-finance-ministry.html",
+    "headline": "Rs 240 billion flood reconstruction plan sent to Finance Ministry",
+    "sent_at": "2026-12-24T08:02:45.515344+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613911/finance-secretary-stresses-linking-economic-activity-and-employment-to-long-term-rehabilitation-of-bhotekoshi-disaster-victims",
+    "headline": "भोटेकोशी विपद् प्रभावितको दीर्घकालीन पुनर्स्थापनामा आर्थिक गतिविधि र रोजगारी जोड्न अर्थसचिवको जोड",
+    "sent_at": "2026-12-24T08:02:45.515379+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92030/finance-secretary-stresses-linking-economic-activity-and-employment-to-long-term-rehabilitation-of-bhotekoshi-disaster-victims",
+    "headline": "Finance Secretary Emphasizes Long-Term Economic Recovery for Flood Victims",
+    "sent_at": "2026-12-24T08:02:45.515385+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92028/relief-released-for-bhotekoshi-trishuli-flood-victims-ministry-of-home-affairs",
+    "headline": "Government Provides Financial Aid for Flood Victims",
+    "sent_at": "2026-12-24T08:02:45.515389+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92022/malaysian-diplomat-arrested-for-illegally-charging-nepali-workers-for-biomedical-services",
+    "headline": "Malaysian Diplomat Arrested for Illegally Collecting RM 46 Million from Nepali Workers",
+    "sent_at": "2026-12-24T08:02:45.515392+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/24/801841/",
+    "headline": "डोटीमा सुन्तला बिक्रीबाट किसानलाई मनग्य आम्दानी",
+    "sent_at": "2026-12-24T08:02:46.350395+00:00"
   }
 ]
