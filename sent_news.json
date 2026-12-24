@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://nepalitimes.com/government-bonds",
-    "headline": "Government bonds",
-    "sent_at": "2026-12-17T09:32:21.654495+00:00"
-  },
-  {
-    "link": "https://nepalitimes.com/nepal-south-korea",
-    "headline": "Nepal-South Korea",
-    "sent_at": "2026-12-17T09:32:25.479437+00:00"
-  },
-  {
-    "link": "https://nepalitimes.com/intercontinental-pkr",
-    "headline": "InterContinental PKR",
-    "sent_at": "2026-12-17T09:32:28.479605+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148590",
-    "headline": "देशभर ६४१ आयोजनाको ठेक्काः करिब ३० अर्ब लागतमा ३५६ आयोजनाको सम्झौता",
-    "sent_at": "2026-12-17T09:32:29.298376+00:00"
-  },
-  {
     "link": "https://nepalitimes.com/ppa-for-hydropower",
     "headline": "PPA for hydropower",
     "sent_at": "2026-12-17T09:32:33.113701+00:00"
@@ -7959,5 +7938,25 @@
     "headline": "पश्चिम सेतीदेखि महाकाली सिँचाइका आयोजना सरकारको प्राथमिकतामा",
     "sent_at": "2026-12-24T03:02:33.314262+00:00",
     "dup": true
+  },
+  {
+    "link": "https://techpana.com/sherpa-ex-gets-investment-from-shark-tank/",
+    "headline": "ईभी कार चार्जर लाग्ने नेपालमै निर्मित शेर्पा ईएक्स बाइकले शार्क ट्याङ्कमा पायो २.५ करोड लगानी",
+    "sent_at": "2026-12-24T03:32:03.930445+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261224090050.html",
+    "headline": "जग्गा भए घर बनाउन पर्ने छैन महँगो, ९ लाखमै डेढ तला घर भृकुटीमण्डपको प्रदर्शनीमा",
+    "sent_at": "2026-12-24T03:32:07.816351+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/511099",
+    "headline": "सरकारले नसुनेपछि भोटेकोसी बाढीले क्षतिग्रस्त प्रसारण लाइन आफैँ निर्माणमा जुट्यो निजी क्षेत्र",
+    "sent_at": "2026-12-24T03:32:11.711965+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2083433/bhairahawa-route-brought-with-a-single-point-agenda-with-modi-nepal-still-waiting-for-indias-response-after-a-month",
+    "headline": "मोदीसँग एकसूत्रीय एजेन्डा बनाएर ल्याएको भैरहवा रुट : महिना दिनपछि पनि भारतको जवाफ कुर्दै नेपाल",
+    "sent_at": "2026-12-24T03:32:15.674903+00:00"
   }
 ]
