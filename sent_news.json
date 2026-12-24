@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://risingnepaldaily.com/news/89884",
-    "headline": "BFIN holds BFSI summit tomorrow in Kathmandu",
-    "sent_at": "2026-12-17T08:02:42.837909+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233002",
-    "headline": "कोशीमा ११ लाख ९९ हजार मेट्रिक टन धान उत्पादन",
-    "sent_at": "2026-12-17T08:02:46.807487+00:00"
-  },
-  {
     "link": "https://peoplesreview.com.np/2026/12/17/babbles-gains-and-losses-from-the-pms-visit-to-india/",
     "headline": "BABBLES: Gains and Losses from the PM’s Visit to India",
     "sent_at": "2026-12-17T08:02:50.778676+00:00"
@@ -7953,6 +7943,17 @@
     "link": "https://www.thahakhabar.com/detail/314222",
     "headline": "आज धान्य पूर्णिमा, उँधौली र योमरीयोमरी पुन्ही मनाइँदै",
     "sent_at": "2026-12-24T01:02:12.953941+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/613849/goods-from-shivshikhar-cooperatives-branches-and-marts-in-pyuthan-and-chitwan-are-being-auctioned-off",
+    "headline": "शिवशिखर सहकारीका प्युठान र चितवनस्थित शाखा तथा मार्टका सामान लिलाम हुँदै",
+    "sent_at": "2026-12-24T01:31:59.527324+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91971/goods-from-shivshikhar-cooperatives-branches-and-marts-in-pyuthan-and-chitwan-are-being-auctioned-off",
+    "headline": "Problematic Cooperative Office to Auction Assets of Shivshikhar Cooperative",
+    "sent_at": "2026-12-24T01:32:02.527511+00:00",
     "dup": true
   }
 ]
