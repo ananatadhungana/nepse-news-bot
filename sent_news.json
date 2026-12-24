@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261217131421.html",
-    "headline": "नेपाली बजारमा उपस्थिति बढाउँदै आइसर, २०० भन्दा बढी प्राविधिकलाई तालिम",
-    "sent_at": "2026-12-17T07:47:09.674367+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/others/405039",
-    "headline": "रामकृष्ण खतिवडा वैकल्पिक विकास वित्त कोषको सिइओमा नियुक्त",
-    "sent_at": "2026-12-17T07:47:13.462254+00:00"
-  },
-  {
-    "link": "https://newbusinessage.com/story/51045/",
-    "headline": "Ram Krishna Khatiwada appointed CEO of Alternative Development Finance Fund",
-    "sent_at": "2026-12-17T08:02:38.880533+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/global-crude-oil-hits-a-four-month-low-but-nepals-fuel-prices-stay-at-rs-200-2026-12-17",
-    "headline": "Global crude oil hits a four month low, but Nepal's fuel prices stay at Rs 200",
-    "sent_at": "2026-12-17T08:02:41.880691+00:00",
-    "dup": true
-  },
-  {
     "link": "https://risingnepaldaily.com/news/89884",
     "headline": "BFIN holds BFSI summit tomorrow in Kathmandu",
     "sent_at": "2026-12-17T08:02:42.837909+00:00"
@@ -7954,5 +7933,26 @@
     "link": "https://rajdhanidaily.com/id/153478/",
     "headline": "आजको विनिमयदर : खाडी मुलुक जाने नेपाली कामदारलाई रियाल र दिरामको भाउ बढ्यो, कोरियन वन स्थिर",
     "sent_at": "2026-12-24T00:32:16.593706+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/91966/madhya-kali-gandaki-hydropower-project-to-be-operational-after-three-months",
+    "headline": "66.3 MW Mid-Kaligandaki Hydropower Project Resumes Operation After Three Months",
+    "sent_at": "2026-12-24T01:02:02.593133+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/233776",
+    "headline": "व्यावसायिक प्रयोजनको ग्यासमा परल मूल्य लगाइने",
+    "sent_at": "2026-12-24T01:02:06.344656+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2083398/dhanya-purnima-udhauli-festival-and-jyapu-day-being-celebrated-public-holiday-today",
+    "headline": "धान्यपूर्णिमा, उधौली पर्व र ज्यापु दिवस मनाइँदै, आज सार्वजनिक बिदा",
+    "sent_at": "2026-12-24T01:02:09.953816+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314222",
+    "headline": "आज धान्य पूर्णिमा, उँधौली र योमरीयोमरी पुन्ही मनाइँदै",
+    "sent_at": "2026-12-24T01:02:12.953941+00:00",
+    "dup": true
   }
 ]
