@@ -1,52 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2079569/construction-of-dandakhet-rahughat-transmission-line-in-final-stage",
-    "headline": "डाँडाखेत–राहुघाट प्रसारण लाइन निर्माण अन्तिम चरणमा",
-    "sent_at": "2026-12-18T01:02:13.303952+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2079567/more-than-200000-tourists-enter-mustang-in-five-months",
-    "headline": "मुस्ताङमा पाँच महिनामा भित्रिए दुई लाख बढी पर्यटक",
-    "sent_at": "2026-12-18T01:02:16.836281+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513211.html",
-    "headline": "कृषिमा ३९ अर्ब खर्च, ५५ करोड बेरुजु: २३ लाखलाई रोजगारीको दाबी",
-    "sent_at": "2026-12-18T01:31:53.839335+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/153224/",
-    "headline": "ठूला कम्पनीलाई अर्बौं छुट, घरेलु र साना उद्योगमाथि जरिमाना र ब्याजको बोझ",
-    "sent_at": "2026-12-18T01:31:57.632153+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233076",
-    "headline": "मङ्सिरमा अहिलेसम्मकै धेरै श्रम स्वीकृति",
-    "sent_at": "2026-12-18T01:32:00.632316+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513219.html",
-    "headline": "उखुको मूल्य: सरकार र किसान आमनेसामने, प्रतिक्विन्टल ३०५ रुपैयाँको विवाद, आन्दोलन घोषणा",
-    "sent_at": "2026-12-18T01:47:58.716101+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513216.html",
-    "headline": "९५ प्रतिशत काम सकियो, अब म्याग्दीका जलविद्युत् आयोजनाको बिजुली राष्ट्रिय ग्रिडमा",
-    "sent_at": "2026-12-18T01:47:59.454655+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91345/karnalis-development-expenditure-has-fallen-by-just-5-percent-in-five-months",
-    "headline": "Karnali Province Government Spends Only 5.12% of Capital Budget in Five Months",
-    "sent_at": "2026-12-18T02:16:47.763603+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/68941",
-    "headline": "नेपाल बैंकको सञ्चालकमा यमलाल भुषाल नियुक्त",
-    "sent_at": "2026-12-18T02:16:51.636481+00:00"
-  },
-  {
     "link": "https://www.setopati.com/kinmel/economy/405098",
     "headline": "अन्तःशुल्कमा १३.६ प्रतिशत वृद्धि, आन्तरिक उत्पादनका वस्तुबाट २८ प्रतिशतको बढोत्तरी",
     "sent_at": "2026-12-18T02:16:55.602160+00:00"
@@ -7954,5 +7907,53 @@
     "link": "https://bizpati.com/2026/12/234192/",
     "headline": "व्यवसायीको रोजाइमा अल्पकालीन चालु पुँजी कर्जा, क्यास क्रेडिटबाट किन घट्दै छ लगानी ?",
     "sent_at": "2026-12-24T09:32:48.893665+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/514932.html",
+    "headline": "अमेरिकामा नोभेम्बरको मुद्रास्फीति अझै उच्च, जनवरीमा फेडरल रिजर्भमाथि फेरि ब्याजदर बढाउने दबाब",
+    "sent_at": "2026-12-24T10:02:41.072432+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314258",
+    "headline": "दैनिक १,१७४ नयाँ सवारीसाधन दर्ता, सार्वजनिक यातायातमात्रै २ लाख बढी !",
+    "sent_at": "2026-12-24T10:02:45.035925+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/foreign-e-commerce-customs-rep.html",
+    "headline": "Foreign e-commerce sellers may need customs representatives in Nepal under proposed law",
+    "sent_at": "2026-12-24T10:02:48.036085+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234213/",
+    "headline": "लगातार तीन साता घटेको बजारमा ब्रेक, कस्तो रहला आगामी साता ?",
+    "sent_at": "2026-12-24T10:02:48.938874+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/tourism/405580",
+    "headline": "पाँच वर्षपछि भरतपुर उडान पुन: सुरू गर्दै यती एयरलाइन्स",
+    "sent_at": "2026-12-24T10:02:52.922300+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/ai-data-centres",
+    "headline": "AI data centres",
+    "sent_at": "2026-12-24T10:02:56.825954+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/milk-prices-up",
+    "headline": "Milk prices up",
+    "sent_at": "2026-12-24T10:02:59.826109+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalitimes.com/the-governors-table",
+    "headline": "The Governor’s Table",
+    "sent_at": "2026-12-24T10:02:59.826139+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/24/793344/organized-groups-have-resorted-to-violence-after-being-scared-by-ddc-reforms-dg-sharan-pandey/",
+    "headline": "डीडीसीको सुधारबाट आत्तिएर संगठित समूह चलखेलमा लागे : डीजी शरण पाण्डे",
+    "sent_at": "2026-12-24T10:03:01.951155+00:00"
   }
 ]
