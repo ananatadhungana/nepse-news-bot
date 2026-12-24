@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/233095",
-    "headline": "शिक्षामा बजेट बढ्दै",
-    "sent_at": "2026-12-18T02:46:50.318809+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233094",
-    "headline": "भेरी–बबई आयोजनाको गति बढाउन सुझाव",
-    "sent_at": "2026-12-18T02:46:54.274302+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/233046/",
-    "headline": "तेल बोक्ने जहाजमाथि आक्रमण बढेपछि ब्रेन्टको मूल्य ८८ डलरमाथि",
-    "sent_at": "2026-12-18T02:46:58.198084+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/233042/",
-    "headline": "सरकारले मिति तोके पनि खुलेन तातोपानी नाका, अन्योलमा सीमाका व्यवसायी",
-    "sent_at": "2026-12-18T02:47:02.132673+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/68965",
-    "headline": "सहिद परिवार र घाइतेले सवारीसाधन किन्दा कर तिर्नु नपर्ने व्यवस्था कार्यान्वयन हुँदै",
-    "sent_at": "2026-12-18T02:47:06.057625+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/science-technology/2026/12/18/cyberattacks-expose-vulnerabilities-across-aviation-banking-and-food-supply-chains-globally",
-    "headline": "Cyberattacks expose vulnerabilities across aviation, banking and food supply chains globally",
-    "sent_at": "2026-12-18T03:02:15.641158+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/12/18/nepal-passport-services-may-see-fresh-disruption",
-    "headline": "Nepal passport services may see fresh disruption",
-    "sent_at": "2026-12-18T03:02:19.148370+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133724",
-    "headline": "१५ वर्षको पर्यटन अनुभवसहित टानको महासचिवमा राजेन्द्र अम्गाईको उम्मेदवारी, नयाँ नेतृत्वप्रति पर्यटन व्यवसायीमा उत्साह",
-    "sent_at": "2026-12-18T03:02:22.840809+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133723",
     "headline": "पुस १७ गतेदेखि आईपीओ निष्काशन गर्दै कान्तिपुर फर्मास्यूटिकल्स ल्याब",
     "sent_at": "2026-12-18T03:02:26.537743+00:00"
@@ -7954,5 +7914,47 @@
     "link": "https://nepalitimes.com/remittance-rise",
     "headline": "Remittance rise",
     "sent_at": "2026-12-24T10:32:27.645400+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270164",
+    "headline": "आयात निर्यात नै रोक्न सक्ने अधिकार सरकारलाई, नयाँ ऐनले समेट्यो यस्ता बुँदा",
+    "sent_at": "2026-12-24T11:02:51.250847+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/224858/",
+    "headline": "राजस्व भुक्तानी सहज बनाउन बिदामा पनि बैंक खोल्न राष्ट्र बैंकको आग्रह",
+    "sent_at": "2026-12-24T11:02:55.174887+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/182329/",
+    "headline": "लघुवित्तमा ठूलो प्रविधि सम्झौता: सिनर्जीको कोर बैंकिङ्गमा टिङटिङ",
+    "sent_at": "2026-12-24T11:03:01.511166+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/24/97502",
+    "headline": "नेपालमा एन्टाको चार वर्ष पूरा, वार्षिकोत्सवमा देशभरका स्टोरमा २४ प्रतिशत छुट",
+    "sent_at": "2026-12-24T11:03:05.422702+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171685",
+    "headline": "बैंकहरूको कर्जा विस्तारमा पूँजीकोषको ‘ब्रेक’, किन घट्यो लगानी क्षमता ?",
+    "sent_at": "2026-12-24T11:03:08.422854+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/69387",
+    "headline": "मितेरी बैंकले पठाउन थाल्यो सेयरधनीलाई नगद लाभांश",
+    "sent_at": "2026-12-24T11:03:10.498569+00:00"
+  },
+  {
+    "link": "https://aarthiksansar.com/archives/69384",
+    "headline": "मुक्तिनाथले सिन्धु र जानकीलाई ६० र ३३ मा किन्ने",
+    "sent_at": "2026-12-24T11:03:13.498730+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171668",
+    "headline": "नेशनल लाइफका सेयरधनीलाई १४ प्रतिशत बोनस, कहिले बस्दैछ साधारण सभा ?",
+    "sent_at": "2026-12-24T11:03:14.451650+00:00"
   }
 ]
