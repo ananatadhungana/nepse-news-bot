@@ -1,54 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261219070313.html",
-    "headline": "लगन सकिए पनि घटेन सुन बजारमा चाप, मूल्यमा गिरावटसँगै माग दैनिक ३० किलोभन्दा बढीको",
-    "sent_at": "2026-12-19T01:46:42.677818+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612733/more-than-2000-public-companies-are-out-of-the-otc-market",
-    "headline": "दुई हजारभन्दा बढी पब्लिक कम्पनी ओटीसी बजार बाहिर",
-    "sent_at": "2026-12-19T02:02:15.813080+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91494/more-than-2000-public-companies-are-out-of-the-otc-market",
-    "headline": "Over-the-Counter Market in Nepal Ineffective Due to Legal Ambiguities and Complex Procedures",
-    "sent_at": "2026-12-19T02:02:19.971552+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612736/electricity-service-to-be-disrupted-in-these-areas-of-kathmandu-with-table",
-    "headline": "काठमाडौँका यी क्षेत्रमा विद्युत सेवा अवरुद्ध हुने (तालिकासहित)",
-    "sent_at": "2026-12-19T02:02:22.971735+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91497/electricity-service-to-be-disrupted-in-these-areas-of-kathmandu-with-table",
-    "headline": "Kathmandu Valley Power Supply Disruption Scheduled December 20-29",
-    "sent_at": "2026-12-19T02:02:22.971793+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/612750/nepal-has-experienced-physical-development-but-the-foundation-for-the-future-has-not-been-laid-dr-suryaraj-acharya",
-    "headline": "नेपालमा भौतिक विकास त भयो, तर भविष्यको जग हाल्न सकिएन : डा. सूर्यराज आचार्य",
-    "sent_at": "2026-12-19T02:31:47.596517+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91511/nepal-has-experienced-physical-development-but-the-foundation-for-the-future-has-not-been-laid-dr-suryaraj-acharya",
-    "headline": "Infrastructure Development Lacks Future-Oriented Thinking and Long-Term Planning, Says Infrastructure Expert Dr. Surya Raj Acharya",
-    "sent_at": "2026-12-19T02:31:50.596695+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/19/800564/",
-    "headline": "१० करोडमाथि कर्जा लिने संस्थाको बैंक खाता खोल्ने व्यवस्थामा कडाइ",
-    "sent_at": "2026-12-19T02:31:51.529574+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513473.html",
-    "headline": "काठमाडौं-निजगढ द्रुतमार्ग: ९ वर्षको खोकना विवाद टुंगिदै, अब नयाँ रेखांकन हुने",
-    "sent_at": "2026-12-19T02:31:54.529723+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.osnepal.com/detail/595712",
     "headline": "हरित युरियादेखि औद्योगिक ऊर्जासम्म : आयात घटाउन हाइड्रोजनको भूमिका कति ?",
     "sent_at": "2026-12-19T02:31:55.196986+00:00"
@@ -7968,5 +7919,53 @@
     "link": "https://bizkhabar.com/270206",
     "headline": "सेबोन अध्यक्ष भट्ट र कम्पनी संचालकको मिलेमतोमा ‘साहस’मा इन्साईडर ट्रेडिङ, अब कसले गर्छ कारबाही ?",
     "sent_at": "2026-12-25T10:58:24.925197+00:00"
+  },
+  {
+    "link": "http://ictsamachar.com//story/100008133",
+    "headline": "नाइमाको दोस्रो साधारण सभा सम्पन्न, २०२७ मा एक्स्पोदेखि सडक सुरक्षा अभियानसम्म",
+    "sent_at": "2026-12-25T11:16:50.720522+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69944",
+    "headline": "Faded signs, growing risks: Dhading highway needs urgent repairs",
+    "sent_at": "2026-12-25T11:16:51.709249+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69943",
+    "headline": "Municipal folly in Manma Kalikot: A road dug away, a market left to suffer",
+    "sent_at": "2026-12-25T11:16:55.559782+00:00"
+  },
+  {
+    "link": "https://theannapurnaexpress.com/story/69942",
+    "headline": "With sugarcane unsold, Siraha farmers resort to jaggery production",
+    "sent_at": "2026-12-25T11:16:58.559950+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515177.html",
+    "headline": "४ वाणिज्य बैंकले पुसभित्र साधारणसभा नगर्ने निश्चित: कसले कति दिए लाभांश ?",
+    "sent_at": "2026-12-25T11:16:59.566404+00:00"
+  },
+  {
+    "link": "https://peoplesreview.com.np/2026/12/25/startup-loan-scheme-draws-more-than-13000-applications/",
+    "headline": "Startup loan scheme draws more than 13,000 applications",
+    "sent_at": "2026-12-25T11:17:02.566536+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2084420/top-10-listed-companies-that-paid-the-highest-dividends-this-year",
+    "headline": "यो वर्ष सबैभन्दा धेरै लाभांश दिएका सूचीकृत १० कम्पनी",
+    "sent_at": "2026-12-25T11:17:03.447807+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515158.html",
+    "headline": "एनसेल टेलकोबाट टेक्कोमा रूपान्तरण, प्रविधिले रुपान्तरित हुँदै टेलिकम कम्पनी",
+    "sent_at": "2026-12-25T11:17:07.650505+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171716",
+    "headline": "बीमा कम्पनीको एजीएम अन्योलमा नयाँ मोड, एनएफआरएस-१७ एक वर्षपछि मात्रै लागू हुने",
+    "sent_at": "2026-12-25T11:17:11.502205+00:00"
   }
 ]
