@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://kathmandupost.com/national/2026/12/19/turbulence-inside-nepal-s-biggest-airline",
-    "headline": "Turbulence inside Nepal’s biggest airline",
-    "sent_at": "2026-12-19T07:46:31.856549+00:00"
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/19/144372/",
-    "headline": "मन्त्री श्रेष्ठ र गौतमद्वारा चितवनको डिप ट्युबेलको अवस्था निरीक्षण, क्षमता विस्तारबारे छलफल",
-    "sent_at": "2026-12-19T07:46:34.856697+00:00",
-    "dup": true
-  },
-  {
     "link": "https://clickmandu.com/2026/12/513514.html",
     "headline": "१९ दिन धुलिखेल–खावा सडक ठप्प, टिपरलाई तीन सडकमा पूर्ण प्रतिबन्ध",
     "sent_at": "2026-12-19T08:02:02.447533+00:00",
@@ -7965,5 +7954,16 @@
     "link": "https://www.thahakhabar.com/detail/314349",
     "headline": "गृहमन्त्री पोखरामा, गुरुङ सङ्ग्रहालय अवलोकन",
     "sent_at": "2026-12-25T15:02:17.739388+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/money/2026/12/25/shares-change-hands-before-the-ipo-rules-fall-short",
+    "headline": "Shares change hands before the IPO, rules fall short",
+    "sent_at": "2026-12-25T15:32:09.083147+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261225211140.html",
+    "headline": "फाइभजी विस्तारको तयारी, तर फ्रिक्वेन्सी र लगानीको गाँठो फुक्न बाँकी",
+    "sent_at": "2026-12-25T15:32:10.021014+00:00"
   }
 ]
