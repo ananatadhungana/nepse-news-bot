@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133765",
-    "headline": "सेबोन आईपीओ निष्काशनकाे छैटौं चरणमा एनसी एग्राेटेक र निलगिरी, नयाँ अध्यक्ष आएपछि तीन कम्पनीले मात्रै पाए आईपीओ अनुमति",
-    "sent_at": "2026-12-18T12:02:18.836276+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/233201/",
-    "headline": "बाढीपीडितलाई एक अर्ब राहत, ४३५ सरकारी सूचना प्रणाली पुनः सञ्चालन",
-    "sent_at": "2026-12-18T12:02:22.389504+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2080082/delegated-bench-on-cooperatives-at-kathmandu-district-court",
-    "headline": "काठमाडौं जिल्ला अदालतमा सहकारी सम्बन्धी ‘डेलिगेटेड इजलास’",
-    "sent_at": "2026-12-18T12:02:26.132326+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513444.html",
-    "headline": "भोटेकोसी–त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिद्वारा कूटनीतिक नियोगहरूसँग संवाद",
-    "sent_at": "2026-12-18T12:02:29.671002+00:00"
-  },
-  {
-    "link": "https://www.osnepal.com/detail/595698",
-    "headline": "भोली बिहान १० देखि ४ बजेसम्म उपत्यकाका विभिन्न स्थानमा विद्युत् अवरुद्ध",
-    "sent_at": "2026-12-18T12:02:33.425967+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/social/405150",
-    "headline": "डिडिसीमा २५ करोड हिनामिना, किसानको पैसा हडप्न कर्मचारीकै आफन्तका नाममा ७ 'सेल कम्पनी'",
-    "sent_at": "2026-12-18T12:02:36.426122+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2080063/protest-in-siraha-demanding-start-of-sunkoshi-marine-project",
     "headline": "सुनकोशी-मरिन आयोजना सुरु गर्न माग गर्दै सिरहामा प्रदर्शन",
     "sent_at": "2026-12-18T12:02:37.208993+00:00"
@@ -7969,5 +7938,35 @@
     "link": "https://bankingkhabar.com/archives/171701",
     "headline": "बैंकहरूको लाभांशमा ठूलो अन्तर, कसैले २० प्रतिशत दिँदा कसैले नदिने",
     "sent_at": "2026-12-25T06:02:51.166958+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2084287/lock-in-period-opens-for-76-7-million-shares-of-himalayan-reinsurance",
+    "headline": "हिमालयन रिइन्स्योरेन्सको ७ करोड ६७ लाख कित्ता सेयरमा खुल्यो लकइन अवधि",
+    "sent_at": "2026-12-25T06:31:51.854294+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171712",
+    "headline": "अधिकांश लघुवित्त लाभांश दिन असमर्थ, छिमेकको २५ प्रतिशत",
+    "sent_at": "2026-12-25T06:31:55.667692+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/614106/cabinet-decision-on-land-acquisition-affected-and-local-levels-awaiting-implementation",
+    "headline": "जग्गा प्राप्तिबारे क्याबिनेट निर्णय : कार्यान्वयनको प्रतीक्षामा प्रभावित र स्थानीय तह",
+    "sent_at": "2026-12-25T06:31:59.444594+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/25/793608/sugarcane-farmers-lock-the-main-gate-of-himalaya-sugar-mills/",
+    "headline": "हिमालय सुगर मिल्सकाे मूलगेटमा उखु कृषकले लगाए ताला",
+    "sent_at": "2026-12-25T06:32:03.200455+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/153541/",
+    "headline": "फोक्सिन्टारमा बेलिब्रिज जडान सुरु, पुस तेस्रो सातादेखि यातायात सञ्चालन हुने",
+    "sent_at": "2026-12-25T06:32:06.970513+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234296/",
+    "headline": "३७ बीमा कम्पनीमध्ये १० वटाले मात्रै पाए साधारणसभाको स्वीकृति, २७ कम्पनीलाई समयमै सभा गर्न सकस",
+    "sent_at": "2026-12-25T06:32:10.724733+00:00"
   }
 ]
