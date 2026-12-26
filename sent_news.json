@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://kathmandupost.com/money/2026/12/19/electrical-and-consumer-electronics-expo-opens-in-kathmandu",
-    "headline": "Electrical and consumer electronics expo opens in Kathmandu",
-    "sent_at": "2026-12-19T12:02:13.886974+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/612846/technical-problem-during-conductor-change-of-transmission-line-in-balaju",
-    "headline": "बालाजुमा प्रसारण लाइनको कन्डक्टर परिवर्तनका क्रममा प्राविधिक समस्या",
-    "sent_at": "2026-12-19T12:02:17.647743+00:00"
-  },
-  {
     "link": "http://english.ratopati.com/story/91589/technical-problem-during-conductor-change-of-transmission-line-in-balaju",
     "headline": "Technical Problem in Balaju Substation Transmission Line",
     "sent_at": "2026-12-19T12:02:20.647903+00:00",
@@ -7964,5 +7954,15 @@
     "headline": "स्थानीय परिकार र आत्मीय आतिथ्यताले पाहुना तान्दै ‘गोठे सिं होमस्टे’",
     "sent_at": "2026-12-26T02:22:08.104593+00:00",
     "dup": true
+  },
+  {
+    "link": "https://kathmandupost.com/sports/2026/12/26/can-fapla-become-a-game-changer-for-far-western-nepal",
+    "headline": "Can Fapla become a game-changer for far-western Nepal?",
+    "sent_at": "2026-12-26T02:46:39.275413+00:00"
+  },
+  {
+    "link": "https://www.bbc.com/nepali/articles/c5x228jgl293o?at_medium=RSS&at_campaign=rss",
+    "headline": "रसुवागढीमा फेरि नाका नबनाउन सुझाव, चीनसँगको मुख्य प्रवेशमार्ग अब कहाँ र कसरी बन्ला",
+    "sent_at": "2026-12-26T02:46:43.021487+00:00"
   }
 ]
