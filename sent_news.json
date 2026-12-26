@@ -1,17 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/12/513531.html",
-    "headline": "किसानलाई ७ रुपैयाँ, उपभोक्तालाई २० रुपैयाँको भार : कति पुग्यो दूधको मूल्य ?",
-    "sent_at": "2026-12-20T01:31:58.537692+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261220070458.html",
-    "headline": "अमेरिकी डलरको बिक्री मूल्य आज १४८ रुपैयाँ, अन्य विदेशी मुद्राको विनिमय दर कति?",
-    "sent_at": "2026-12-20T01:31:58.537720+00:00",
-    "dup": true
-  },
-  {
     "link": "https://newsofnepal.com/2026/12/20/800952/",
     "headline": "विद्युत् क्षेत्रमा संरचनात्मक सुधार",
     "sent_at": "2026-12-20T01:31:59.287030+00:00"
@@ -7951,6 +7939,17 @@
     "link": "https://www.onlinekhabar.com/2026/12/2084959/research-is-underway-in-jumla-by-bringing-in-american-apple-rootstocks",
     "headline": "अमेरिकी स्याउका ‘रुटस्टक’ ल्याएर जुम्लामा हुँदैछ अनुसन्धान",
     "sent_at": "2026-12-26T12:31:54.529415+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/614323/construction-materials-ordinance-violates-local-authority-rights",
+    "headline": "स्थानीय तहको अधिकार मिचेर निर्माणजन्य सामग्री अध्यादेश",
+    "sent_at": "2026-12-26T12:46:37.602365+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92217/construction-materials-ordinance-violates-local-authority-rights",
+    "headline": "Government Ordinances Criticized for Undermining Federalism and Local Authority",
+    "sent_at": "2026-12-26T12:46:40.602626+00:00",
     "dup": true
   }
 ]
