@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/12/20/791919/19000-households-in-jumla-engaged-in-apple-farming-sold-apples-worth-665-million/",
-    "headline": "जुम्लाका १९ हजार घरपरिवार स्याउ खेतीमा, बेचे साढे ६६ करोडको स्याउ",
-    "sent_at": "2026-12-20T01:31:50.515153+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/20/800959/",
-    "headline": "विदेशपछि गाउँमै उद्यम, ट्याक्टरदेखि थ्रेसरसम्म",
-    "sent_at": "2026-12-20T01:31:51.968619+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233307",
-    "headline": "बेतबाँसका सामानसँगै मेसिन डिजाइन",
-    "sent_at": "2026-12-20T01:31:55.537562+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/513531.html",
     "headline": "किसानलाई ७ रुपैयाँ, उपभोक्तालाई २० रुपैयाँको भार : कति पुग्यो दूधको मूल्य ?",
     "sent_at": "2026-12-20T01:31:58.537692+00:00",
@@ -7952,5 +7936,21 @@
     "link": "https://www.onlinekhabar.com/2026/12/2084951/tradition-nature-and-culture-should-be-linked-with-tourism-tourism-minister-poudel",
     "headline": "परम्परा, प्रकृति र संस्कृतिलाई पर्यटनसँग जोड्नुपर्छ : पर्यटनमन्त्री पौडेल",
     "sent_at": "2026-12-26T12:02:19.009486+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314396",
+    "headline": "देशलाई राम्रो गर्न र काम चाँडो गरौँ भनेर अध्यादेश ल्याएको हो : गृहमन्त्री गुरुङ",
+    "sent_at": "2026-12-26T12:31:47.658603+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/614322/the-flood-washed-away-everything-the-government-machinery-is-searching-for-solid-evidence-step-by-step",
+    "headline": "बाढीले सर्वस्व बगायो, सरकारी संयन्त्र पाइला–पाइलामा खोज्दैछ ‘सक्कल प्रमाण’!",
+    "sent_at": "2026-12-26T12:31:51.529239+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2084959/research-is-underway-in-jumla-by-bringing-in-american-apple-rootstocks",
+    "headline": "अमेरिकी स्याउका ‘रुटस्टक’ ल्याएर जुम्लामा हुँदैछ अनुसन्धान",
+    "sent_at": "2026-12-26T12:31:54.529415+00:00",
+    "dup": true
   }
 ]
