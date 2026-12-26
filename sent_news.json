@@ -7937,16 +7937,18 @@
   {
     "link": "https://nepalkhabar.com/economy/294833-2026-12-26-15-9-53",
     "headline": "बागलुङका दुई लघु जलविद्युत राष्ट्रिय प्रसारणमा, हालसम्म १७ वटा आयोजना जोडिए",
-    "sent_at": "2026-12-26T15:31:55.837876+00:00"
+    "sent_at": "2026-12-26T15:33:21.277066+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/latest-prohibitory-order-maintains-existing-practice-kathmandu-cdo-28-68.html",
+    "headline": "Latest prohibitory order maintains existing practice: Kathmandu CDO",
+    "sent_at": "2026-12-26T15:33:24.277243+00:00",
+    "dup": true
   },
   {
     "link": "https://www.thahakhabar.com/detail/314407",
     "headline": "आयोजनाको भुक्तानी नरोक्न मन्त्रीको निर्देशन, निषेधाज्ञाको विरोध भएपछि प्रशासनको प्रष्टीकरण",
-    "sent_at": "2026-12-26T15:31:59.769331+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/26/authority-requested-protect-villages-endangered-budhi-gandaki/",
-    "headline": "बूढीगण्डकीले जोखिममा पारेको गाउँबस्ती जोगाउन प्राधिकरणलाई अनुरोध गरिने",
-    "sent_at": "2026-12-26T15:32:03.801219+00:00"
+    "sent_at": "2026-12-26T15:33:24.277280+00:00",
+    "dup": true
   }
 ]
