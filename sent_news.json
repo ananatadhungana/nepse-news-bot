@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://www.myrepublica.nagariknetwork.com/news/govt-mulls-building-dry-port-in-kimathanka-as-rani-kimathanka-highway-const-15-95.html",
-    "headline": "Govt mulls building dry port in Kimathanka as Rani–Kimathanka highway construction speeds up",
-    "sent_at": "2026-12-19T21:02:02.856488+00:00",
-    "dup": true
-  },
-  {
     "link": "https://risingnepaldaily.com/news/89962",
     "headline": "Lack of slope management raises risks of dry landslide",
     "sent_at": "2026-12-20T00:01:58.966056+00:00"
@@ -7954,5 +7948,10 @@
     "link": "https://peoplesreview.com.np/2026/12/26/risk-of-development-projects-becoming-stalled-again/",
     "headline": "Risk of development projects becoming stalled again",
     "sent_at": "2026-12-26T09:31:39.831319+00:00"
+  },
+  {
+    "link": "https://techpana.com/nepal-telecom-audio-notice-board/",
+    "headline": "एउटै सूचना धेरैलाई सुनाउन नेपाल टेलिकमको ‘अडियो नोटिस बोर्ड’ सेवा, भर्चुअल नम्बरबाटै चल्ने",
+    "sent_at": "2026-12-26T09:46:30.012495+00:00"
   }
 ]
