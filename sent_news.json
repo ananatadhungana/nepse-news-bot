@@ -1,37 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/kinmel/economy/405268",
-    "headline": "युरोपेली बजारमा अब भारतले पनि पाउँदैछ भन्सार छुट, नेपालका लागि कति ठूलो चुनौती?",
-    "sent_at": "2026-12-20T11:32:28.700759+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513729.html",
-    "headline": "ट्रम्पको भन्सार नीतिमा नयाँ मोड, सन् २०२७ को विश्व व्यापार प्रभावित हुने",
-    "sent_at": "2026-12-20T11:32:32.528211+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613027/nepali-congress-kathmandu-metropolitan-committee-opposes-milk-price-hike",
-    "headline": "कांग्रेस काठमाडौँ महानगर समितिद्वारा दूधको मूल्य वृद्धिको विरोध",
-    "sent_at": "2026-12-20T11:32:35.528376+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91686/nepali-congress-kathmandu-metropolitan-committee-opposes-milk-price-hike",
-    "headline": "Nepali Congress Kathmandu Committee Protests Milk Price Hike",
-    "sent_at": "2026-12-20T11:32:35.528404+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613026/schedule-of-farmers-march-in-8-districts-of-madhesh-made-public",
-    "headline": "मधेसका ८ जिल्लामा किसान मार्चको कार्यतालिका सार्वजनिक",
-    "sent_at": "2026-12-20T11:32:36.356868+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613036/khukuri-business-from-identity-to-income",
-    "headline": "पहिचानदेखि आम्दानीसम्म खुकुरी व्यवसाय",
-    "sent_at": "2026-12-20T12:02:39.160604+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/513739.html",
     "headline": "जापानीभन्दा सस्तो चिनियाँ ऋणः १.४९ प्रतिशतको कीर्तिमानी बोन्ड प्रतिफल मजबुती हो कि आर्थिक थकानको संकेत ?",
     "sent_at": "2026-12-20T12:02:43.203259+00:00"
@@ -7938,5 +7906,37 @@
     "link": "https://clickmandu.com/2026/12/513331.html",
     "headline": "हिल्टनको दायित्व बेहोर्ने गरी ओरियन्टलले मागेको मध्यस्तता टुंग्याइदिन हिमालन रिको लबिङ",
     "sent_at": "2026-12-27T11:02:39.790019+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/27/794297/neofins-financial-leap-100-million-profit-in-5-months-non-performing-loans-in-single-digits/",
+    "headline": "नियोफिनको वित्तीय छलाङ : ५ महिनामै १० करोड नाफा, निष्क्रिय कर्जा एकल अंकमा",
+    "sent_at": "2026-12-27T11:31:50.724418+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/politics/405786",
+    "headline": "दललाई चन्दा दिन कडाइ, २५ हजारमाथिको सहयोग बैंकिङ माध्यमबाट लिनुपर्ने प्रस्ताव",
+    "sent_at": "2026-12-27T11:31:54.458616+00:00"
+  },
+  {
+    "link": "https://bankingsamachar.com/news/182521/",
+    "headline": "‘कर्जा दिएर मात्र हुँदैन, सदुपयोग भएन भने असुलीमा समस्या आउँछ’",
+    "sent_at": "2026-12-27T11:31:58.137109+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261227165850.html",
+    "headline": "‘इमानदारीपूर्वक नाफा कमाउनु पाप होइन, व्यवसायीलाई लाञ्छना लगाउने प्रवृत्तिको अन्त्य होस्’",
+    "sent_at": "2026-12-27T11:32:01.837583+00:00"
+  },
+  {
+    "link": "https://nepalitimes.com/neophin-annual-meeting",
+    "headline": "Neophin Annual Meeting",
+    "sent_at": "2026-12-27T11:32:04.837751+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2085505/neofin-hire-purchases-general-meeting-passes-proposal-to-increase-paid-up-capital-to-rs-500-million",
+    "headline": "नियोफिन हायर पर्चेजले चुक्ता पूँजी ५० करोड पुर्‍याउने प्रस्ताव साधारणसभाबाट पारित",
+    "sent_at": "2026-12-27T11:32:04.837784+00:00",
+    "dup": true
   }
 ]
