@@ -1,41 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/12/20/791966/farmers-need-not-only-subsidies-but-also-a-market-for-their-products/",
-    "headline": "‘किसानलाई अनुदान मात्र होइन, उत्पादनको बजार पनि चाहियो’",
-    "sent_at": "2026-12-20T05:32:14.437188+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513577.html",
-    "headline": "रसुवा बाढी प्रभावित भन्छन्: सरकारबाट पीडीतलाई पीडा थप्ने बाहेक केही पनि भएको छैन",
-    "sent_at": "2026-12-20T05:32:18.330236+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/313971",
-    "headline": "सुन तोलाको १ हजारले घट्यो, चाँदी बढ्यो",
-    "sent_at": "2026-12-20T05:32:21.330410+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newsofnepal.com/2026/12/20/801014/",
-    "headline": "आशयपत्रलाई लगानीमा बदल्न ‘सर्टिफाइड इन नेपाल’ विश्वासको छाप बन्नुपर्छ : एक्यान अध्यक्ष नेपाल",
-    "sent_at": "2026-12-20T05:32:22.266773+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261220105239.html",
-    "headline": "नीतिगत स्थिरता, पर्याप्त पुँजी र वित्तीय विश्वासलाई समृद्धिको आधार बनाउन एक्यानको सुझाव",
-    "sent_at": "2026-12-20T05:32:26.105629+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/181735/",
-    "headline": "स्ट्यान्डर्ड चार्टर्ड बैंकको क्रेडिट कार्ड प्रयोगकर्तालाई वन बीएनपीएल मार्फत ईएमआई सुविधा दिने",
-    "sent_at": "2026-12-20T05:32:30.014780+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133779",
-    "headline": "'निजी क्षेत्र नआत्तिनु हाेला'",
-    "sent_at": "2026-12-20T06:02:04.591097+00:00"
-  },
-  {
     "link": "https://khabarhub.com/2026/20/1059946/",
     "headline": "सडक पूर्वाधार कार्यालयद्वारा २७ किलोमिटर सडक निर्माण, ९१ योजनाको बोलपत्र आह्वान",
     "sent_at": "2026-12-20T06:02:08.321517+00:00"
@@ -7944,5 +7908,41 @@
     "link": "https://khabarhub.com/2026/27/1062179/",
     "headline": "सरकारी मापदण्डमा इँटा व्यवसायीको ‘भद्र अवज्ञा’, पुसदेखि नै उत्पादनको काम (तस्बिर)",
     "sent_at": "2026-12-27T03:32:13.030655+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/27/seven-years-on-farmer-registration-system-has-yet-to-deliver-promised-benefits",
+    "headline": "Seven years on, farmer registration system has yet to deliver promised benefits",
+    "sent_at": "2026-12-27T04:02:06.381280+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/27/drinking-water-project-worth-rs-95-1/",
+    "headline": "मेचीनगरमा ९ करोड ५१ लाखको खानेपानी आयोजना सुरु",
+    "sent_at": "2026-12-27T04:02:10.104672+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234136",
+    "headline": "अर्गानिक उत्पादन उपभोक्ताको रोजाइमा",
+    "sent_at": "2026-12-27T04:02:14.059975+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/jewellery/405733",
+    "headline": "सुन सस्तिँदा कसलाई फाइदा, कसलाई घाटा?",
+    "sent_at": "2026-12-27T04:02:17.920109+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/614411/rs-951-million-drinking-water-project-launched-in-mechinagar",
+    "headline": "मेचीनगरमा रु नौ करोड ५१ लाखको खानेपानी आयोजना सुरु",
+    "sent_at": "2026-12-27T04:02:20.920279+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234482/",
+    "headline": "नारायणगढ–मुग्लिनसहित पाँच सडकखण्डमा आवागमन प्रभावित, कुन सडक कति समय बन्द ?",
+    "sent_at": "2026-12-27T04:02:21.783589+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90283",
+    "headline": "Chapagain sets example in commercial farming",
+    "sent_at": "2026-12-27T04:02:25.690733+00:00"
   }
 ]
