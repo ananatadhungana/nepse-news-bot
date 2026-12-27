@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/chief-minister-yadav-to-seek-vote-of-confidence-today-15-29.html",
-    "headline": "Chief Minister Yadav to seek vote of confidence today",
-    "sent_at": "2026-12-20T04:32:03.261117+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/269802",
-    "headline": "मधेस प्रदेशका मुख्यमन्त्री यादवले आज विश्वासको मत लिँदै",
-    "sent_at": "2026-12-20T04:32:06.261242+00:00",
-    "dup": true
-  },
-  {
     "link": "https://baahrakhari.com/detail/510638",
     "headline": "विदेशी लगानीको कुरा हुनासाथ जाग्ने ‘राष्ट्रवाद’ !",
     "sent_at": "2026-12-20T04:32:06.954693+00:00"
@@ -7946,5 +7935,16 @@
     "link": "https://gorkhapatraonline.com/news/234125",
     "headline": "विपत् वित्त व्यवस्थापन",
     "sent_at": "2026-12-27T02:31:57.096678+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/27/1062167/",
+    "headline": "बिजुली पुगेका गाउँमा आयआर्जनका सीप सिकाउँदै जलविद्युत् आयोजना",
+    "sent_at": "2026-12-27T02:46:31.424968+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/cooperatives-hydropower-connected-to-national-grid-46-58.html",
+    "headline": "Cooperative’s hydropower connected to national grid",
+    "sent_at": "2026-12-27T02:46:34.425109+00:00",
+    "dup": true
   }
 ]
