@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/233410",
-    "headline": "डडेलधुराको दुनीलामा पहिलोपटक पुग्यो विद्युत्, ४० घरधुरी लाभान्वित",
-    "sent_at": "2026-12-20T16:02:16.799130+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613078/maw-growths-mega-exchange-carnival-from-29-to-31-december-evs-including-avatar-and-deepal-on-display",
-    "headline": "एमएडब्लू वृद्धिको ‘मेगा एक्सचेन्ज कार्निभल’ पुस ९ देखि १२ सम्म, अवतार र दीपलसहितका ईभी प्रदर्शनीमा",
-    "sent_at": "2026-12-20T16:02:20.722554+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613073/chairman-chand-demands-gas-related-laws-quality-testing-labs-and-storage",
-    "headline": "ग्याससम्बन्धि कानुन, गुणस्तर जाँच्ने ल्याब र भण्डारण बनाउन अध्यक्ष चन्दको माग",
-    "sent_at": "2026-12-20T16:02:24.710850+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233413",
-    "headline": "बालाजु–फुटुङ १३२ केभी लाइन चार्ज, विद्युत् आपूर्ति सुचारु",
-    "sent_at": "2026-12-20T16:32:05.760271+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90000",
-    "headline": "Daunne road undergoing repairs less than a year after completion",
-    "sent_at": "2026-12-21T00:02:30.909349+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613091/how-much-has-the-dollar-value-reached",
-    "headline": "कति पुग्यो डलरको मूल्य ?",
-    "sent_at": "2026-12-21T00:02:30.909395+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133790",
-    "headline": "बजेटमा घोषणा भएको नक्सा पाससँग बीमा जोड्ने सरकारी योजना अझै अलपत्र",
-    "sent_at": "2026-12-21T00:31:53.752840+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133786",
     "headline": "साप्ताहिक दबाबबीच दैनिक चार्टमा ‘डोजी’ र ओभरसोल्ड संकेत",
     "sent_at": "2026-12-21T00:31:57.442039+00:00"
@@ -7921,5 +7884,41 @@
     "headline": "जोगबनी–किमाथाङका सडक बनेपछि उद्योग र अर्थतन्त्र फस्टाउने नागेश कोइरालाको विश्वास",
     "sent_at": "2026-12-28T02:02:27.778641+00:00",
     "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294924-2026-12-28-2-9-10",
+    "headline": "सिंहदरबारमा आज उखु किसान, उद्योगी र सरकारबिच वार्ता",
+    "sent_at": "2026-12-28T02:31:52.574153+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234660/",
+    "headline": "घरको बीमा गर्दा के–के बुझ्नुपर्छ ? भूकम्पले घर भत्किए बीमा कम्पनीबाट कति रकम पाइन्छ ?",
+    "sent_at": "2026-12-28T02:31:56.293109+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515597.html",
+    "headline": "अब नागरिकलाई डिजिटल साक्षरता चाहियो : कुलमान",
+    "sent_at": "2026-12-28T02:31:59.990519+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234658/",
+    "headline": "भारतबाट १५० मेगावाट विद्युत् खरिद गर्न प्राधिकरणले मागेको प्रस्ताव बुझाउने समय आज सकिँदै",
+    "sent_at": "2026-12-28T02:32:03.665891+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234653/",
+    "headline": "दुई पुनर्बीमा कम्पनीको लगानी ३२ अर्ब ३८ करोड, सरकारी ऋणपत्र र मुद्दती निक्षेप प्राथमिकतामा",
+    "sent_at": "2026-12-28T02:32:06.666030+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234244",
+    "headline": "सुधारका नयाँ अभ्यास",
+    "sent_at": "2026-12-28T02:32:07.355759+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515462.html",
+    "headline": "फिनटेकको भविष्य: एआई, डिजिटल कर्जा र डेटा सुरक्षाको चुनौती",
+    "sent_at": "2026-12-28T02:32:11.101436+00:00"
   }
 ]
