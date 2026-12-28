@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/233525",
-    "headline": "बागमती प्रदेशसभाको बजेट अधिवेशन मध्यरातिबाट अन्त्य हुँदै",
-    "sent_at": "2026-12-21T14:32:46.111707+00:00"
-  },
-  {
     "link": "https://nepalpress.com/2026/12/21/792463/where-was-the-1-9-billion-rupees-released-for-flood-victims-spent-with-list/",
     "headline": "बाढीपीडितका लागि निकासा भएको १ अर्ब ९० करोड कहाँ–कहाँ खर्च भयो ? (सूचिसहित)",
     "sent_at": "2026-12-21T14:32:49.918938+00:00"
@@ -7925,6 +7920,12 @@
     "link": "https://nepalpress.com/2026/12/28/794643/finance-ministers-response-we-will-change-the-situation-where-nepals-food-becomes-expensive-when-there-is-a-war-in-some-corner-of-the-world/",
     "headline": "अर्थमन्त्रीकाे जवाफ- संसारको कुनै कुनामा युद्ध हुँदा नेपालको भान्सा महङ्गो हुने अवस्था बदल्छौँ",
     "sent_at": "2026-12-28T16:47:02.654073+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234884/",
+    "headline": "बैंकिङ सूचक डेढ वर्षकै उच्च बिन्दुमा, कति माथि पुग्ला ?",
+    "sent_at": "2026-12-28T17:02:15.127214+00:00",
     "dup": true
   }
 ]
