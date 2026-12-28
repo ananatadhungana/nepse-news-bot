@@ -1,37 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/233424",
-    "headline": "‘कानुन संशोधनका काम असारभित्र सम्पन्न’",
-    "sent_at": "2026-12-21T01:02:19.823949+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/12/21/dedicated-benches-begin-hearing-cooperatives-fraud-cases",
-    "headline": "Dedicated benches begin hearing cooperatives fraud cases",
-    "sent_at": "2026-12-21T01:29:24.491131+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233430",
-    "headline": "नीतिगत सुधार गरिदिन उद्योगीको आग्रह",
-    "sent_at": "2026-12-21T01:29:27.491289+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613112/latest-situation-on-main-highway-partially-closed-in-some-places-completely-blocked-in-others",
-    "headline": "मुख्य राजमार्गको पछिल्लो अवस्था : कतै आंशिक बन्द, कतै ठप्प",
-    "sent_at": "2026-12-21T01:29:28.255937+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91717/latest-situation-on-main-highway-partially-closed-in-some-places-completely-blocked-in-others",
-    "headline": "Road Traffic Affected in Bagmati and Gandaki Provinces Due to Disasters and Upgrades",
-    "sent_at": "2026-12-21T01:29:31.256095+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90004",
-    "headline": "Building Better Roads",
-    "sent_at": "2026-12-21T01:29:32.003708+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/513777.html",
     "headline": "संसद्का चार समितिमा आज लगानीदेखि विपद् पुनर्निर्माणसम्म छलफल",
     "sent_at": "2026-12-21T01:29:35.775034+00:00"
@@ -7921,5 +7889,36 @@
     "link": "https://myrepublica.nagariknetwork.com/news/govt-mulling-removing-non-performing-national-pride-projects-from-priority--37-67.html",
     "headline": "Govt mulls removing non-performing National Pride Projects from priority list",
     "sent_at": "2026-12-28T03:02:19.860704+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/oppositions-resolution-motion-likely-to-be-rejected-as-govt-moves-to-wrap-u-93-73.html",
+    "headline": "Govt set to reject Opposition motion, wrap up special parliament session",
+    "sent_at": "2026-12-28T03:32:03.125233+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/614609/narayanis-cable-stay-bridge-75-percent-of-time-wasted-progress-only-4-percent",
+    "headline": "नारायणीको ‘केबल–स्टे’ पुल : ७५ प्रतिशत समय घर्कियो, प्रगति ४ प्रतिशत मात्र",
+    "sent_at": "2026-12-28T03:32:06.976179+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92299/narayanis-cable-stay-bridge-75-percent-of-time-wasted-progress-only-4-percent",
+    "headline": "Narayani River Bridge Construction Progresses Slowly, Facing Delays",
+    "sent_at": "2026-12-28T03:32:09.976367+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261228090837.html",
+    "headline": "अब जग्गा उत्पादनको साधन रहेन, तराईका सहरमा जग्गा कारोबार कट्ठाबाट धुरमा झर्‍यो",
+    "sent_at": "2026-12-28T03:32:10.834982+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/511491",
+    "headline": "मलेसियाको प्राथमिकतामा परेन नेपाली कामदार, दुई देशबीच बढ्दैछ अन्योलता",
+    "sent_at": "2026-12-28T03:32:14.674649+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/234674/",
+    "headline": "चार दिनपछि आज खुल्दै सेयर बजार, पछिल्लो कारोबारमा नेप्से करिब ५ अंकले बढेको थियो",
+    "sent_at": "2026-12-28T03:32:18.527727+00:00"
   }
 ]
