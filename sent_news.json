@@ -1,43 +1,5 @@
 [
   {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133801",
-    "headline": "देशभरका भूमिहीनले यसै महिनाभित्र जग्गाधनी पुर्जा पाउने, यस्तो छ मापदण्ड",
-    "sent_at": "2026-12-21T03:02:23.314757+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233447",
-    "headline": "‘रिब्रान्डिङ’ सरकारको परिकल्पना",
-    "sent_at": "2026-12-21T03:02:27.442831+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/21/high-demand-electricity-winter-ministry-energy-claims/",
-    "headline": "हिउँदमा विद्युतको उच्च माग, ऊर्जा मन्त्रालयको दाबी : अब बत्ती जाँदैन",
-    "sent_at": "2026-12-21T03:02:31.364772+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513808.html",
-    "headline": "ग्यास अभाव हुन नदिने मन्त्रीको घोषणा, उद्योगीले मागे पाइपलाइन र भण्डारण",
-    "sent_at": "2026-12-21T03:02:35.254715+00:00"
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148697",
-    "headline": "ग्यास अभाव निजी क्षेत्रका कारण होइन, सरकारी नीतिगत अस्थिरता पनि जिम्मेवार : अध्यक्ष चन्द",
-    "sent_at": "2026-12-21T03:02:38.254911+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/513803.html",
-    "headline": "आठ महिनामा चार सचिव फेरिँदा ग्यास नीति नै फेरियो: एलपी ग्यास उद्योग संघ",
-    "sent_at": "2026-12-21T03:02:38.254942+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/21/144901/",
-    "headline": "ग्यास अभाव निजी क्षेत्रका कारण होइन, सरकारी नीतिगत अस्थिरता पनि जिम्मेवार : अध्यक्ष चन्द",
-    "sent_at": "2026-12-21T03:02:38.254946+00:00",
-    "dup": true
-  },
-  {
     "link": "https://kathmandupost.com/money/2026/12/21/capital-spending-reaches-just-9-05-percent-of-annual-target-in-five-months",
     "headline": "Capital spending reaches just 9.05 percent of annual target in five months",
     "sent_at": "2026-12-21T03:32:09.198816+00:00"
@@ -7918,5 +7880,41 @@
     "link": "https://www.ratopati.com/story/614632/investment-summits-need-to-be-held-not-only-in-nepal-but-also-in-japan-india-dubai-and-the-us-mp-khadka",
     "headline": "लगानी सम्मेलन नेपालमा मात्र होइन, जापान, भारत, दुबई र अमेरिकामा गर्न आवश्यक : सांसद खड्का",
     "sent_at": "2026-12-28T05:02:28.097307+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/294931-2026-12-28-5-23-50",
+    "headline": "सुनचाँदीकै मूल्यमा गिरावट",
+    "sent_at": "2026-12-28T05:32:07.969805+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/nrb-to-collect-40-billion-from-bfis-today-amount-and-interest-to-be-return-after-three-months-2026-12-28",
+    "headline": "NRB to Collect 40 Billion from BFI's Today; Amount and Interest to be Return After Three Months",
+    "sent_at": "2026-12-28T05:32:11.749746+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/gold-and-silver-prices-falls-check-todays-trading-rate-2026-12-28",
+    "headline": "Gold and Silver Prices Falls; Check Today's Trading Rate",
+    "sent_at": "2026-12-28T05:32:14.749905+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/unnati-sahakarya-laghubitta-and-rsdc-laghubitta-sign-preliminary-merger-agreement-2026-12-28",
+    "headline": "Unnati Sahakarya Laghubitta and RSDC Laghubitta Sign Preliminary Merger Agreement",
+    "sent_at": "2026-12-28T05:32:15.485701+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/reminder-last-trading-day-to-secure-mandakini-hydropower-limiteds-right-share-2026-12-28",
+    "headline": "Reminder! Last Trading Day to Secure Mandakini Hydropower Limited's Right Share",
+    "sent_at": "2026-12-28T05:32:19.196979+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/reminder-last-trading-day-to-secure-dividend-of-four-companies-2026-12-28",
+    "headline": "Reminder! Last Trading Day to Secure Dividend of Four Companies",
+    "sent_at": "2026-12-28T05:32:22.702666+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134052",
+    "headline": "लगानी बोर्डमाथि सांसद विदुषी राणाको प्रश्न",
+    "sent_at": "2026-12-28T05:32:26.237126+00:00"
   }
 ]
