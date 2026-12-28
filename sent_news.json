@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/233658/",
-    "headline": "बैंकिङ प्रणालीमा तरलता साढे २ खर्ब नजिक",
-    "sent_at": "2026-12-21T14:03:27.856866+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/233660/",
-    "headline": "दूधको मूल्य बढ्नु अपराध होइन : प्रल्हाद दाहाल",
-    "sent_at": "2026-12-21T14:32:30.403527+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2081863/despite-fertilizer-shortage-and-initial-drought-rice-production-reaches-record-high",
     "headline": "मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च",
     "sent_at": "2026-12-21T14:32:31.288895+00:00"
@@ -7922,5 +7911,16 @@
     "link": "https://nepalsamaya.com/detail/148892",
     "headline": "निर्माणको नयाँ मापदण्डमा कामदार कटौती : व्यवसायीको आपत्ति, मन्त्रालय भन्छ- प्रविधिको युगअनुसार चल्नुपर्छ",
     "sent_at": "2026-12-28T15:32:18.247538+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/qr-based-transaction-surges-47-percent-to-rs-15574-billion-in-one-year-74-77.html",
+    "headline": "QR-based transactions surge 47.67 percent to Rs 155.74 billion in one year",
+    "sent_at": "2026-12-28T16:02:36.435012+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/28/germany-grants-36-million-euros-nepal/",
+    "headline": "नेपाललाई जर्मनीको ३६ मिलियन युरो अनुदान",
+    "sent_at": "2026-12-28T16:02:39.435205+00:00",
+    "dup": true
   }
 ]
