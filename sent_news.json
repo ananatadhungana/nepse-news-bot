@@ -1,34 +1,5 @@
 [
   {
-    "link": "https://www.ratopati.com/story/613069/governments-priority-to-ensure-payment-of-loan-transactions-federation-submits-draft-bill",
-    "headline": "उधारो कारोबारको भुक्तानी सुनिश्चित गर्न सरकारको प्राथमिकता, महासङ्घले बुझायो विधेयकको मस्यौदा",
-    "sent_at": "2026-12-20T15:32:12.436275+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2081149/nepal-sends-proposal-to-damage-relief-fund-for-rs-3-billion-aid",
-    "headline": "३ अर्ब सहायताका लागि नेपालले हानी नोक्सानी कोषमा पठायो प्रस्ताव",
-    "sent_at": "2026-12-20T15:32:13.409534+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/20/hours-darkness-name-maintenance/",
-    "headline": "विद्युत् प्रणाली मर्मतसम्भारका नाममा घण्टौँ अन्धकार",
-    "sent_at": "2026-12-20T15:32:16.409699+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261220210549.html",
-    "headline": "पुस १२ गतेसम्म उपत्यकाका यी स्थानमा हुँदैछ विद्युत कटौती, यस्तो छ प्राधिकरणको तालिका",
-    "sent_at": "2026-12-20T15:32:16.409728+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/govt-disburses-rs-28530-million-for-warm-relief-to-flood-victims-69-93.html",
-    "headline": "Govt disburses Rs 285.30 million for ‘warm relief’ to flood victims",
-    "sent_at": "2026-12-20T15:32:16.409736+00:00",
-    "dup": true
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/233410",
     "headline": "डडेलधुराको दुनीलामा पहिलोपटक पुग्यो विद्युत्, ४० घरधुरी लाभान्वित",
     "sent_at": "2026-12-20T16:02:16.799130+00:00"
@@ -7924,5 +7895,31 @@
     "link": "https://gorkhapatraonline.com/news/234235",
     "headline": "लगानीको दायरा बढ्यो",
     "sent_at": "2026-12-28T01:32:01.515268+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234242",
+    "headline": "एआई डाटा केन्द्रको सम्भावना",
+    "sent_at": "2026-12-28T02:02:13.266240+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515586.html",
+    "headline": "लगानीको अवस्था र कानुनी सुधारबारे आज संसद्का तीन समितिमा छलफल",
+    "sent_at": "2026-12-28T02:02:17.075954+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515583.html",
+    "headline": "जोगबनी–किमाथाङका सडक बनेपछि उद्योग र अर्थतन्त्र फस्टाउने नागेश कोइरालाको विश्वास",
+    "sent_at": "2026-12-28T02:02:20.988508+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/515580.html",
+    "headline": "गैरआवासीय नेपालीका लागि ऐन संशोधन हुँदै",
+    "sent_at": "2026-12-28T02:02:24.778501+00:00"
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/28/147672/",
+    "headline": "जोगबनी–किमाथाङका सडक बनेपछि उद्योग र अर्थतन्त्र फस्टाउने नागेश कोइरालाको विश्वास",
+    "sent_at": "2026-12-28T02:02:27.778641+00:00",
+    "dup": true
   }
 ]
