@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/kinmel/economy/405360",
-    "headline": "कम्पनी ऐनको मस्यौदामा राखिएका यी प्रावधानबाट झस्कियो निजी क्षेत्र, १३ व्यवस्था हटाउन सुझाव",
-    "sent_at": "2026-12-21T14:32:42.261751+00:00"
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/233525",
     "headline": "बागमती प्रदेशसभाको बजेट अधिवेशन मध्यरातिबाट अन्त्य हुँदै",
     "sent_at": "2026-12-21T14:32:46.111707+00:00"
@@ -7924,6 +7919,12 @@
     "link": "https://baahrakhari.com/detail/511616",
     "headline": "सार्वजनिक ऋण लिँदा उत्पादकत्वमा ध्यान दिइएन : विज्ञ",
     "sent_at": "2026-12-28T16:32:27.736824+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/28/794643/finance-ministers-response-we-will-change-the-situation-where-nepals-food-becomes-expensive-when-there-is-a-war-in-some-corner-of-the-world/",
+    "headline": "अर्थमन्त्रीकाे जवाफ- संसारको कुनै कुनामा युद्ध हुँदा नेपालको भान्सा महङ्गो हुने अवस्था बदल्छौँ",
+    "sent_at": "2026-12-28T16:47:02.654073+00:00",
     "dup": true
   }
 ]
