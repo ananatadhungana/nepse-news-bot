@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://newsofnepal.com/2026/12/20/801111/",
-    "headline": "मधेशमा ढल्यो यादव नेतृत्वको सरकार : मध्यवधिको खतरा कायमै",
-    "sent_at": "2026-12-20T14:02:20.035633+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261220192526.html",
-    "headline": "‘सरकारले निर्धारण गरेको मूल्यमा दूध बेच्न नसकिने भएर थपेका हौं,’ डीडीसीका महाप्रवन्धक पाण्डे",
-    "sent_at": "2026-12-20T14:02:20.035697+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613052/case-filed-against-shankarlal-agrawal-after-exceeding-the-time-limit-risking-trial-as-punishment",
-    "headline": "शंकरलाल अग्रवाललाई हदम्याद नाघेर मुद्दा दायर, पुर्पक्ष नै सजाय बन्ने जोखिम",
-    "sent_at": "2026-12-20T14:02:20.035704+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://ictsamachar.com//story/100008076",
-    "headline": "आईसीटी अवार्डमा अर्थमन्त्री वाग्ले र महावीर पुनको जोड : नवप्रवर्तनलाई उद्यमशीलतासँग जोडौँ",
-    "sent_at": "2026-12-20T14:31:56.382786+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97539",
-    "headline": "निष्क्रिय खातामा अर्बौँ रुपैयाँ, सरकारले कसरी गर्छ खर्च ?",
-    "sent_at": "2026-12-20T14:32:00.314093+00:00"
-  },
-  {
-    "link": "https://rajdhanidaily.com/id/153324/",
-    "headline": "सिटिईभिटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव",
-    "sent_at": "2026-12-20T14:32:03.875736+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/613061/proposal-to-give-the-private-sector-a-decisive-role-in-ctevts-skill-development-system",
     "headline": "सीटीईभीटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव",
     "sent_at": "2026-12-20T14:32:06.875911+00:00",
@@ -7930,5 +7897,35 @@
     "headline": "युरो, सिङ्गापुर डलर, स्विडिस क्रोनर र साउथ कोरियन वनको मूल्य बढ्यो",
     "sent_at": "2026-12-27T23:32:00.520526+00:00",
     "dup": true
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134040",
+    "headline": "सपोर्ट जोनमै अडियो नेप्से: भोल्युम बढे पनि २,६०० को अवरोध पार गर्न बाँकी",
+    "sent_at": "2026-12-28T00:31:58.730545+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134033",
+    "headline": "२० वाणिज्य बैंकमध्ये १६ ले दिए लाभांश, तीन बैंकले नदिने, बाँकी दुईले पनि दिन नसक्ने",
+    "sent_at": "2026-12-28T00:32:02.226118+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261228061546.html",
+    "headline": "करदाताको अभिमतलाई कर सुधारको आधार बनाउने कि राजस्व संकलनमै सीमित रहने?",
+    "sent_at": "2026-12-28T00:32:05.719510+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92292/call-for-applications-for-the-position-of-executive-vice-president-of-lumbini-province-cooperative-development-board",
+    "headline": "Lumbini Province Government Initiates Recruitment for Cooperative Development Board Executive Vice Chairman",
+    "sent_at": "2026-12-28T00:32:09.420272+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/614590/budget-of-over-rs-60-million-demanded-to-repair-disaster-damaged-myagdi-projects",
+    "headline": "विपद्ले क्षतिग्रस्त म्याग्दीका योजना मर्मत गर्न छ करोडभन्दा बढी बजेट माग",
+    "sent_at": "2026-12-28T00:32:13.102007+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/614589/bean-production-worth-rs-6-million-in-rara-gaun-jumla",
+    "headline": "जुम्लाको रारागाउँमा ६० लाख रुपैयाँको सिमी उत्पादन",
+    "sent_at": "2026-12-28T00:32:16.785950+00:00"
   }
 ]
