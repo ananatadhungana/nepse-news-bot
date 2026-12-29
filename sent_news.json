@@ -1,11 +1,5 @@
 [
   {
-    "link": "https://myrepublica.nagariknetwork.com/news/nepal-records-highest-ever-paddy-production-madhesh-accounts-for-a-quarter--30-58.html",
-    "headline": "Nepal records highest-ever paddy production, Madhesh accounts for a quarter of total output",
-    "sent_at": "2026-12-22T13:47:32.269222+00:00",
-    "dup": true
-  },
-  {
     "link": "https://peoplesreview.com.np/2026/12/22/railway-department-to-be-abolished/",
     "headline": "Railway department to be abolished",
     "sent_at": "2026-12-22T13:47:32.269251+00:00",
@@ -7922,6 +7916,12 @@
     "link": "https://bizpati.com/2026/12/235100/",
     "headline": "अब एउटै ऋणीले बढीमा दुई लघुवित्तबाट मात्रै कर्जा लिन पाउने, बैंकबाट ऋण लिएकाले नपाउने",
     "sent_at": "2026-12-29T17:02:46.721276+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.setopati.com/politics/405924",
+    "headline": "मासिक आम्दानी ५ हजार बताउने इनमको खातामा कसरी आयो ६ करोड ८१ लाख?",
+    "sent_at": "2026-12-29T18:02:20.799911+00:00",
     "dup": true
   }
 ]
