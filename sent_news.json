@@ -1,52 +1,5 @@
 [
   {
-    "link": "https://nepalsamaya.com/detail/148741",
-    "headline": "प्रशासनको निर्देशन अटेर गर्दै रौतहटका आठ इँट्टा उद्योगले पुसमै थाले उत्पादन",
-    "sent_at": "2026-12-22T06:32:47.404189+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613391/sugarcane-farmers-begin-relay-hunger-strike",
-    "headline": "उखु किसानले थाले रिले अनसन",
-    "sent_at": "2026-12-22T06:32:50.404359+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90062",
-    "headline": "Finance Minister urges practical approach to amend financial laws",
-    "sent_at": "2026-12-22T06:32:51.490398+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/514182.html",
-    "headline": "ठेक्का तोड्ने मन्त्रीको लम्सालको चेतावनीपछि नारायणीमा बन्दै गरेको सिग्नेचर पुलको काम तीव्र",
-    "sent_at": "2026-12-22T06:32:55.197852+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2082109/siraha-farmers-on-relay-hunger-strike-to-increase-sugarcane-prices",
-    "headline": "उखुको मूल्य बढाउन सिरहाका किसानको रिले अनसनमा",
-    "sent_at": "2026-12-22T06:32:58.197999+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90056",
-    "headline": "Agriculture producer price growth hits 14-year low",
-    "sent_at": "2026-12-22T06:32:59.132604+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/kumari-capital-limited-promoted-kumari-equity-fund-2-to-issue-10-crore-units-mutual-fund-scheme-to-general-public-from-poush-21-2026-12-22",
-    "headline": "Kumari Capital Limited Promoted \"Kumari Equity Fund 2\" to Issue 10 Crore Units Mutual Fund Scheme to General Public From Poush 21",
-    "sent_at": "2026-12-22T07:02:39.699336+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133875",
-    "headline": "विद्युतीय गाडीको आयात तीन गुणाले बढ्दा पेट्रोलको सामान्य वृद्धि, डिजेलको घट्यो, हाइब्रिड गाडीको आयात ४७०% बढ्यो",
-    "sent_at": "2026-12-22T07:02:43.590279+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133872",
-    "headline": "पाँच महिनामा १० लाख स्मार्टफोन आयात, संख्या घट्दा पनि मूल्य ३२ प्रतिशत बढ्यो",
-    "sent_at": "2026-12-22T07:02:47.507583+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133870",
     "headline": "पाँच महिनामै १० खर्ब नाघ्यो आयात, व्यापार घाटा पौने ९ खर्ब पुग्दा निर्यातमा पनि ४० प्रतिशतको छलाङ",
     "sent_at": "2026-12-22T07:02:51.235559+00:00"
@@ -7922,5 +7875,53 @@
     "link": "https://clickmandu.com/2026/12/516178.html",
     "headline": "संसदीय समितिमा सांसदहरूको चासो: स्थिर सरकार र विज्ञ अर्थमन्त्री हुँदा पनि किन सुध्रिएन पुँजीबजार ?",
     "sent_at": "2026-12-29T08:02:37.641856+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/295037-2026-12-29-8-29-58",
+    "headline": "बिजुलीका पोलमा झुण्डिएका अव्यवस्थित तार हटाउन किन खोजिँदै छ?",
+    "sent_at": "2026-12-29T08:32:15.027169+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516206.html",
+    "headline": "डलरको उच्च माग र भूराजनीतिक तनावले भारतीय रुपैयाँ एक महिनायताकै कमजोर",
+    "sent_at": "2026-12-29T08:32:18.785099+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516197.html",
+    "headline": "५ करोड घुस प्रकरणमा शिक्षामन्त्रीको काउन्टर, छानबिनका लागि तयार !",
+    "sent_at": "2026-12-29T08:32:22.558282+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/235001/",
+    "headline": "संसद् अधिवेशन अन्त्य गर्न सिफारिस, यस्ता छन् मन्त्रिपरिषद्का चार निर्णय",
+    "sent_at": "2026-12-29T08:32:26.334407+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/politics/405919",
+    "headline": "५ करोड घुस मागेको आरोपबारे शिक्षा मन्त्री सस्मित पोखरेलले भने- प्रहरीले छानबिन सुरू गरिसक्यो",
+    "sent_at": "2026-12-29T08:32:29.334535+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://techpana.com/education-minister-nanda-bahadur-singh-bribery-case/",
+    "headline": "५ करोड घुस प्रकरण: नन्दबहादुर सिंहले बारम्बार बोली फेरेको शिक्षामन्त्री पोखरेलको आरोप",
+    "sent_at": "2026-12-29T08:32:29.334564+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/153753/",
+    "headline": "पाँच करोड घुस प्रकरणमा शिक्षामन्त्रीको स्पष्टीकरण, ‘छनोट प्रक्रियामा मेरो संलग्नता छैन’",
+    "sent_at": "2026-12-29T08:32:29.334570+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/270488",
+    "headline": "थ्राइभ ब्रोकरेज हाउसका सदस्यलाई आरोगिन हेल्थ केयरमा २० प्रतिशतसम्म छुट, एमओयूमा हस्ताक्षर",
+    "sent_at": "2026-12-29T08:32:30.033698+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/subsidy-organic-and-bio-fertilisers.html",
+    "headline": "Government to provide 50 percent subsidy on organic and bio-fertilisers",
+    "sent_at": "2026-12-29T08:32:33.719416+00:00"
   }
 ]
