@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/233616",
-    "headline": "उद्योगमन्त्री र साउदी अरबका राजदूतबिच शिष्टाचार भेट",
-    "sent_at": "2026-12-22T10:03:55.691331+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://techpana.com/mandatory-ebilling-telecom-internet-providers/",
-    "headline": "टेलिकम र इन्टरनेट सेवाप्रदायकको बिलिङ सिधै राजस्व प्रणालीमा जोड्न सिफारिस, ई-बिलिङ अनिवार्य गरिँदै",
-    "sent_at": "2026-12-22T10:03:56.532358+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100008094",
-    "headline": "मोबाइल र इन्टरनेटको बिलिङ प्रणालीमा परिवर्तनको तयारी, अब ई-बिल अनिवार्य हुने",
-    "sent_at": "2026-12-22T10:32:13.810383+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/no-decision-yet-on-ai-data-centre-locations-in-himalayan-districts-says-government-2026-12-22",
-    "headline": "No Decision Yet on AI Data Centre Locations in Himalayan Districts, Says Government",
-    "sent_at": "2026-12-22T10:32:16.810538+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/314119",
-    "headline": "‘चीनसँग जोडिएका हिमताल विस्फोट र पहिरोको जोखिम बढ्दै’",
-    "sent_at": "2026-12-22T10:32:17.781286+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/314118",
-    "headline": "नेपालका विपद् सीमापारसम्म फैलिने जोखिम, हिमताल विस्फोटदेखि पहिरोसम्मको चुनौती",
-    "sent_at": "2026-12-22T10:32:20.781472+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalpress.com/2026/12/22/792460/telecoms-billing-system-costs-63-million-annual-revenue-leakage-of-2-5-billion-suspected/",
     "headline": "टेलिकमकाे बिलिङ प्रणालीमा ६ करोड ३० लाख डलर खर्च, वार्षिक २ अर्ब ५० करोड राजस्व चुहावटको आशंका",
     "sent_at": "2026-12-22T10:32:21.526245+00:00"
@@ -7919,5 +7886,35 @@
     "link": "http://english.ratopati.com/story/92402/if-contracts-were-awarded-under-the-old-system-the-economy-would-have-been-in-further-crisis-infrastructure-minister-lamsal",
     "headline": "Infrastructure Minister Explains Legal Amendments for Economic Growth",
     "sent_at": "2026-12-29T12:03:13.617426+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/295054-2026-12-29-12-9-43",
+    "headline": "पूर्व–पश्चिम र वीरगन्ज–निजगढ रेलमार्ग बनाउन निजी क्षेत्रको पौने ३ खर्ब लगानी प्रस्ताव",
+    "sent_at": "2026-12-29T12:32:02.502844+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/money/2026/12/29/urea-shortage-threatens-wheat-production-in-kanchanpur",
+    "headline": "Urea shortage threatens wheat production in Kanchanpur",
+    "sent_at": "2026-12-29T12:32:06.358855+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270515",
+    "headline": "लघुवित्तको ६० प्रतिशत कर्जा विपन्न वर्गमा अनिवार्य, आय सीमा ५ लाख तोकियो",
+    "sent_at": "2026-12-29T12:32:10.212435+00:00"
+  },
+  {
+    "link": "https://english.onlinekhabar.com/govt-targets-4-trillion-construction-contracts.html",
+    "headline": "Govt targets Rs 4 trillion in construction contracts over next three years, says minister",
+    "sent_at": "2026-12-29T12:32:13.988191+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615010/industry-minister-innocent-in-market-monitoring-rice-importers-requested-not-to-take-profits-blames-hormuz-war-for-price-hike",
+    "headline": "बजार अनुगमनमा निरीह उद्योगमन्त्री : चामल आयातकर्तालाई ‘नाफा नखान अनुरोध’, महँगीको दोष हर्मुज युद्धलाई",
+    "sent_at": "2026-12-29T12:32:17.855152+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/29/97706",
+    "headline": "एडीबीएल स्मार्ट प्लस एपबाटै मोबाइल टपअप र डाटा प्याक खरिद गर्न सकिने",
+    "sent_at": "2026-12-29T12:32:21.744856+00:00"
   }
 ]
