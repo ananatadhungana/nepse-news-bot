@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/12/21/792463/where-was-the-1-9-billion-rupees-released-for-flood-victims-spent-with-list/",
-    "headline": "बाढीपीडितका लागि निकासा भएको १ अर्ब ९० करोड कहाँ–कहाँ खर्च भयो ? (सूचिसहित)",
-    "sent_at": "2026-12-21T14:32:49.918938+00:00"
-  },
-  {
     "link": "https://kathmandupost.com/money/2026/12/21/nepal-s-paddy-harvest-set-to-hit-record-6-07-million-tonnes",
     "headline": "Nepal’s paddy harvest set to hit record 6.07 million tonnes",
     "sent_at": "2026-12-21T15:02:23.333761+00:00",
@@ -7926,6 +7921,12 @@
     "link": "https://bizpati.com/2026/12/234884/",
     "headline": "बैंकिङ सूचक डेढ वर्षकै उच्च बिन्दुमा, कति माथि पुग्ला ?",
     "sent_at": "2026-12-28T17:02:15.127214+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90361",
+    "headline": "‘Utilise low-cost loans for development’",
+    "sent_at": "2026-12-29T00:31:50.452176+00:00",
     "dup": true
   }
 ]
