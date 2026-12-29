@@ -1,53 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/182060/",
-    "headline": "राजस्व अनुसन्धान विभाग खारेज गर्ने विधेयकको प्रतिवेदन अर्थ समितिबाट पारित",
-    "sent_at": "2026-12-22T09:32:45.014034+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261222150147.html",
-    "headline": "सार्वजनिक सवारी देशभर २ लाख ११ हजार, तीन पांग्रेको हिस्सा सबैभन्दा धेरै २४ प्रतिशत",
-    "sent_at": "2026-12-22T09:32:46.012530+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/12/22/police-file-report-on-rs246-million-irregularities-at-ddc",
-    "headline": "Police file report on Rs246 million irregularities at DDC",
-    "sent_at": "2026-12-22T10:03:36.527696+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://newbusinessage.com/story/51085/",
-    "headline": "NEPSE edges 0.29% higher",
-    "sent_at": "2026-12-22T10:03:36.527715+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/icra-nepal-reaffirms-rapti-hydros-b-rating-withdraws-aviyan-laghubittas-rating-2026-12-22",
-    "headline": "ICRA Nepal Reaffirms Rapti Hydro’s B+ Rating, Withdraws Aviyan Laghubitta’s Rating",
-    "sent_at": "2026-12-22T10:03:37.385231+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133891",
-    "headline": "ढुवानी अनुगमनमा कडाइ, कर छली गर्नेलाई २५ हजारसम्म जरिवाना प्रस्ताव",
-    "sent_at": "2026-12-22T10:03:41.177276+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/22/one-rupee-earned-exports-6-rupees-32/",
-    "headline": "निर्यातबाट एक रुपैयाँ आम्दानी, आयातमा ६ रुपैयाँ ३२ पैसा खर्च",
-    "sent_at": "2026-12-22T10:03:44.996133+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/314114",
-    "headline": "उद्योगमन्त्री र साउदी अरबका राजदूतबीच शिष्टाचार भेट",
-    "sent_at": "2026-12-22T10:03:48.850567+00:00"
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/22/145553/",
-    "headline": "सेवा अवरुद्ध गरेपछि एनसेलमाथि प्राधिकरणको कारबाही",
-    "sent_at": "2026-12-22T10:03:52.691180+00:00"
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/233616",
     "headline": "उद्योगमन्त्री र साउदी अरबका राजदूतबिच शिष्टाचार भेट",
     "sent_at": "2026-12-22T10:03:55.691331+00:00",
@@ -7919,5 +7871,53 @@
     "link": "https://clickmandu.com/2026/12/515520.html",
     "headline": "न्यू इयर मनाउन बालेनले ५ हजार दिँदै भन्ने ‘फिसिङ लिंक’ भाइरल, बैंक खाता नै रित्तिने जोखिम",
     "sent_at": "2026-12-29T11:32:44.227317+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134122",
+    "headline": "गोर्खा पेन्सन विवादमा नयाँ मोड: न्यायको आशासँगै नेपालको विदेशी मुद्रा र ग्रामीण अर्थतन्त्रमा पार्न सक्ने प्रभाव",
+    "sent_at": "2026-12-29T12:02:55.337347+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261229174259.html",
+    "headline": "लघुवित्तका ग्राहकलाई राहत, पारिवारिक जमानीमा ३ लाख रुपैयाँसम्म कर्जा लिन पाउने",
+    "sent_at": "2026-12-29T12:02:58.337506+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthakhabar.com/2026/12/29/148215/",
+    "headline": "नौ महिनामा ऊर्जा, जलस्रोत तथा सिँचाइ क्षेत्रमा उल्लेखनीय प्रगति, विद्युत् निर्यातदेखि सिँचाइ विस्तारसम्म उपलब्धि",
+    "sent_at": "2026-12-29T12:02:58.830803+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2026/12/29/97703",
+    "headline": "विभागकाे कारवाहीमा परेकाे पाथिभरा प्लाई ट्रेडिङलाई ५ हजार जरिवाना, अन्य कम्पनीलाई सुधारकाे निर्देशन",
+    "sent_at": "2026-12-29T12:03:02.515909+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516306.html",
+    "headline": "कमिसनको ‘सिस्टम’ तोड्न र भ्रष्टाचार रोक्न कर्मचारीको मोबाइल जफत गरियो: मन्त्री लम्साल",
+    "sent_at": "2026-12-29T12:03:06.216692+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/235079/",
+    "headline": "न्यून कबोलमा ठेक्का दिँदा निर्माण व्यवसायीदेखि बैंकसम्म प्रभावित भए: मन्त्री लम्साल",
+    "sent_at": "2026-12-29T12:03:09.884216+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/banking/405939",
+    "headline": "हिजो सबै बैंकका सेयर बढे, आज सबै घटे– बजारमा अरू के के भयो?",
+    "sent_at": "2026-12-29T12:03:12.884371+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/nepse-nosedives-1998-points-as-daily-turnover-slides-to-rs-467-billion-84-11.html",
+    "headline": "NEPSE nosedives 19.98 points as daily turnover slides to Rs 4.67 billion",
+    "sent_at": "2026-12-29T12:03:12.884824+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92402/if-contracts-were-awarded-under-the-old-system-the-economy-would-have-been-in-further-crisis-infrastructure-minister-lamsal",
+    "headline": "Infrastructure Minister Explains Legal Amendments for Economic Growth",
+    "sent_at": "2026-12-29T12:03:13.617426+00:00"
   }
 ]
