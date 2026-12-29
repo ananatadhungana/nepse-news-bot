@@ -1,38 +1,5 @@
 [
   {
-    "link": "https://www.bbc.com/nepali/articles/c9n77lrznj4eo?at_medium=RSS&at_campaign=rss",
-    "headline": "चिनियाँ सामान नेपालमा किन 'महँगिँदै', चीनले भन्सारमा लिएको शुल्क कस्तो?",
-    "sent_at": "2026-12-21T15:02:46.574130+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2081886/doubts-in-gold-and-silver-trade-no-quality-assurance",
-    "headline": "सुनचाँदी कारोबारमा शङ्कैशङ्का, छैन गुणस्तर सुनिश्चितता",
-    "sent_at": "2026-12-21T15:32:04.977990+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/daily-turnover-records-mere-rs-314-billion-as-nepse-falls-to-3-month-low-29-24.html",
-    "headline": "Daily turnover records mere Rs 3.14 billion as NEPSE falls to 3-month low",
-    "sent_at": "2026-12-21T15:32:07.978142+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/farmers-welcome-increase-in-milk-prices-50-18.html",
-    "headline": "Farmers welcome increase in milk prices",
-    "sent_at": "2026-12-21T15:32:07.978178+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/21/792368/citizens-home-loan-facility-loan-of-up-to-rs-50-million-at-low-interest-rate-repayable-over-25-years/",
-    "headline": "‘सिटिजन्स होम लोन’ सुविधा : सस्तो ब्याजदरमै ५ करोडसम्म कर्जा, २५ वर्षसम्म तिर्नमिल्ने व्यवस्था",
-    "sent_at": "2026-12-21T15:32:08.589256+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html",
-    "headline": "Public procurement hurdles threaten Kathmandu’s capital spending, says Deputy Mayor Dangol",
-    "sent_at": "2026-12-21T15:32:11.589439+00:00",
-    "dup": true
-  },
-  {
     "link": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html",
     "headline": "NEPSE falls to lowest level since September 11",
     "sent_at": "2026-12-21T15:32:11.589469+00:00",
@@ -7922,5 +7889,37 @@
     "link": "https://gorkhapatraonline.com/news/234335",
     "headline": "नीतिगत सुधारमार्फत औद्योगिक विकासमा जोड",
     "sent_at": "2026-12-29T01:32:18.376846+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134082",
+    "headline": "चार कम्पनीको शेयरमूल्य समायोजन",
+    "sent_at": "2026-12-29T01:54:09.921714+00:00"
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97648",
+    "headline": "अमेरिकी डलर बलियो बन्दा सुनको मूल्यमा एक प्रतिशतभन्दा बढी गिरावट",
+    "sent_at": "2026-12-29T01:54:12.921865+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://khabarhub.com/2026/29/1062888/",
+    "headline": "तल्लो सेती जलविद्युतकाे अन्वेषण सुरुङ निर्माण पुनः सुरु गरिँदै",
+    "sent_at": "2026-12-29T01:54:13.685745+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516028.html",
+    "headline": "११ महिनामा १० मेगावाट बिजुली थप्ने तयारी, सर्लाहीमा मिथिला सोलारको लगानी",
+    "sent_at": "2026-12-29T01:54:17.254540+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516020.html",
+    "headline": "१२६ मेगावाटको तल्लो सेती अघि बढ्दै, रोकिएको सुरुङ खन्ने काम फेरि सुरु हुने",
+    "sent_at": "2026-12-29T01:54:20.254692+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92341/this-is-the-foreign-currency-exchange-rate-for-today",
+    "headline": "Nepal Rastra Bank Sets Foreign Exchange Rates for Tuesday",
+    "sent_at": "2026-12-29T01:54:21.019251+00:00"
   }
 ]
