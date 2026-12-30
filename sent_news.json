@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/12/23/793029/parliament-ministers-introduce-ordinance-in-a-hurry/",
-    "headline": "संसद : मन्त्रीहरूले धमाधम पेश गरे अध्यादेश",
-    "sent_at": "2026-12-23T09:32:28.073028+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613723/import-of-tomatoes-worth-over-rs-550-million-in-five-months",
-    "headline": "पाँच महिनामा साढे ५५ करोड रुपैयाँभन्दा बढीको गोलभेँडा आयात",
-    "sent_at": "2026-12-23T09:32:31.898325+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/511028",
-    "headline": "होटल हिमालयका व्यवस्थापक तुलाधरविरुद्ध पक्राउ पुर्जी जारी",
-    "sent_at": "2026-12-23T09:32:35.725233+00:00"
-  },
-  {
     "link": "http://ictsamachar.com//story/100008107",
     "headline": "सेयर किन्न पैसा नपुगे नासा एक्सबाटै लिन सकिनेछ एक लाख रुपैयाँसम्मको सुविधा",
     "sent_at": "2026-12-23T10:02:31.480824+00:00"
@@ -7931,5 +7916,21 @@
     "link": "https://www.onlinekhabar.com/2026/12/2087738/nepali-workers-heading-to-gulf-face-problems-after-air-fares-double-employers-bring-them-from-india",
     "headline": "हवाई टिकट दोब्बर भएपछि खाडी जाने नेपाली श्रमिक समस्यामा, भारतबाट लाँदै रोजगारदाता",
     "sent_at": "2026-12-30T14:32:35.017128+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster",
+    "headline": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
+    "sent_at": "2026-12-30T15:32:04.924166+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90442",
+    "headline": "Indigenous festivals, culture, and traditions should be taught through local curricula",
+    "sent_at": "2026-12-30T15:32:08.811712+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90441",
+    "headline": "Korala road comes into operation after 24 hours",
+    "sent_at": "2026-12-30T15:32:11.811884+00:00",
+    "dup": true
   }
 ]
