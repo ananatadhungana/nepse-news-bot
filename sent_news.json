@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://newsofnepal.com/2026/12/22/801506/",
-    "headline": "श्रीगणेश सहकारीको २६औँ साधारणसभा सम्पन्न, संरक्षित पुँजी फिर्ता गर्ने निर्णय",
-    "sent_at": "2026-12-22T15:02:43.333965+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/daily-turnover-inches-up-to-rs-353-billion-as-nepse-edges-up-752-points-98-80.html",
-    "headline": "Daily turnover inches up  to Rs 3.53 billion as NEPSE edges up 7.52 points",
-    "sent_at": "2026-12-22T15:02:46.334134+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91833/supreme-court-rules-that-tenant-rights-cannot-be-established-on-guthi-land-without-the-corporations-approval",
-    "headline": "Supreme Court Rules Guti Trust Land Cannot Be Registered Without Prior Consent",
-    "sent_at": "2026-12-22T15:02:47.058030+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/politics/294541-2026-12-22-15-28-49",
-    "headline": "इन्टर्न चिकित्सकको निर्वाहभत्ता विवाद: सबै पक्षलाई छलफलमा बोलाइयो, प्रत्यक्ष प्रसारण हुने",
-    "sent_at": "2026-12-22T15:32:03.556757+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261222211033.html",
-    "headline": "सुनिलको निर्देशनमा टेकु पुल सञ्चालनमा ल्याइँदै, आर्बिटेसनमा गएको कम्पनीलाई मनाउने प्रयास",
-    "sent_at": "2026-12-22T15:32:07.279151+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613550/private-medical-college-objects-to-statement-on-nurses-salaries-challenges-to-make-evidence-public",
-    "headline": "नर्सको तलबसम्बन्धी अभिव्यक्तिप्रति निजी मेडिकल कलेजको आपत्ति, प्रमाण सार्वजनिक गर्न चुनौती",
-    "sent_at": "2026-12-22T15:32:14.213414+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/613549/demand-for-permission-to-operate-night-businesses",
     "headline": "रात्रिकालीन व्यवसाय सञ्चालनको अनुमति दिन माग",
     "sent_at": "2026-12-22T15:32:17.926690+00:00"
@@ -7923,5 +7892,38 @@
     "link": "https://baahrakhari.com/detail/511752",
     "headline": "जलविद्युत् गृह",
     "sent_at": "2026-12-30T02:32:14.304589+00:00"
+  },
+  {
+    "link": "https://bizpati.com/2026/12/235117/",
+    "headline": "पाँच लाखभन्दा कम वार्षिक आम्दानी भएका परिवारमा ६० प्रतिशत लघुवित्त कर्जा पुर्‍याउनुपर्ने",
+    "sent_at": "2026-12-30T03:02:22.499938+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizmandu.com/content/20261230083519.html",
+    "headline": "संखुवा खोला जलविद्युतको इलेक्ट्रोमेकानिकल कामका लागि ‘फ्लोभल इनर्जी’सँग सम्झौता",
+    "sent_at": "2026-12-30T03:02:23.373911+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314621",
+    "headline": "१८ निर्माण व्यवसायी र सप्लायर्स कालोसूचीमा",
+    "sent_at": "2026-12-30T03:02:27.270219+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/30/18-construction-contractors-suppliers-blacklisted/",
+    "headline": "१८ निर्माण व्यवसायी/आपूर्तिकर्तालाई कालोसूचीमा",
+    "sent_at": "2026-12-30T03:02:30.270364+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/supreme-courts-precedent-in-the-cheque-bounce-case-now-the-victim-will-receive-interest-along-with-the-money-and-just-because-of-a-jail-sentence-they-cannot-escape-the-fine.html",
+    "headline": "चेक बाउन्स मुद्दामा सर्वोच्चको नजिर: पीडितले सावाँसँगै ब्याज पनि पाउने, जेल बस्दैमा जरिवानाबाट उन्मुक्ति नपाउने !",
+    "sent_at": "2026-12-30T03:02:31.130697+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516087.html",
+    "headline": "लागत कटौतीको मारः ९८% सम्म मजदुर कटौती, नयाँ नर्म्सले निर्माण क्षेत्र र व्यवसायी डुब्ने जोखिम",
+    "sent_at": "2026-12-30T03:02:34.130851+00:00",
+    "dup": true
   }
 ]
