@@ -1,41 +1,5 @@
 [
   {
-    "link": "https://arthasarokar.com/2026/12/breaking-dda-report-of-muktinath-and-sindhu-final-swap-ratio-reduced-by-10-rupees-recommended-10060.html",
-    "headline": "BREAKING: मुक्तिनाथ र सिन्धुको डीडीए रिपोर्ट फाइनल, १० रुपैयाँ घटाएर स्वाप रेसियो १००:६० सिफारिस !",
-    "sent_at": "2026-12-23T04:02:33.485947+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/294561-2026-12-23-4-15-49",
-    "headline": "विमानस्थल भन्सारबाट एजेण्ट र यूनियनका कार्यालय हटाउन ३ दिनको अल्टिमेटम",
-    "sent_at": "2026-12-23T04:32:01.456373+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133908",
-    "headline": "सिटिजन लाइफ इन्स्योरेन्सले कति दिँदैछ लाभांश?",
-    "sent_at": "2026-12-23T04:32:05.324842+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97585",
-    "headline": "कृषि विकास बैंकले नगद लाभांश दिने",
-    "sent_at": "2026-12-23T04:32:09.228061+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/224495/",
-    "headline": "ऊर्जा मन्त्री श्रेष्ठद्वारा दोधारा चाँदनी सुक्खा बन्दरगाहको निरीक्षण",
-    "sent_at": "2026-12-23T04:32:12.917243+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/23/792874/three-day-ultimatum-to-remove-agents-and-union-offices-at-airport-customs/",
-    "headline": "विमानस्थल भन्सारमा एजेण्ट र यूनियनका कार्यालय हटाउन तीन दिने अल्टिमेटम",
-    "sent_at": "2026-12-23T04:32:15.917403+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233697",
-    "headline": "खोटाङका तीन नाकामा बेलिब्रिज",
-    "sent_at": "2026-12-23T04:32:16.987292+00:00"
-  },
-  {
     "link": "https://bankingsamachar.com/news/182106/",
     "headline": "अर्थमन्त्रीको निरीक्षणपछि विमानस्थल भन्सारमा अनावश्यक स्थान ओगटेका एजेण्ट र यूनियनका कार्यालय हटाउन तीन दिने अल्टिमेटम",
     "sent_at": "2026-12-23T04:32:19.987442+00:00",
@@ -7922,5 +7886,41 @@
     "link": "https://khabarhub.com/2026/30/1063319/",
     "headline": "रामेछापको बाम्तीभण्डारमा ‘अनन्त एग्रो एन्ड बायो फार्म’ सञ्चालनमा",
     "sent_at": "2026-12-30T08:02:58.935363+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261230140612.html",
+    "headline": "हिउँदको पिक आवरमा बिजुली अभाव हुने चिन्ता, प्राधिकरणको टेण्डरमा परेन आवेदन",
+    "sent_at": "2026-12-30T08:32:37.350698+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615164/source-agreement-of-rs-118-billion-for-reconstruction-of-damaged-roads-and-bridges",
+    "headline": "क्षतिग्रस्त सडक र पुल पुनर्निर्माणका लागि १ खर्ब १८ अर्बको स्रोत सहमति",
+    "sent_at": "2026-12-30T08:32:41.316287+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615161/customs-data-revealed-this-fact-at-a-time-when-the-minister-claimed-to-have-stopped-eating-rice-to-reduce-imports",
+    "headline": "मन्त्रीले आयात घटाउन चामल खान छाडेको दाबी गरेकै समयमा भन्सारको तथ्याङ्कले देखायो यस्तो तथ्य",
+    "sent_at": "2026-12-30T08:32:45.078829+00:00"
+  },
+  {
+    "link": "https://myrepublica.nagariknetwork.com/news/eastern-border-exports-cardamom-tea-and-broom-grass-worth-rs-745-billion-28-81.html",
+    "headline": "Eastern border exports cardamom, tea and broom grass worth Rs 7.45 billion",
+    "sent_at": "2026-12-30T08:32:48.079019+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/30/795210/complaint-filed-against-syakar-company-and-dr-roop-jyoti-with-nepal-rastra-bank-accused-of-misusing-loans-and-charging-illegal-interest/",
+    "headline": "स्याकार कम्पनी र डा. रूप ज्योतिविरुद्ध राष्ट्र बैंकमा उजुरी : कर्जा दुरुपयोग गरी गैरकानूनी ब्याज असुलेको आरोप",
+    "sent_at": "2026-12-30T08:32:50.017022+00:00"
+  },
+  {
+    "link": "https://onlinetvnepal.com/2026/12/225561/",
+    "headline": "सहकारी पीडितको बचत फिर्तामा सरकार उदासीन : सांसद श्रेष्ठ",
+    "sent_at": "2026-12-30T08:32:53.773396+00:00"
+  },
+  {
+    "link": "https://techpana.com/mayor-complains-abandoned-charging-stations/",
+    "headline": "अलपत्र चार्जिङ स्टेसनबारे मेयरको गुनासो- ‘ऊर्जा सचिवले मेरो नम्बर नै ब्लक गरे, एक पैसाको काम नभई ६८ हजार बिजुलीको बिल’",
+    "sent_at": "2026-12-30T08:32:57.553810+00:00"
   }
 ]
