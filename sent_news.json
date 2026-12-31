@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2083749/development-projects-worth-over-rs-33-billion-are-underway-in-pokhara-mayor-acharya",
-    "headline": "पोखरामा ३३ अर्ब बढी लागतका विकास आयोजना सञ्चालनमा छन् : मेयर आचार्य",
-    "sent_at": "2026-12-24T09:32:38.035692+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/224832/",
-    "headline": "बाढीले ९६० मेगावाटका जलविद्युत आयोजना प्रभावित, २६० मेगावाट मात्रै सञ्चालनमा",
-    "sent_at": "2026-12-24T09:32:41.595707+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/613951/chemical-fertilizer-stock-80621-metric-tons",
     "headline": "रासायनिक मल ८० हजार ६२१ मेट्रिकटन मौज्दात",
     "sent_at": "2026-12-24T09:32:44.595873+00:00",
@@ -7919,5 +7909,16 @@
     "link": "https://nepalpress.com/2026/12/31/795686/madhav-nepal-submits-bank-guarantee-worth-rs-10-million/",
     "headline": "माधव नेपालले बुझाए १ करोड रुपैयाँकाे बैंक ग्यारेन्टी, एभरेष्ट बैंक बस्यो जमानत",
     "sent_at": "2026-12-31T16:32:18.093509+00:00"
+  },
+  {
+    "link": "https://myrepublica.com/news/lawmakers-question-energy-ministry-over-zero-score-in-performance-evaluatio-36-93.html",
+    "headline": "Lawmakers question Energy Ministry over zero score in performance evaluation",
+    "sent_at": "2026-12-31T17:02:25.463009+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/235392/",
+    "headline": "१० बजे १० आर्थिक समाचार : पुनर्निर्माणका लागि लगानी सम्मेलन, पर्यटक आगमनमा नयाँ कीर्तिमान",
+    "sent_at": "2026-12-31T17:02:26.273222+00:00"
   }
 ]
