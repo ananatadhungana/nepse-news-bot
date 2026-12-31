@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://www.thahakhabar.com/detail/314222",
-    "headline": "आज धान्य पूर्णिमा, उँधौली र योमरीयोमरी पुन्ही मनाइँदै",
-    "sent_at": "2026-12-24T01:02:12.953941+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613849/goods-from-shivshikhar-cooperatives-branches-and-marts-in-pyuthan-and-chitwan-are-being-auctioned-off",
-    "headline": "शिवशिखर सहकारीका प्युठान र चितवनस्थित शाखा तथा मार्टका सामान लिलाम हुँदै",
-    "sent_at": "2026-12-24T01:31:59.527324+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91971/goods-from-shivshikhar-cooperatives-branches-and-marts-in-pyuthan-and-chitwan-are-being-auctioned-off",
-    "headline": "Problematic Cooperative Office to Auction Assets of Shivshikhar Cooperative",
-    "sent_at": "2026-12-24T01:32:02.527511+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods",
-    "headline": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
-    "sent_at": "2026-12-24T02:02:11.372328+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/national/2026/12/24/railway-board-to-take-over-functions-of-dissolved-department",
-    "headline": "Railway Board to take over functions of dissolved department",
-    "sent_at": "2026-12-24T02:02:15.083536+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69892",
-    "headline": "The Risks Our Projects Create",
-    "sent_at": "2026-12-24T02:02:18.822390+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90139",
-    "headline": "Cooperative Victims Deserve Justice",
-    "sent_at": "2026-12-24T02:02:22.524006+00:00"
-  },
-  {
     "link": "https://bizmandu.com/content/20261224074446.html",
     "headline": "कर्णाली डेभलपमेन्ट बैंकले निक्षेपकर्ताको रकम फिर्ता गर्दै, पुस २० देखि भुक्तानी सुरु",
     "sent_at": "2026-12-24T02:02:26.267057+00:00"
@@ -7914,5 +7877,41 @@
     "link": "https://bizmandu.com/content/20261231150748.html",
     "headline": "पाम तेल उद्योगको संरक्षण गर्न अर्थ समितिले सरकारलाई  दियो यस्तो निर्देशन",
     "sent_at": "2026-12-31T09:33:29.990316+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/nepse-index-plunges-again-by-1776-points-sahas-tops-the-turnover-2026-12-31",
+    "headline": "NEPSE Index Plunges Again By 17.76 Points; SAHAS Tops the Turnover",
+    "sent_at": "2026-12-31T10:02:41.498382+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261231154534.html",
+    "headline": "प्रि-आइपीओका नाममा देशव्यापी अर्को मार्केट, २०० कम्पनीमा चलिरहेको छ स्क्याम",
+    "sent_at": "2026-12-31T10:02:45.293050+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2026/31/1063711/",
+    "headline": "१७ अंकले घट्यो नेप्से",
+    "sent_at": "2026-12-31T10:02:48.293217+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/235302/",
+    "headline": "मियो सेक्युरिटिजको लाभांश पारित, मार्जिन ट्रेडिङ र शाखा विस्तारबारे के छ योजना ?",
+    "sent_at": "2026-12-31T10:02:50.182348+00:00"
+  },
+  {
+    "link": "https://kathmandupress.com/detail/132945",
+    "headline": "जग्गा अधिग्रहणको समस्याले द्रुतमार्गको कामले गति लिन सकेन : प्रधानसेनापति",
+    "sent_at": "2026-12-31T10:02:53.903462+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615434/army-chief-on-fast-track-if-we-feel-there-was-a-mistake-in-giving-it-to-the-army-lets-review-it",
+    "headline": "फास्ट ट्रयाकबारे प्रधान सेनापति– ‘सेनालाई दिएर गल्ती भएको लाग्छ भने पुनरवलोकन गरौँ’",
+    "sent_at": "2026-12-31T10:02:57.647381+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615433/ministry-of-women-connecting-women-entrepreneurs-to-digital-entrepreneurship",
+    "headline": "महिला उद्यमीलाई डिजिटल उद्यमशीलतामा जोड्दै महिला मन्त्रालय",
+    "sent_at": "2026-12-31T10:03:01.390000+00:00"
   }
 ]
