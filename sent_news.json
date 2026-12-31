@@ -1,21 +1,5 @@
 [
   {
-    "link": "https://newbusinessage.com/story/51101/",
-    "headline": "NDRRMA Suggests Donor Conference as Option to Fund Flood Recovery",
-    "sent_at": "2026-12-24T09:32:30.523359+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/24/793381/80000-metric-tons-of-chemical-fertilizer-in-stock-difficult-to-meet-demand/",
-    "headline": "८० हजार मेट्रिकटन रासायनिक मल मौज्दात, माग धान्न कठिन",
-    "sent_at": "2026-12-24T09:32:34.280521+00:00"
-  },
-  {
-    "link": "https://bankingsamachar.com/news/182318/",
-    "headline": "रासायनिक मल ८० हजार ६२१ मेट्रिकटन मौज्दात",
-    "sent_at": "2026-12-24T09:32:37.280680+00:00",
-    "dup": true
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2083749/development-projects-worth-over-rs-33-billion-are-underway-in-pokhara-mayor-acharya",
     "headline": "पोखरामा ३३ अर्ब बढी लागतका विकास आयोजना सञ्चालनमा छन् : मेयर आचार्य",
     "sent_at": "2026-12-24T09:32:38.035692+00:00"
@@ -7919,5 +7903,21 @@
     "link": "https://bizpati.com/2026/12/235384/",
     "headline": "सन् २०२६ मा आँखुखोला जलविद्युतको सेयर मूल्य सर्वाधिक वृद्धि",
     "sent_at": "2026-12-31T16:02:29.470722+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261231220648.html",
+    "headline": "फास्ट ट्रयाकको ‘स्लो मोसन’ले सेनामाथि उठायो भ्रष्टाचारको प्रश्न, निगरानी गर्न बन्यो समिति",
+    "sent_at": "2026-12-31T16:32:13.404309+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2026/12/235375/",
+    "headline": "सन् २०२६ मा नेपालको हवाई क्षेत्र : अन्तर्राष्ट्रिय यात्रु बढे, आन्तरिक उडान खुम्चियो, ऋण र सुरक्षाको चुनौती कायमै",
+    "sent_at": "2026-12-31T16:32:14.259130+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2026/12/31/795686/madhav-nepal-submits-bank-guarantee-worth-rs-10-million/",
+    "headline": "माधव नेपालले बुझाए १ करोड रुपैयाँकाे बैंक ग्यारेन्टी, एभरेष्ट बैंक बस्यो जमानत",
+    "sent_at": "2026-12-31T16:32:18.093509+00:00"
   }
 ]
