@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/182223/",
-    "headline": "सन सेक्युरिटिजद्वारा त्रिभुवन विश्वविद्यालयका एमबीए विद्यार्थीलाई प्राविधिक विश्लेषणसम्बन्धी कार्यशाला",
-    "sent_at": "2026-12-23T10:32:40.002951+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613746/nepal-telecom-expands-4g-service-to-rural-settlements-of-jhapa-sunsari-and-udayapur",
-    "headline": "झापा, सुनसरी र उदयपुरका ग्रामीण बस्तीमा नेपाल टेलिकमको फोरजी सेवा विस्तार",
-    "sent_at": "2026-12-23T10:32:43.739221+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/511036",
-    "headline": "बिर्तामोडमा सार्वजनिक भयो चेरी क्यू, पूर्वी नेपालमा विद्युतीय एसयूभीको बजार विस्तार",
-    "sent_at": "2026-12-23T10:32:47.456764+00:00"
-  },
-  {
     "link": "https://onlinetvnepal.com/2026/12/224678/",
     "headline": "बिर्तामोडमा सार्वजनिक भयो चेरीको नयाँ मोडल ‘क्यू’",
     "sent_at": "2026-12-23T10:32:50.456916+00:00",
@@ -7929,5 +7914,21 @@
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=134147",
     "headline": "बैंकिङ क्षेत्रको वास्तविक अवस्थाः कुन बैंक बलियो, कुन बैंकमा लगानीको सम्भावना ?",
     "sent_at": "2026-12-31T00:32:18.671749+00:00"
+  },
+  {
+    "link": "https://myrepublica.com/news/digital-platforms-emerge-as-alternative-forex-source-nepal-earns-rs-19-bill-21-12.html",
+    "headline": "Digital platforms emerge as alternative forex source; Nepal earns Rs 1.9 billion in four months",
+    "sent_at": "2026-12-31T01:02:11.649878+00:00"
+  },
+  {
+    "link": "https://himalpress.com/2026/12/31/snow-cleared-vehicles-started-moving-mid-hill/",
+    "headline": "पन्छियो हिउँ, मध्यपहाडी राजमार्गमा चल्न थाले गाडी",
+    "sent_at": "2026-12-31T01:02:14.650036+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234524",
+    "headline": "शासकीय सुधारको दोस्रो चरण : कार्यसूची सार्वजनिक गरिँदै",
+    "sent_at": "2026-12-31T01:02:15.379248+00:00"
   }
 ]
