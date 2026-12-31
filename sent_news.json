@@ -1,44 +1,5 @@
 [
   {
-    "link": "https://bankingkhabar.com/archives/171628",
-    "headline": "नेपाल राष्ट्र बैंकको परीक्षाका उम्मेदवारलाई कागजात सच्याउने मौका, पुस १४ अन्तिम म्याद",
-    "sent_at": "2026-12-23T11:03:07.829995+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/daily-turnover-improves-with-rs-431-billion-as-nepse-inches-up-482-points-51-14.html",
-    "headline": "Daily turnover improves with Rs 4.31 billion as NEPSE inches up 4.82 points",
-    "sent_at": "2026-12-23T11:03:10.830145+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/23/793050/sugarcane-crushing-in-turmoil-as-price-not-agreed-upon/",
-    "headline": "मूल्यमा सहमति नजुट्दा उखु क्रसिङ अन्योलमा",
-    "sent_at": "2026-12-23T11:03:10.830171+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthakhabar.com/2026/12/23/146020/",
-    "headline": "फर्पिङ जलविद्युत् केन्द्रलाई गन्तव्य बनाएर ‘ग्रीन ड्राइभ कार्निभल’ आयोजना गरिने",
-    "sent_at": "2026-12-23T11:03:10.830177+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/23/793006/curd-ghee-and-cheese-also-became-expensive-how-much-did-their-prices-go-up-with-list/",
-    "headline": "दही, घिउ, पनिर पनि महँगियो- कुनको भाउ कति पुग्यो ? (सूचीसहित)",
-    "sent_at": "2026-12-23T11:03:11.593365+00:00"
-  },
-  {
-    "link": "https://merolagani.com/NewsDetail.aspx?newsID=133954",
-    "headline": "शेयर बजारको सुस्तताले पिरोलिए बोर्ड अध्यक्ष: लगानीकर्तालाई बोलाएर सोधे– ‘सबै नीति सुधार गर्दा पनि बजार किन बढेन?’",
-    "sent_at": "2026-12-23T11:32:13.785740+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/270109",
-    "headline": "‘स्टार्टअप’ उद्यम कर्जा कार्यक्रम कार्यान्वयन गर्न त्रिपक्षीय समझदारी",
-    "sent_at": "2026-12-23T11:32:16.786010+00:00",
-    "dup": true
-  },
-  {
     "link": "https://arthadabali.com/2026/12/23/97458",
     "headline": "इ–सेवाको प्रतिनिधि बनेर बैंक खाता रित्याउने दुई जना भोटाहिटीबाट पक्राउ",
     "sent_at": "2026-12-23T11:32:17.600089+00:00"
@@ -7917,5 +7878,41 @@
     "link": "https://risingnepaldaily.com/news/90458",
     "headline": "Gold shortage hits Parbat market",
     "sent_at": "2026-12-31T03:32:03.484155+00:00"
+  },
+  {
+    "link": "https://rajdhanidaily.com/id/153898/",
+    "headline": "भारतबाट १,००४ मेगावाटसम्म विद्युत् आयातको बाटो खुला",
+    "sent_at": "2026-12-31T04:02:18.586270+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615334/legal-questions-raised-over-telecom-tender-selective-provision-focused-on-western-countries",
+    "headline": "पश्चिमा मुलुक केन्द्रित चयनमुखी प्रावधान, टेलिकमको टेन्डरमाथि उठ्यो कानुनी प्रश्न",
+    "sent_at": "2026-12-31T04:02:22.352137+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615332/six-parliamentary-committees-meet-today-to-discuss-bills-and-progress",
+    "headline": "आज ६ वटा संसदीय समितिको बैठक, विधेयक र प्रगतिबारे छलफल",
+    "sent_at": "2026-12-31T04:02:26.127770+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615333/airline-operators-demand-tax-exemptions-and-early-passage-of-aviation-policy-to-expand-air-services",
+    "headline": "हवाई सेवा विस्तारका लागि कर छुट र हवाई नीति शीघ्र पारित गर्न वायुसेवा सञ्चालकको माग",
+    "sent_at": "2026-12-31T04:02:29.960812+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261231092010.html",
+    "headline": "नेपालबाटै अर्बौंको व्यापार गरिरहेका विदेशी एयरलाइन्स, किन तत्काल बन्दैनन् एनएसीको रणनीतिक साझेदार?",
+    "sent_at": "2026-12-31T04:02:32.960957+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://techpana.com/telecom-denies-new-year-cash-gift/",
+    "headline": "टेलिकमले भन्यो- ‘नयाँ वर्षमा नगद उपहार दिने कुनै योजना छैन, भ्रामक लिंकबाट बच्नुहोला’",
+    "sent_at": "2026-12-31T04:02:33.752218+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270531",
+    "headline": "दोस्रो बजारबाट पैसा तान्न नपाएपछि ‘जलविद्युत् प्रर्वद्धक’ को रोइलो, ३३ अर्ब बाहिरिँदा के होला सेयर बजार ?",
+    "sent_at": "2026-12-31T04:02:37.655649+00:00"
   }
 ]
