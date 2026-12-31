@@ -1,101 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261224074446.html",
-    "headline": "कर्णाली डेभलपमेन्ट बैंकले निक्षेपकर्ताको रकम फिर्ता गर्दै, पुस २० देखि भुक्तानी सुरु",
-    "sent_at": "2026-12-24T02:02:26.267057+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91976/in-which-areas-is-bank-lending-expanding-as-interest-rates-fall",
-    "headline": "Commercial Banks Increase Lending by NPR 153 Billion in Four Months",
-    "sent_at": "2026-12-24T02:02:29.956017+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90143",
-    "headline": "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
-    "sent_at": "2026-12-24T02:32:11.882364+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261224081428.html",
-    "headline": "बाढीबाट क्षतिग्रस्त मध्यकालीगण्डकी जलविद्युत् आयोजना निर्माण पुनः पुरानै अवस्थामा",
-    "sent_at": "2026-12-24T02:32:14.882557+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthasarokar.com/2026/12/bhadrapur-customs-revenue-collection-25-percent-higher-than-target-118-3-million-collected-in-5-months.html",
-    "headline": "भद्रपुर भन्सारको राजस्व असुली लक्ष्यभन्दा २५ प्रतिशत बढी, ५ महिनामा ११ करोड ८३ लाख संकलन",
-    "sent_at": "2026-12-24T02:32:15.881792+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/24/1061343/",
-    "headline": "भद्रपुर भन्सारको राजस्व असुली लक्ष्यभन्दा २५ प्रतिशत बढी",
-    "sent_at": "2026-12-24T02:32:18.881973+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148795",
-    "headline": "चालू आवको पाँच महिनामा वाणिज्य बैंकहरूको निक्षेप एक खर्ब ८८ अर्बले बढ्यो, कुन बैंकको कति?",
-    "sent_at": "2026-12-24T02:32:19.814761+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/613855/in-which-areas-is-bank-lending-expanding-as-interest-rates-fall",
-    "headline": "ब्याजदर घट्दा कुन-कुन क्षेत्रमा विस्तार भइरहेको छ बैंकको ऋण ?",
-    "sent_at": "2026-12-24T02:32:23.720897+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/91980/pokhara-dubai-flight-is-encouraging-more-than-20-passengers-have-flown-back-and-forth-in-three-months",
-    "headline": "Flydubai Completes Three Months of Pokhara-Dubai Flights with Over 20,000 Passengers",
-    "sent_at": "2026-12-24T02:32:26.721061+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613857/bhadrapur-customs-revenue-collection-exceeds-target-by-25-percent",
-    "headline": "भद्रपुर भन्सारको राजस्व असुली लक्ष्यभन्दा २५ प्रतिशत बढी",
-    "sent_at": "2026-12-24T02:32:26.721091+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/91978/bhadrapur-customs-revenue-collection-exceeds-target-by-25-percent",
-    "headline": "Bhadrapur Customs Office Exceeds Revenue Target by 25% in First Five Months",
-    "sent_at": "2026-12-24T02:32:26.721098+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90144",
-    "headline": "Melamchi starts to collect land revenue",
-    "sent_at": "2026-12-24T03:02:22.674363+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/social/405553",
-    "headline": "अमेरिका र चीनबीच व्यापार युद्धविराम थप ६ महिना लम्ब्याउने सहमति",
-    "sent_at": "2026-12-24T03:02:26.424430+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/24/1061347/",
-    "headline": "मध्यपूर्व युद्ध : रियादमा हुथी ड्रोन आक्रमण, हर्मुजमा तेल ट्याङ्करमा आगलागी",
-    "sent_at": "2026-12-24T03:02:30.314078+00:00"
-  },
-  {
-    "link": "https://www.gorkhapatraonline.com/news/233799",
-    "headline": "पश्चिम सेतीदेखि महाकाली सिँचाइका आयोजना सरकारको प्राथमिकतामा",
-    "sent_at": "2026-12-24T03:02:33.314262+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://techpana.com/sherpa-ex-gets-investment-from-shark-tank/",
-    "headline": "ईभी कार चार्जर लाग्ने नेपालमै निर्मित शेर्पा ईएक्स बाइकले शार्क ट्याङ्कमा पायो २.५ करोड लगानी",
-    "sent_at": "2026-12-24T03:32:03.930445+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261224090050.html",
-    "headline": "जग्गा भए घर बनाउन पर्ने छैन महँगो, ९ लाखमै डेढ तला घर भृकुटीमण्डपको प्रदर्शनीमा",
-    "sent_at": "2026-12-24T03:32:07.816351+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/511099",
-    "headline": "सरकारले नसुनेपछि भोटेकोसी बाढीले क्षतिग्रस्त प्रसारण लाइन आफैँ निर्माणमा जुट्यो निजी क्षेत्र",
-    "sent_at": "2026-12-24T03:32:11.711965+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2083433/bhairahawa-route-brought-with-a-single-point-agenda-with-modi-nepal-still-waiting-for-indias-response-after-a-month",
     "headline": "मोदीसँग एकसूत्रीय एजेन्डा बनाएर ल्याएको भैरहवा रुट : महिना दिनपछि पनि भारतको जवाफ कुर्दै नेपाल",
     "sent_at": "2026-12-24T03:32:15.674903+00:00"
@@ -7913,5 +7817,107 @@
     "link": "https://www.ratopati.com/story/615433/ministry-of-women-connecting-women-entrepreneurs-to-digital-entrepreneurship",
     "headline": "महिला उद्यमीलाई डिजिटल उद्यमशीलतामा जोड्दै महिला मन्त्रालय",
     "sent_at": "2026-12-31T10:03:01.390000+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/295191-2026-12-31-10-18-19",
+    "headline": "भारतबाट चैतसम्म १०४ मेगावाट बिजुली ल्याउन प्राधिकरणले पायो स्वीकृति",
+    "sent_at": "2026-12-31T10:32:11.867564+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://ictsamachar.com//story/100008184",
+    "headline": "सस्तो मूल्यमै तीव्र गतिको इन्टरनेट, क्लासिक टेकले ल्यायो नयाँ वर्षको विशेष अफर",
+    "sent_at": "2026-12-31T10:32:12.692484+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2026/12/31/ciaa-charges-seven-over-rs6-07m-nea-pole-scam",
+    "headline": "CIAA charges seven over Rs6.07m NEA pole scam",
+    "sent_at": "2026-12-31T10:32:15.692818+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/mio-securities-concludes-fourth-agm-focuses-on-technology-and-service-expansion-2026-12-31",
+    "headline": "Mio Securities Concludes Fourth AGM, Focuses on Technology and Service Expansion",
+    "sent_at": "2026-12-31T10:32:15.692847+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/615449/land-pulling-model-moved-forward-in-khokana-section",
+    "headline": "खोकना खण्डमा ल्यान्ड पुलिङ मोडल अघि सारियो",
+    "sent_at": "2026-12-31T10:32:15.692852+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/615448/new-survey-permits-and-ppas-have-been-zero-for-nine-months-it-is-right-for-the-energy-minister-to-get-a-zero-mark",
+    "headline": "‘नौ महिनादेखि नयाँ सर्वेक्षण अनुमति र पीपीए शून्य छ, उर्जामन्त्रीले शून्य मार्क पाउनु ठिक हो’",
+    "sent_at": "2026-12-31T10:32:15.692858+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizkhabar.com/270586",
+    "headline": "पूर्वीनाकाबाट आयात निर्यात दुवै बढ्यो, निर्यात मात्रै साढे ४ अर्बले बढ्यो",
+    "sent_at": "2026-12-31T10:32:15.692863+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/31/803494/",
+    "headline": "भारतबाट चैतसम्म १०४ मेगावाट बिजुली ल्याउन प्राधिकरणले पायो स्वीकृति",
+    "sent_at": "2026-12-31T10:32:15.692867+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://arthasarokar.com/2026/12/10-percent-discount-on-vianets-annual-internet-package-in-the-new-year.html",
+    "headline": "नयाँ वर्षमा भायानेटका वार्षिक इन्टरनेट प्याकेजमा १० प्रतिशत छुट",
+    "sent_at": "2026-12-31T10:32:16.496068+00:00"
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314716",
+    "headline": "पर्यटनमन्त्रीको आग्रह- ५० वटा हिल स्टेशन बनाउँदै छौँ, लगानी गर्नुहोस्",
+    "sent_at": "2026-12-31T10:32:20.232353+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20261231160903.html",
+    "headline": "सिद्धिचरण राजमार्गको सिमलटारी-लेखानी खण्ड विस्तार गर्न  ३ अर्बमा ठेक्का, कुन-कुन कम्पनीले पाए?",
+    "sent_at": "2026-12-31T10:32:24.000353+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615446/the-authority-has-filed-a-case-against-7-people-for-embezzling-electricity-authority-funds",
+    "headline": "विद्युत् प्राधिकरणका पोल हिनामिना गरेको आरोपमा ७ जनाविरुद्ध अख्तियारले चलायो मुद्दा",
+    "sent_at": "2026-12-31T10:32:27.000657+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://english.onlinekhabar.com/allocates-disaster-risk-reduction.html",
+    "headline": "Govt allocates Rs 5 billion for disaster risk reduction and preparedness",
+    "sent_at": "2026-12-31T10:32:27.000688+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/615442/oil-prices-in-the-world-market-rose-by-45-percent",
+    "headline": "विश्व बजारमा तेलको मूल्य ४.५ प्रतिशतले बढ्यो",
+    "sent_at": "2026-12-31T10:32:27.716180+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/medical/406094",
+    "headline": "भारतले दियो थप १०४ मेगावाट बिजुली आयात गर्न स्वीकृति",
+    "sent_at": "2026-12-31T10:32:30.716334+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2026/12/516798.html",
+    "headline": "भारतबाट थप १०४ मेगावाट विद्युत् आयातको स्वीकृति",
+    "sent_at": "2026-12-31T10:32:30.716363+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2088239/five-billion-rupees-budget-for-disaster-management-2500-temporary-shelters-to-be-built",
+    "headline": "विपद् व्यवस्थापनका लागि पाँच अर्ब बजेट, २ हजार ५ सय अस्थायी आवास बनाइने",
+    "sent_at": "2026-12-31T10:32:30.716370+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://baahrakhari.com/detail/511893",
+    "headline": "फास्ट ट्र्याकको अनुगमन गर्न पाँच सदस्यीय उपसमिति गठन",
+    "sent_at": "2026-12-31T10:32:34.712344+00:00"
   }
 ]
