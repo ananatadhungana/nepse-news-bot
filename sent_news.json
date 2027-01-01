@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2084208/truck-carrying-urea-fertilizer-falls-on-trishuli-riverbank",
-    "headline": "त्रिशूली किनारमा खस्यो युरिया मल बोकेको ट्रक",
-    "sent_at": "2026-12-25T03:02:40.852172+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalsamaya.com/detail/148822",
-    "headline": "निर्जीवन बीमा कम्पनीको लगानी ६४ अर्ब नाघ्यो",
-    "sent_at": "2026-12-25T03:02:41.836149+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/234266/",
-    "headline": "बैंकको ब्याजदर घट्दा ऋणीलाई फाइदा, बचतकर्ताले के बुझ्ने ?",
-    "sent_at": "2026-12-25T03:18:20.697311+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/511196",
-    "headline": "सरकारी गतिमा ३९ प्रतिशत मात्र सफलता, झन्डै ६१ प्रतिशत लक्ष्य अधुरै",
-    "sent_at": "2026-12-25T03:18:24.446639+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/270183",
-    "headline": "व्यापारमा सुविधा र नियन्त्रण सँगसँगै : आयात–निर्यातमा सरकारी झन्झट घट्दै, यस्तो बन्दैछ नयाँ व्यवस्था",
-    "sent_at": "2026-12-25T03:18:28.179989+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2084121/gothalo-resort-receives-rs-25-million-investment-from-shark-tank",
     "headline": "‘गोठालो रिसाेर्ट’ ले पायो शार्क ट्यांकबाट पौने २ करोड लगानी",
     "sent_at": "2026-12-25T03:18:32.012435+00:00"
@@ -7923,5 +7897,33 @@
     "link": "https://www.onlinekhabar.com/2027/01/2088809/health-tourism-a-new-destination-in-nepal",
     "headline": "आरोग्य पर्यटन, नेपालको नयाँ गन्तव्य",
     "sent_at": "2027-01-01T08:56:15.253428+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92552/what-should-the-future-company-law-be-like",
+    "headline": "Nepal's Company Law Needs Modernization for Economic Growth",
+    "sent_at": "2027-01-01T09:16:57.138369+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92551/sebon-formulates-action-plan-to-bring-nrn-to-the-stock-market",
+    "headline": "SEBON Prepares Policy Framework for Non-Resident Nepali Investment in Securities Market",
+    "sent_at": "2027-01-01T09:17:00.138527+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2088862/9-months-as-energy-minister-committee-formed-to-study-no-implementation",
+    "headline": "ऊर्जामन्त्रीका ९ महिना : अध्ययन गर्न बनाए समिति, गरेनन् कार्यान्वयन",
+    "sent_at": "2027-01-01T09:17:00.138554+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2027/01/235502/",
+    "headline": "नेपालपे क्यूआर चलाउने व्यापारीलाई लक्की अफर, साप्ताहिक उपहारको घोषणा",
+    "sent_at": "2027-01-01T09:17:00.138560+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://onlinetvnepal.com/2027/01/225769/",
+    "headline": "‘हुलास वाल शिल्ड’ सार्वजनिक, निर्माण लागत र समय घटाउने दाबी",
+    "sent_at": "2027-01-01T09:17:01.093367+00:00"
   }
 ]
