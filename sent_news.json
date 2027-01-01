@@ -1,43 +1,5 @@
 [
   {
-    "link": "https://www.thahakhabar.com/detail/314258",
-    "headline": "दैनिक १,१७४ नयाँ सवारीसाधन दर्ता, सार्वजनिक यातायातमात्रै २ लाख बढी !",
-    "sent_at": "2026-12-24T10:02:45.035925+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/foreign-e-commerce-customs-rep.html",
-    "headline": "Foreign e-commerce sellers may need customs representatives in Nepal under proposed law",
-    "sent_at": "2026-12-24T10:02:48.036085+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizpati.com/2026/12/234213/",
-    "headline": "लगातार तीन साता घटेको बजारमा ब्रेक, कस्तो रहला आगामी साता ?",
-    "sent_at": "2026-12-24T10:02:48.938874+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/tourism/405580",
-    "headline": "पाँच वर्षपछि भरतपुर उडान पुन: सुरू गर्दै यती एयरलाइन्स",
-    "sent_at": "2026-12-24T10:02:52.922300+00:00"
-  },
-  {
-    "link": "https://nepalitimes.com/ai-data-centres",
-    "headline": "AI data centres",
-    "sent_at": "2026-12-24T10:02:56.825954+00:00"
-  },
-  {
-    "link": "https://nepalitimes.com/milk-prices-up",
-    "headline": "Milk prices up",
-    "sent_at": "2026-12-24T10:02:59.826109+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalitimes.com/the-governors-table",
-    "headline": "The Governor’s Table",
-    "sent_at": "2026-12-24T10:02:59.826139+00:00",
-    "dup": true
-  },
-  {
     "link": "https://nepalpress.com/2026/12/24/793344/organized-groups-have-resorted-to-violence-after-being-scared-by-ddc-reforms-dg-sharan-pandey/",
     "headline": "डीडीसीको सुधारबाट आत्तिएर संगठित समूह चलखेलमा लागे : डीजी शरण पाण्डे",
     "sent_at": "2026-12-24T10:03:01.951155+00:00"
@@ -7918,5 +7880,42 @@
     "link": "https://www.onlinekhabar.com/2027/01/2088545/private-sector-under-threat-of-handcuffs-58-businessmen-arrested-in-7-months",
     "headline": "हत्कडीको त्रासमा निजी क्षेत्र : ७ महिनामा ५८ व्यवसायी पक्राउ",
     "sent_at": "2027-01-01T00:31:58.807434+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134207",
+    "headline": "एनआईसी एशिया बैंकको हकप्रद शेयर निष्काशन तथा बिक्री खुला",
+    "sent_at": "2027-01-01T01:02:21.525716+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2088593/sauraha-hotels-packed-for-english-new-year-occupancy-exceeds-90-percent",
+    "headline": "अंग्रेजी नयाँ वर्षमा भरिभराउ सौराहाका होटल, अकुपेन्सी ९० प्रतिशत नाघ्यो",
+    "sent_at": "2027-01-01T01:02:25.230977+00:00"
+  },
+  {
+    "link": "https://www.setopati.com/social/406119",
+    "headline": "हिमपातपछि गुल्जार मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा",
+    "sent_at": "2027-01-01T01:02:28.759331+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234623",
+    "headline": "निजी रुग्ण उद्योग पुनरुत्थानको तयारी",
+    "sent_at": "2027-01-01T01:02:31.759496+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234622",
+    "headline": "सुशासन र प्रशासनिक सुधारको वर्ष",
+    "sent_at": "2027-01-01T01:02:32.254328+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615533/sauraha-hotels-are-full-on-the-english-new-year-businessmen-are-excited",
+    "headline": "अङ्ग्रेजी नयाँ वर्षमा सौराहाका होटल भरिभराउ, व्यवसायी उत्साहित",
+    "sent_at": "2027-01-01T01:02:35.254503+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://himalpress.com/2027/01/01/did-value-foreign-currencies-decrease-increase-new/",
+    "headline": "अंग्रेजी नयाँ वर्षका दिन विदेशी मुद्राको मूल्य घट्यो कि बढ्यो? हेर्नुस्",
+    "sent_at": "2027-01-01T01:02:35.782802+00:00"
   }
 ]
