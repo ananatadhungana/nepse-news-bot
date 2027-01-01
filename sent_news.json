@@ -1,48 +1,5 @@
 [
   {
-    "link": "https://bankingsamachar.com/news/182329/",
-    "headline": "लघुवित्तमा ठूलो प्रविधि सम्झौता: सिनर्जीको कोर बैंकिङ्गमा टिङटिङ",
-    "sent_at": "2026-12-24T11:03:01.511166+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/24/97502",
-    "headline": "नेपालमा एन्टाको चार वर्ष पूरा, वार्षिकोत्सवमा देशभरका स्टोरमा २४ प्रतिशत छुट",
-    "sent_at": "2026-12-24T11:03:05.422702+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171685",
-    "headline": "बैंकहरूको कर्जा विस्तारमा पूँजीकोषको ‘ब्रेक’, किन घट्यो लगानी क्षमता ?",
-    "sent_at": "2026-12-24T11:03:08.422854+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/69387",
-    "headline": "मितेरी बैंकले पठाउन थाल्यो सेयरधनीलाई नगद लाभांश",
-    "sent_at": "2026-12-24T11:03:10.498569+00:00"
-  },
-  {
-    "link": "https://aarthiksansar.com/archives/69384",
-    "headline": "मुक्तिनाथले सिन्धु र जानकीलाई ६० र ३३ मा किन्ने",
-    "sent_at": "2026-12-24T11:03:13.498730+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171668",
-    "headline": "नेशनल लाइफका सेयरधनीलाई १४ प्रतिशत बोनस, कहिले बस्दैछ साधारण सभा ?",
-    "sent_at": "2026-12-24T11:03:14.451650+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100008125",
-    "headline": "एनसीएचएलको १८ औँ वार्षिकोत्सव : नेपालपे भर्चुअल कार्ड र युनिफाइड डाटा एक्सचेन्ज प्लेटफर्म सार्वजनिक",
-    "sent_at": "2026-12-24T11:32:16.369624+00:00"
-  },
-  {
-    "link": "https://www.sharesansar.com/newsdetail/nepal-life-insurance-company-introduces-funeral-expense-rider-for-policyholders-2026-12-24",
-    "headline": "Nepal Life Insurance Company Introduces Funeral Expense Rider for Policyholders",
-    "sent_at": "2026-12-24T11:32:19.369798+00:00",
-    "dup": true
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=133978",
     "headline": "अर्थ समिति सांसद विदुषी राणाको कम्पनीबाट अवैध ‘प्रि–आईपीओ’ शेयर बिक्री: प्रभुलाई प्रतिबन्ध, राणाको सबालमा बोर्ड किन मौन?",
     "sent_at": "2026-12-24T11:32:20.151174+00:00"
@@ -7919,5 +7876,48 @@
     "headline": "बाढीका कारण बिजुलीको माग धान्न बढ्दो चुनौती, के 'लोडशेडिङ' हुन लागेको हो?",
     "sent_at": "2027-01-01T02:02:12.862650+00:00",
     "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/society/295234-2027-1-1-2-26-45",
+    "headline": "काठमाडौँ प्रशासनले भन्यो- मुआब्जा बुझ्न बाँकी तीनकुने क्षेत्रका जग्गाधनी ३५ दिनभित्र सम्पर्कमा आउनू",
+    "sent_at": "2027-01-01T02:32:06.834349+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/society/295231-2027-1-1-2-8-18",
+    "headline": "यी २ निर्माण कम्पनीलाई सरकारले राख्यो कालो सूचीमा",
+    "sent_at": "2027-01-01T02:32:09.834563+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bizpati.com/2027/01/235418/",
+    "headline": "सेयर बजार प्रि-मार्केट रिपोर्ट : नेप्सेको पछिल्लो अवस्था, आईपीओ, हकप्रद र आजका प्रमुख गतिविधि",
+    "sent_at": "2027-01-01T02:32:10.733050+00:00"
+  },
+  {
+    "link": "https://newsofnepal.com/2027/01/01/803576/",
+    "headline": "विपद्को पूर्वतयारी र जोखिम न्यूनीकरणमा ठूलो लगानी गर्दै सरकार",
+    "sent_at": "2027-01-01T02:32:13.733214+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.com/news/army-chief-pledges-to-complete-expressway-as-per-government-commitment-51-53.html",
+    "headline": "Army chief pledges to complete expressway as per government commitment",
+    "sent_at": "2027-01-01T02:32:13.733245+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/516916.html",
+    "headline": "भिजिट भिसा: विमानस्थलमा पाँच कागजातको जाँच",
+    "sent_at": "2027-01-01T02:32:14.611956+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90483",
+    "headline": "Sugar mills begin crushing as cane harvest gathers pace",
+    "sent_at": "2027-01-01T02:32:18.495148+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/516913.html",
+    "headline": "गाउँदेखि सहरसम्म ‘पेटिङ जु’ बनाउन सरकारको अनुदान, स्थानीय तहलाई १० दिनको समय",
+    "sent_at": "2027-01-01T02:32:22.401368+00:00"
   }
 ]
