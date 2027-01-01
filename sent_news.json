@@ -1,36 +1,5 @@
 [
   {
-    "link": "https://theannapurnaexpress.com/story/69930",
-    "headline": "Nepal's cost-of-living squeeze: from the kitchen to the clinic",
-    "sent_at": "2026-12-25T03:02:21.028585+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/25/97514",
-    "headline": "आज पनि बढ्यो अमेरिकी डलरको भाउ, जापानी येन, कतारी रियालदेखि कुवेती दिनारसम्मलाई कति पर्ला आज ?",
-    "sent_at": "2026-12-25T03:02:21.944911+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233913",
-    "headline": "युरिया मल बोकेको ट्रक त्रिशूली किनारमा खस्यो",
-    "sent_at": "2026-12-25T03:02:25.831854+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/614063/farmers-in-siraha-are-making-sugarcane-in-turpin-after-sugarcane-is-not-sold-photos",
-    "headline": "उखु बिक्री नभएपछि तुर्पिनमै सक्खर बनाउँदै सिराहाका किसान (तस्बिरहरू)",
-    "sent_at": "2026-12-25T03:02:29.722601+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/92099/vegetable-farmers-in-trouble-due-to-lack-of-fertilizer-and-irrigation",
-    "headline": "Sunsari Farmers Face Challenges Due to Lack of Timely Fertilizer, Seeds, and Irrigation",
-    "sent_at": "2026-12-25T03:02:33.960197+00:00"
-  },
-  {
-    "link": "https://kathmandupress.com/detail/132852",
-    "headline": "‘हुलास वाल शिल्ड’ सार्वजनिक, निर्माणको समय र लागत घटाउने",
-    "sent_at": "2026-12-25T03:02:37.851973+00:00"
-  },
-  {
     "link": "https://www.onlinekhabar.com/2026/12/2084208/truck-carrying-urea-fertilizer-falls-on-trishuli-riverbank",
     "headline": "त्रिशूली किनारमा खस्यो युरिया मल बोकेको ट्रक",
     "sent_at": "2026-12-25T03:02:40.852172+00:00",
@@ -7924,5 +7893,35 @@
     "link": "https://www.ratopati.com/story/615615/construction-entrepreneurs-object-to-government-introducing-new-standards-in-hachuwa",
     "headline": "सरकारले हचुवामा नयाँ मापदण्ड ल्याएको भन्दै निर्माण व्यवसायीको आपत्ति",
     "sent_at": "2027-01-01T08:32:31.959847+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134232",
+    "headline": "इभी आयात साढे तीन गुणाले बढ्यो, बजारमा बीवाईडी एट्टो २ र नामी भिगोको दबदबा",
+    "sent_at": "2027-01-01T08:55:56.544145+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134233",
+    "headline": "निर्जीवन बीमामा साढे ३ अर्बको वृद्धि, एनएलजीको छलाङ",
+    "sent_at": "2027-01-01T08:56:00.103299+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615639/1-tea-exports-from-kakadbhitta-increased-by-973-percent-exports-of-rs-203-billion-in-five-months",
+    "headline": "काँकडभिट्टाबाट चिया निर्यात ९.७३ प्रतिशतले बढ्यो, पाँच महिनामा २ अर्ब ३ करोडको निर्यात",
+    "sent_at": "2027-01-01T08:56:03.889577+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/517081.html",
+    "headline": "नेपाल टेलिकमको थप २५ प्रतिशत सेयर सर्वसाधारले तत्कालै नपाउने, मूल्यांकनमै अड्कियो प्रक्रिया",
+    "sent_at": "2027-01-01T08:56:07.717325+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/517086.html",
+    "headline": "स्मृतिमा २०२६ : नेपालले के पायो, के गुमायो ?",
+    "sent_at": "2027-01-01T08:56:11.457093+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2088809/health-tourism-a-new-destination-in-nepal",
+    "headline": "आरोग्य पर्यटन, नेपालको नयाँ गन्तव्य",
+    "sent_at": "2027-01-01T08:56:15.253428+00:00"
   }
 ]
