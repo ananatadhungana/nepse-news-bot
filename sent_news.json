@@ -1,51 +1,5 @@
 [
   {
-    "link": "https://kathmandupost.com/money/2026/12/25/no-uniformity-in-unpackaged-milk-prices-rates-vary-from-dairy-to-dairy",
-    "headline": "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
-    "sent_at": "2026-12-25T02:02:04.083479+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233904",
-    "headline": "मूल्यवृद्धिको असर पोषणमा",
-    "sent_at": "2026-12-25T02:02:04.083503+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.osnepal.com/detail/596054",
-    "headline": "बालेन र मोदीबीच फोन वार्ता, भैरहवा हवाई रुटको गाँठो फुकाउने तयारी, अन्य यी विषयमा पनि मोदी सहमती गर्न तयार",
-    "sent_at": "2026-12-25T02:02:04.083509+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90187",
-    "headline": "658 projects worth Rs. 240bn proposed for flood recovery",
-    "sent_at": "2026-12-25T02:02:04.083513+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/614017/inflation-hits-kitchens-vegetable-prices-double-in-a-week",
-    "headline": "भान्सामा महँगीको राप, एक सातामै आकासियो दूध र तरकारीको भाउ",
-    "sent_at": "2026-12-25T02:02:04.083517+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/92077/inflation-hits-kitchens-vegetable-prices-double-in-a-week",
-    "headline": "Daily Consumer Goods Prices Rise Sharply in Nepal",
-    "sent_at": "2026-12-25T02:02:04.083520+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/515013.html",
-    "headline": "अनुमति बिना राइड सेयरिङ गर्ने पोखरामा २३ जना पक्राउ",
-    "sent_at": "2026-12-25T02:02:04.946074+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2084182/government-policy-leads-to-shortage-of-bricks-in-the-market-cost-doubles",
-    "headline": "सरकारको नीतिले बजारमा इँटा अभाव, लागत पनि दोब्बर",
-    "sent_at": "2026-12-25T02:02:08.741401+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/515010.html",
     "headline": "तालिमपछि ११ युवा उद्यमीलाई अनुदान, फूलदेखि माछापालनसम्मका व्यवसाय छनोट",
     "sent_at": "2026-12-25T02:02:12.361356+00:00"
@@ -7926,5 +7880,47 @@
     "link": "https://baahrakhari.com/detail/511972",
     "headline": "चौरजहारीमा कर्णाली सरकारको आफ्नै ट्रायल सेन्टर सञ्चालनमा",
     "sent_at": "2027-01-01T07:32:16.094129+00:00"
+  },
+  {
+    "link": "https://www.sharesansar.com/newsdetail/how-does-our-investment-decision-influence-2027-01-01",
+    "headline": "How does our investment decision Influence?",
+    "sent_at": "2027-01-01T08:02:19.282944+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134231",
+    "headline": "डिसेम्बरमा नेपाल भित्रिए १ लाख ५ हजारभन्दा बढी विदेशी पर्यटक",
+    "sent_at": "2027-01-01T08:02:22.283128+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://bankingsamachar.com/news/180272/",
+    "headline": "७१ अर्बभन्दा बढी पुँजी होल्डमा हुँदा अर्थतन्त्रमा कस्तो असर पर्छ ?",
+    "sent_at": "2027-01-01T08:02:23.233493+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2027/01/01/97819",
+    "headline": "मेची भन्सारमा राजस्वको छलाङ, लक्ष्यभन्दा २० करोड बढी सङ्कलन",
+    "sent_at": "2027-01-01T08:02:27.008998+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270635",
+    "headline": "एक वर्षमै भित्रिए १२ लाख २८ हजारभन्दा बढी विदेशी पर्यटक, भारतबाट सबैभन्दा धेरै",
+    "sent_at": "2027-01-01T08:02:30.009154+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.ratopati.com/story/615620/24-percent-taxation-on-betel-nuts-loopholes-in-the-gazette-and-cross-border-smuggling",
+    "headline": "सुपारीमा २४ प्रतिशतको ‘जर्तीगणित’, राजपत्रको छिद्र र सीमापार तस्करी",
+    "sent_at": "2027-01-01T08:02:30.794168+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92547/24-percent-taxation-on-betel-nuts-loopholes-in-the-gazette-and-cross-border-smuggling",
+    "headline": "Nepal's Betel Nut Farmers Face Crisis Amidst Import Scandals",
+    "sent_at": "2027-01-01T08:02:34.589348+00:00"
+  },
+  {
+    "link": "https://bankingkhabar.com/archives/171978",
+    "headline": "कर्जा असुलीमा चुनौती, बैंक तथा वित्तीय संस्थाको गैरबैंकिङ सम्पत्ति ५८ अर्ब नाघ्यो",
+    "sent_at": "2027-01-01T08:02:38.381534+00:00"
   }
 ]
