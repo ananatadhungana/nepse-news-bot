@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261224154749.html",
-    "headline": "महालक्ष्मी विकास बैंकमा लक्ष्मण बाबु श्रेष्ठ परिवारको सेयर  स्वामित्व ३.७१%, कसको नाममा कति?",
-    "sent_at": "2026-12-24T10:32:23.954482+00:00"
-  },
-  {
-    "link": "https://nepalitimes.com/remittance-rise",
-    "headline": "Remittance rise",
-    "sent_at": "2026-12-24T10:32:27.645400+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/270164",
-    "headline": "आयात निर्यात नै रोक्न सक्ने अधिकार सरकारलाई, नयाँ ऐनले समेट्यो यस्ता बुँदा",
-    "sent_at": "2026-12-24T11:02:51.250847+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/224858/",
-    "headline": "राजस्व भुक्तानी सहज बनाउन बिदामा पनि बैंक खोल्न राष्ट्र बैंकको आग्रह",
-    "sent_at": "2026-12-24T11:02:55.174887+00:00"
-  },
-  {
     "link": "https://bankingsamachar.com/news/182329/",
     "headline": "लघुवित्तमा ठूलो प्रविधि सम्झौता: सिनर्जीको कोर बैंकिङ्गमा टिङटिङ",
     "sent_at": "2026-12-24T11:03:01.511166+00:00"
@@ -7917,5 +7897,27 @@
     "link": "https://www.gorkhapatraonline.com/news/234628",
     "headline": "म्याग्दी नदीको कटानले विस्थापनको जोखिममा बस्ती",
     "sent_at": "2027-01-01T01:32:34.324083+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2027/01/01/ex-chief-and-dozens-accused-of-milking-dairy-corporation-of-rs246-million",
+    "headline": "Ex-chief and dozens accused of milking dairy corporation of Rs246 million",
+    "sent_at": "2027-01-01T02:02:05.956208+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2027/01/1063876/",
+    "headline": "कति पुग्यो इन्धनको मूल्य ? आयो नयाँ सूचना !",
+    "sent_at": "2027-01-01T02:02:08.956405+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90481",
+    "headline": "Make Business Environment Fair",
+    "sent_at": "2027-01-01T02:02:09.862514+00:00"
+  },
+  {
+    "link": "https://www.bbc.com/nepali/watch/cjy55rqq5enxo?at_medium=RSS&at_campaign=rss",
+    "headline": "बाढीका कारण बिजुलीको माग धान्न बढ्दो चुनौती, के 'लोडशेडिङ' हुन लागेको हो?",
+    "sent_at": "2027-01-01T02:02:12.862650+00:00",
+    "dup": true
   }
 ]
