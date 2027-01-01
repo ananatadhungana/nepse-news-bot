@@ -1,17 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2083729/960-mw-of-electricity-affected-by-bhotekoshi-flood-260-mw-in-operation",
-    "headline": "भोटेकोशी बाढीबाट ९६० मेगावाट विद्युत् प्रभावित, २६० मेगावाट सञ्चालनमा",
-    "sent_at": "2026-12-24T09:32:48.336259+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.ratopati.com/story/613948/960-mw-hydropower-projects-affected-by-floods-260-mw-operational",
-    "headline": "बाढीबाट ९६० मेगावाटका जलविद्युत आयोजना प्रभावित, २६० मेगावाट सञ्चालनमा आए",
-    "sent_at": "2026-12-24T09:32:48.336265+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizpati.com/2026/12/234192/",
     "headline": "व्यवसायीको रोजाइमा अल्पकालीन चालु पुँजी कर्जा, क्यास क्रेडिटबाट किन घट्दै छ लगानी ?",
     "sent_at": "2026-12-24T09:32:48.893665+00:00"
@@ -7919,5 +7907,16 @@
     "link": "https://www.gorkhapatraonline.com/news/234607",
     "headline": "आगलागीबाट एक करोड १५ लाख बराबरको क्षति",
     "sent_at": "2026-12-31T20:33:16.462432+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90472",
+    "headline": "Govt proposes  Rs. 59.71B for 1,357 rebuild projects",
+    "sent_at": "2027-01-01T00:02:20.696223+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234615",
+    "headline": "पशुपालनबाटै मासिक दस लाख !",
+    "sent_at": "2027-01-01T00:02:21.423523+00:00"
   }
 ]
