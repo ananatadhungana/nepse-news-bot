@@ -1,42 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/234296/",
-    "headline": "३७ बीमा कम्पनीमध्ये १० वटाले मात्रै पाए साधारणसभाको स्वीकृति, २७ कम्पनीलाई समयमै सभा गर्न सकस",
-    "sent_at": "2026-12-25T06:32:10.724733+00:00"
-  },
-  {
-    "link": "https://newbusinessage.com/story/51112/",
-    "headline": "Luxury Tax Revenue Surges More Than Sevenfold to Rs 2.05 Billion",
-    "sent_at": "2026-12-25T07:02:21.378212+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/234305/",
-    "headline": "माइडियाको जाडो लक्षित अफर सार्वजनिक, कति प्रतिशत ब्याजमा किस्ताबन्दी सुविधा ?",
-    "sent_at": "2026-12-25T07:02:25.096590+00:00"
-  },
-  {
-    "link": "https://baahrakhari.com/detail/511224",
-    "headline": "नाइमाको साधारणसभा सम्पन्न, ३५ सदस्य कम्पनी आबद्ध",
-    "sent_at": "2026-12-25T07:02:28.833181+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/515074.html",
-    "headline": "बालेनले प्रचार गरेपछि टेलिकमको इन्टरनेट लिनेको संख्या बढ्यो, कति पुग्यो ?",
-    "sent_at": "2026-12-25T07:02:32.563557+00:00"
-  },
-  {
-    "link": "https://english.onlinekhabar.com/76-7-million-himalayan-re-shares.html",
-    "headline": "Lock-in period ends for 76.7 million Himalayan Re shares",
-    "sent_at": "2026-12-25T07:02:35.563716+00:00",
-    "dup": true
-  },
-  {
-    "link": "http://english.ratopati.com/story/92133/sugarcane-farmers-in-siraha-lock-the-main-gate-of-the-sugar-mill",
-    "headline": "Siraha Farmers Lock Himalayan Sugar Mills Gate Demanding Fair Sugarcane Price",
-    "sent_at": "2026-12-25T07:02:35.563745+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizkhabar.com/270196",
     "headline": "सिरहाको चिनी मिलमा किसानले गरे तालाबन्दी",
     "sent_at": "2026-12-25T07:02:35.563753+00:00",
@@ -7923,5 +7886,41 @@
     "link": "https://arthasarokar.com/2027/01/order-to-send-middleman-inam-sapkota-to-jail-for-summary-judgment.html",
     "headline": "इनम सापकोटालाई पुर्पक्षका लागि जेल चलान गर्न आदेश",
     "sent_at": "2027-01-01T11:32:28.646511+00:00"
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/295281-2027-1-1-11-31-38",
+    "headline": "इथानोल प्रयोगबारे नाडाले गर्यो मन्त्रालयसँग छलफल",
+    "sent_at": "2027-01-01T12:02:41.325873+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2027/01/01/former-minister-rameshwar-ray-yadav-and-ex-chief-secretary-ek-narayan-aryal-remanded-in-malaysia-fee-case",
+    "headline": "Former minister Rameshwar Ray Yadav and ex-chief secretary Ek Narayan Aryal remanded in Malaysia fee case",
+    "sent_at": "2027-01-01T12:02:45.230253+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/51194/",
+    "headline": "SEBON Proposes Digital Access to Stock Market for NRNs",
+    "sent_at": "2027-01-01T12:02:49.127302+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/51193/",
+    "headline": "NEPSE Starts 2027 in the Red",
+    "sent_at": "2027-01-01T12:02:53.029838+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270650",
+    "headline": "मलेसिया श्रमिक ठगी प्रकरण : पूर्वमन्त्री यादव र पूर्वमुख्यसचिव अर्यालसहित पाँच जना कारागार चलान",
+    "sent_at": "2027-01-01T12:02:56.030051+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.setopati.com/kinmel/medical/406188",
+    "headline": "शनिबार पाँचखाल सबस्टेसन आसपासका क्षेत्रमा बिजुली जाने",
+    "sent_at": "2027-01-01T12:02:56.982446+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270647",
+    "headline": "लक्ष्मी मोटरहबको अफर : अक्सफक्स टी–१ किन्दा पहिलो वर्षको किस्ता कम्पनीले तिरिदिने",
+    "sent_at": "2027-01-01T12:03:01.026565+00:00"
   }
 ]
