@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://english.onlinekhabar.com/pokharas-waste-crisis-threat.html",
-    "headline": "Pokhara’s waste crisis threatens the city’s ‘Pure as Paradise’ image",
-    "sent_at": "2026-12-25T09:32:23.806245+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/514881.html",
-    "headline": "सिंहलाई पिँजडामा थुनेर ‘जंगलको राजा हौ’ भन्नुको अर्थ छैन, नेपालका व्यवसायीलाई अहिले त्यस्तै गरिएको छ",
-    "sent_at": "2026-12-25T09:32:27.506115+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233956",
-    "headline": "कर्णाली नदीको बगर व्यवस्थापन गर्न मन्त्री चौधरीको निर्देशन",
-    "sent_at": "2026-12-25T09:32:31.227360+00:00"
-  },
-  {
-    "link": "https://www.setopati.com/kinmel/employment/405660",
-    "headline": "जापानको नयाँ रोजगार नीतिले सजिलो हुँदैछ विदेशी कामदारलाई, नेपालीलाई कस्तो अवसर?",
-    "sent_at": "2026-12-25T09:32:34.948422+00:00"
-  },
-  {
     "link": "https://baahrakhari.com/detail/511239",
     "headline": "पाँच अध्यादेश अस्वीकृत गर्न कांग्रेसको प्रस्ताव",
     "sent_at": "2026-12-25T09:32:38.758412+00:00"
@@ -7931,5 +7911,26 @@
     "link": "https://nepalsamaya.com/detail/149036",
     "headline": "विपद् व्यवस्थापनमा स्थायी संरचना र समन्वयको अभाव, एनडीआरआरएमएलाई सशक्त बनाउनुपर्ने समितिको निष्कर्ष",
     "sent_at": "2027-01-01T14:32:12.747455+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2027/01/1064136/",
+    "headline": "रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
+    "sent_at": "2027-01-01T15:02:17.920321+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2089119/public-transport-sectors-annual-profit-is-3-trillion-biggest-problem-is-roads",
+    "headline": "सार्वजनिक यातायात क्षेत्रको वार्षिक नाफा ३ खर्ब, सबैभन्दा ठूलो समस्या सडक",
+    "sent_at": "2027-01-01T15:02:21.702163+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2027/01/01/795955/more-than-280-million-rupees-in-relief-distributed-to-flood-victims-in-bhotekoshi-rasuwa/",
+    "headline": "रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
+    "sent_at": "2027-01-01T15:02:24.702315+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://techpana.com/banks-fighting-cyber-attacks-without-state-support/",
+    "headline": "साइबर आक्रमणसँग बैंक तथा वित्तीय संस्था आफैं जुधिरहेका छन्, खै राज्यको अभिभावकीय भूमिका ?",
+    "sent_at": "2027-01-01T15:02:25.311120+00:00"
   }
 ]
