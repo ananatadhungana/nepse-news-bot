@@ -1,32 +1,5 @@
 [
   {
-    "link": "https://theannapurnaexpress.com/story/69942",
-    "headline": "With sugarcane unsold, Siraha farmers resort to jaggery production",
-    "sent_at": "2026-12-25T11:16:58.559950+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/515177.html",
-    "headline": "४ वाणिज्य बैंकले पुसभित्र साधारणसभा नगर्ने निश्चित: कसले कति दिए लाभांश ?",
-    "sent_at": "2026-12-25T11:16:59.566404+00:00"
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/12/25/startup-loan-scheme-draws-more-than-13000-applications/",
-    "headline": "Startup loan scheme draws more than 13,000 applications",
-    "sent_at": "2026-12-25T11:17:02.566536+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2084420/top-10-listed-companies-that-paid-the-highest-dividends-this-year",
-    "headline": "यो वर्ष सबैभन्दा धेरै लाभांश दिएका सूचीकृत १० कम्पनी",
-    "sent_at": "2026-12-25T11:17:03.447807+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/515158.html",
-    "headline": "एनसेल टेलकोबाट टेक्कोमा रूपान्तरण, प्रविधिले रुपान्तरित हुँदै टेलिकम कम्पनी",
-    "sent_at": "2026-12-25T11:17:07.650505+00:00"
-  },
-  {
     "link": "https://bankingkhabar.com/archives/171716",
     "headline": "बीमा कम्पनीको एजीएम अन्योलमा नयाँ मोड, एनएफआरएस-१७ एक वर्षपछि मात्रै लागू हुने",
     "sent_at": "2026-12-25T11:17:11.502205+00:00"
@@ -7939,5 +7912,31 @@
     "link": "https://clickmandu.com/2027/01/517175.html",
     "headline": "चीनबाट स्टिल रोकिँदा एसियाली राजमार्गका तीन पुल अलपत्र पर्ने जोखिम, भारतबाट आयात सुरु",
     "sent_at": "2027-01-02T02:02:15.635970+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/national/2027/01/02/rs80-billion-in-cooperative-deposits-yet-to-be-returned",
+    "headline": "Rs80 billion in cooperative deposits yet to be returned",
+    "sent_at": "2027-01-02T02:32:05.441290+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234722",
+    "headline": "तोरी खेतीमा बढ्दै आकर्षण",
+    "sent_at": "2027-01-02T02:32:09.349788+00:00"
+  },
+  {
+    "link": "https://bizkhabar.com/270657",
+    "headline": "एसियाली राजमार्गमा ‘आर्क ब्रिज’ निर्माणले लियो गति, पाँच अर्ब ९७ करोड लागत",
+    "sent_at": "2027-01-02T02:32:13.234648+00:00"
+  },
+  {
+    "link": "https://khabarhub.com/2027/02/1064166/",
+    "headline": "मुस्ताङमा हिउँ चितुवाको आक्रमणबाट २५ च्याङ्ग्रा मरे",
+    "sent_at": "2027-01-02T02:32:17.147758+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/517183.html",
+    "headline": "इरानको मिसाइल प्रत्याक्रमणले खाडीमा त्रास, नेपाली श्रमिक र उडान जोखिममा",
+    "sent_at": "2027-01-02T02:32:20.147935+00:00",
+    "dup": true
   }
 ]
