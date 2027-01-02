@@ -1,15 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/blog/405609",
-    "headline": "रसुवा बाढीमा कहाँ चुक्यो पूर्वसूचना प्रणाली?",
-    "sent_at": "2026-12-26T03:32:13.875019+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69947",
-    "headline": "Nepal Imposes Two-Month Prohibitory Orders in Kathmandu, Gives No Specific Reasons",
-    "sent_at": "2026-12-26T04:02:14.508509+00:00"
-  },
-  {
     "link": "https://merolagani.com/NewsDetail.aspx?newsID=134001",
     "headline": "चीनका कारण अटो उद्योगमा चर्काे दबाब : जापानका निसान, होन्डा, टोयोटा मर्जरको चर्चाले शेयर बजारमा उछाल",
     "sent_at": "2026-12-26T04:02:18.496085+00:00"
@@ -7959,6 +7949,18 @@
     "link": "https://clickmandu.com/2027/01/517231.html",
     "headline": "सीमामा तस्करी : ८ महिनामै १ अर्ब ५३ करोडका सामान बरामद",
     "sent_at": "2027-01-02T08:32:27.052457+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2089385/bagmati-government-making-it-easier-to-get-wood-from-private-forests-to-replace-foreign-furniture",
+    "headline": "विदेशी फर्निचर विस्थापन गर्न निजी वनको काठ सहज बनाउँदै बागमती सरकार",
+    "sent_at": "2027-01-02T09:01:54.259017+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2089374/embassy-urges-nepalis-in-israel-to-stay-in-safe-shelters-not-travel",
+    "headline": "इजरायलमा रहेका नेपालीलाई दूतावासको आग्रह- सुरक्षित आश्रयस्थलमा बस्नू, यात्रा नगर्नू",
+    "sent_at": "2027-01-02T09:01:54.259045+00:00",
     "dup": true
   }
 ]
