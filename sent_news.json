@@ -1,25 +1,5 @@
 [
   {
-    "link": "https://clickmandu.com/2026/12/515168.html",
-    "headline": "भारतमा महँगी गहिरिएपछि आरबीआईले ब्याजदर थप बढाउने आकलन, ऋणीमाथि भार पर्न सक्ने",
-    "sent_at": "2026-12-25T10:32:30.107784+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/614173/bodies-of-23-people-killed-in-bhotekoshi-flood-handed-over-to-families",
-    "headline": "भोटेकोशी बाढीमा मृत्यु भएका २३ जनाको शव परिवारलाई बुझाइयो",
-    "sent_at": "2026-12-25T10:32:34.039763+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/25/793748/185-billion-rupees-are-being-spent-annually-to-educate-nepali-students-abroad-binod-chaudhary/",
-    "headline": "नेपाली विद्यार्थी विदेशमा पढाउन वार्षिक १८५ अर्ब खर्च भइरहेको छ :  विनोद चौधरी",
-    "sent_at": "2026-12-25T10:32:38.015048+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261225163223.html",
-    "headline": "सडक र सुरुङमार्गमा चिनियाँ सरकारी कम्पनीको धेरै चासो, कस्तो छ सीएफएचईसीको अनुभव?",
-    "sent_at": "2026-12-25T10:58:05.096892+00:00"
-  },
-  {
     "link": "https://www.ratopati.com/story/614176/some-ordinances-presented-in-the-house-of-representatives-contain-provisions-that-violate-the-constitution-and-the-law",
     "headline": "प्रतिनिधि सभामा प्रस्तुत केही अध्यादेशमा संविधान र कानुनविपरीतका प्रावधान",
     "sent_at": "2026-12-25T10:58:08.984233+00:00"
@@ -7936,5 +7916,26 @@
     "link": "https://gorkhapatraonline.com/news/234697",
     "headline": "मोबाइल फोन चलाए झैँ सजिलो ई भोटिङ",
     "sent_at": "2027-01-02T00:32:08.459412+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134251",
+    "headline": "सातामा साढे १ प्रतिशतभन्दा बढी घट्याे नेप्से, कुन उपसमूहकाे परिसूचक कति बढ्याे? कति घट्याे?",
+    "sent_at": "2027-01-02T01:02:17.121447+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134235",
+    "headline": "साताभर सुनको मूल्यमा सामान्य उतारचढाव, कतिमा हुँदैछ कारोबार ?",
+    "sent_at": "2027-01-02T01:02:21.010400+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234704",
+    "headline": "नेपाल बैङ्कले ल्यायो चालिसबर्से घर कर्जा",
+    "sent_at": "2027-01-02T01:02:24.010602+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90513",
+    "headline": "Gold seizures mount, smuggling persists",
+    "sent_at": "2027-01-02T01:02:25.542262+00:00"
   }
 ]
