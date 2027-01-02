@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://bizmandu.com/content/20261225174449.html",
-    "headline": "सरकारले वीरगंजमा गर्‍यो सीप तथा रोजगार मेला, ३० भन्दा बढी विषयमा निःशुल्क तालिम",
-    "sent_at": "2026-12-25T12:02:02.827492+00:00"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2084557/rights-shares-can-also-be-traded-in-the-secondary-market",
-    "headline": "हकप्रद सेयर निस्सा पनि दोस्रो बजारमा कारोबार गर्न मिल्ने",
-    "sent_at": "2026-12-25T12:02:06.610715+00:00"
-  },
-  {
-    "link": "https://arthadabali.com/2026/12/25/97539",
-    "headline": "विद्युतीय सार्वजनिक यातायातमा नयाँ ब्रान्ड, गोल्डेन ड्र्यागनका चार मोडल नेपालमा",
-    "sent_at": "2026-12-25T12:02:09.610886+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://baahrakhari.com/detail/511264",
-    "headline": "पश्चिम एसियाको तनावले रोकेन नेपालीलाई, ७७.५ प्रतिशतको रोजाइमा पाँच देश",
-    "sent_at": "2026-12-25T12:02:10.202464+00:00"
-  },
-  {
-    "link": "https://nepalkhabar.com/economy/294765-2026-12-25-12-2-40",
-    "headline": "नेपालमा बनेका डेटा सेन्टरले खपत गर्छन् १० मेगावाट बिजुली, ९० प्रतिशत भरिँदा नयाँ पूर्वाधार अपरिहार्य",
-    "sent_at": "2026-12-25T12:31:54.521518+00:00"
-  },
-  {
     "link": "https://gorkhapatraonline.com/news/233977",
     "headline": "गहुँको सिजनमा डिएपी मल नपाएको कृषकको गुनासो",
     "sent_at": "2026-12-25T12:31:58.825242+00:00"
@@ -7938,5 +7912,33 @@
     "headline": "सडक विस्तारको कामले धनगढीमा आज सात घण्टा विद्युत् कटौती",
     "sent_at": "2027-01-02T03:16:40.955477+00:00",
     "dup": true
+  },
+  {
+    "link": "https://nepalkhabar.com/economy/295320-2027-1-2-3-19-32",
+    "headline": "कालीमाटीमा घट्यो आलुको भाउ",
+    "sent_at": "2027-01-02T03:31:53.388224+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314820",
+    "headline": "यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
+    "sent_at": "2027-01-02T03:31:53.388241+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/234731",
+    "headline": "करोडौँ लगानीको बसपार्क अलपत्र",
+    "sent_at": "2027-01-02T03:31:54.179537+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615769/this-is-the-wholesale-price-of-vegetables-and-fruits-today",
+    "headline": "यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
+    "sent_at": "2027-01-02T03:31:57.179665+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.gorkhapatraonline.com/news/234725",
+    "headline": "काठको लगत पुनः लिइने",
+    "sent_at": "2027-01-02T03:31:57.968786+00:00"
   }
 ]
