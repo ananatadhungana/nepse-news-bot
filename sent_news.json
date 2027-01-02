@@ -1,37 +1,5 @@
 [
   {
-    "link": "https://nepalpress.com/2026/12/26/793906/police-say-curfew-in-kathmandu-is-routine-curfew-will-be-extended-again-after-two-months/",
-    "headline": "प्रहरी भन्छ–काठमाडौँमा निषेधाज्ञा नियमित कार्य, दुई महिनापछि फेरि निषेधाज्ञा थपिन्छ",
-    "sent_at": "2026-12-26T04:02:21.496266+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/26/ipo-logjam-keeps-rs71-billion-out-of-the-market",
-    "headline": "IPO logjam keeps Rs71 billion out of the market",
-    "sent_at": "2026-12-26T04:32:09.728110+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/314368",
-    "headline": "पोखराका तीन वडामा व्यावसायिक सुन्तला खेती, यसवर्ष ११ करोडको कारोबार लक्ष्य",
-    "sent_at": "2026-12-26T04:32:13.326996+00:00"
-  },
-  {
-    "link": "https://peoplesreview.com.np/2026/12/26/high-number-of-holidays-disrupts-public-services/",
-    "headline": "High number of holidays disrupts public services",
-    "sent_at": "2026-12-26T05:02:15.984193+00:00"
-  },
-  {
-    "link": "https://khabarhub.com/2026/26/1061973/",
-    "headline": "वनका झाडीबाट बन्छ मल, नारायणगढ हुँदै काठमाडौँसम्म बजार विस्तार (तस्बिर)",
-    "sent_at": "2026-12-26T05:02:19.818630+00:00"
-  },
-  {
-    "link": "http://english.ratopati.com/story/92196/target-of-110-million-rupees-orange-turnover-in-three-wards-of-pokhara-but-concern-about-disease-in-orchards",
-    "headline": "Pokhara Metropolitan City Targets Rs 11 Crore Orange Sales",
-    "sent_at": "2026-12-26T05:02:22.818786+00:00",
-    "dup": true
-  },
-  {
     "link": "https://bizkhabar.com/270234",
     "headline": "सन् २०२६ मा सुन, चाँदी र सेयरको खोजी सबैभन्दा बढी, सुरक्षित लगानीप्रति विश्वव्यापी चासो",
     "sent_at": "2026-12-26T05:02:23.396785+00:00"
@@ -7962,5 +7930,38 @@
     "link": "https://www.setopati.com/kinmel/tourism/406221",
     "headline": "वायुसेवा निगमको सञ्चालक समितिमा कार्की र पाण्डे नियुक्त",
     "sent_at": "2027-01-02T09:16:43.283085+00:00"
+  },
+  {
+    "link": "https://nepalpress.com/2027/01/02/796144/for-the-first-time-in-the-history-of-the-far-west-an-inclusive-and-balanced-budget-has-been-presented-minister-malla/",
+    "headline": "सुदूरपश्चिमको इतिहासमै पहिलो पटक समावेशी र सन्तुलित बजेट आयो : मन्त्री मल्ल",
+    "sent_at": "2027-01-02T09:31:52.289181+00:00"
+  },
+  {
+    "link": "https://baahrakhari.com/detail/512087",
+    "headline": "यूएईमा रहेका नेपालीलाई सतर्क रहन आग्रह, अफवाह नफैलाउन राजदूतावासको अनुरोध",
+    "sent_at": "2027-01-02T09:31:56.041048+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615852/twelve-people-including-a-nepali-injured-as-missile-debris-falls-on-dubais-nad-al-sheba",
+    "headline": "दुबईको नाद अल सेबामा क्षेप्यास्त्रको अवशेष खस्दा नेपालीसहित १२ जना घाइते",
+    "sent_at": "2027-01-02T09:31:59.041214+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92607/twelve-people-including-a-nepali-injured-as-missile-debris-falls-on-dubais-nad-al-sheba",
+    "headline": "12 Injured in Dubai After Air Defense System Debris Falls",
+    "sent_at": "2027-01-02T09:31:59.041245+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://kathmandupress.com/detail/132966",
+    "headline": "दुबईमा क्षेप्यास्त्रको अवशेष खस्दा भारतीय नागरिकको मृत्यु, नेपालीसहित १२ घाइते",
+    "sent_at": "2027-01-02T09:31:59.041250+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/517240.html",
+    "headline": "मध्यपूर्व युद्ध: नेपालीलाई उद्धार र स्वदेश फिर्तीको तयारी गर्न ओलीको आग्रह",
+    "sent_at": "2027-01-02T09:31:59.934127+00:00"
   }
 ]
