@@ -1,30 +1,5 @@
 [
   {
-    "link": "https://www.onlinekhabar.com/2026/12/2084528/proposal-to-eliminate-visa-requirements-for-non-resident-nepalis-to-enter-and-reside-in-nepal",
-    "headline": "गैरआवासीय नेपालीलाई नेपाल आउन र नेपालमा बस्न भिसा नचाहिने व्यवस्था प्रस्ताव",
-    "sent_at": "2026-12-25T11:46:49.535590+00:00"
-  },
-  {
-    "link": "https://bizmandu.com/content/20261225170945.html",
-    "headline": "अधिकांश नेपाली भान्सामा पाक्छ विदेशी आलु, भारत र बंगलादेशबाट आयात बढ्दो",
-    "sent_at": "2026-12-25T11:46:53.454888+00:00"
-  },
-  {
-    "link": "https://bankingkhabar.com/archives/171709",
-    "headline": "सम्पत्ति शुद्धीकरण र बैंकिङ कसुरमा जबरासहित ९ जनाविरुद्ध मुद्दा चलाउन सिफारिस",
-    "sent_at": "2026-12-25T11:46:57.469608+00:00"
-  },
-  {
-    "link": "https://himalpress.com/2026/12/25/significant-increase-construction-sector-costs-first-quarter/",
-    "headline": "पहिलो त्रैमासमा निर्माण क्षेत्रको लागतमा उल्लेख्य वृद्धि",
-    "sent_at": "2026-12-25T11:47:01.397059+00:00"
-  },
-  {
-    "link": "https://nepalipaisa.com/news-detail/97611",
-    "headline": "यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
-    "sent_at": "2026-12-25T12:01:59.294876+00:00"
-  },
-  {
     "link": "https://bizmandu.com/content/20261225174449.html",
     "headline": "सरकारले वीरगंजमा गर्‍यो सीप तथा रोजगार मेला, ३० भन्दा बढी विषयमा निःशुल्क तालिम",
     "sent_at": "2026-12-25T12:02:02.827492+00:00"
@@ -7936,5 +7911,32 @@
     "link": "https://arthadabali.com/2027/01/02/97850",
     "headline": "अमेरिकी डलर, कतारी रियालदेखि कुवेती दिनारसम्मकाे विनिमयदर कति हाेला आज ?",
     "sent_at": "2027-01-02T02:57:46.709730+00:00"
+  },
+  {
+    "link": "https://merolagani.com/NewsDetail.aspx?newsID=134249",
+    "headline": "शेयर बजारका विश्व चर्चित पाँच पुरस्कार र सम्मान",
+    "sent_at": "2027-01-02T03:16:30.475871+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2027/01/02/97852",
+    "headline": "कालीमाटीमा आज कुन तरकारीको भाउ कति ? हेर्नुहोस् फलफूलदेखि तरकारीसम्मको मूल्यसूची",
+    "sent_at": "2027-01-02T03:16:34.109470+00:00"
+  },
+  {
+    "link": "https://arthadabali.com/2027/01/02/97851",
+    "headline": "एसियाली राजमार्ग : आर्क ब्रिज निर्माणकाे भाैतिक प्रगति ४० प्रतिशत मात्रै, म्याद सकिन एक महिना बाँकी",
+    "sent_at": "2027-01-02T03:16:37.109614+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://onlinetvnepal.com/2027/01/225841/",
+    "headline": "आज शनिबार विद्युत आपूर्ति अवरुद्ध हुने",
+    "sent_at": "2027-01-02T03:16:37.955343+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615770/seven-hour-power-outage-in-dhangadhi-today-due-to-road-expansion-work",
+    "headline": "सडक विस्तारको कामले धनगढीमा आज सात घण्टा विद्युत् कटौती",
+    "sent_at": "2027-01-02T03:16:40.955477+00:00",
+    "dup": true
   }
 ]
