@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://arthasarokar.com/2026/12/the-government-has-ensured-a-resource-of-2-5-trillion-rupees-for-post-flood-reconstruction-and-rehabilitation.html",
-    "headline": "सरकारद्वारा बाढीपछिको पुनर्निर्माण र पुनःस्थापनाका लागि साढे २ खर्ब रुपैयाँको स्रोत सुनिश्चित",
-    "sent_at": "2026-12-25T10:02:30.291273+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/25/793614/growing-cyber-risks-from-account-hacks-to-financial-fraud-what-to-do-for-security/",
-    "headline": "बढ्दो साइबर जोखिम: अकाउन्ट ह्याकदेखि आर्थिक ठगीसम्म, सुरक्षाका लागि के गर्ने?",
-    "sent_at": "2026-12-25T10:02:31.122789+00:00"
-  },
-  {
-    "link": "https://clickmandu.com/2026/12/514983.html",
-    "headline": "खेतीयोग्य जमिन २० प्रतिशतले मासिँदा पनि कोशीमा धान उत्पादन बढ्यो",
-    "sent_at": "2026-12-25T10:32:18.194827+00:00"
-  },
-  {
-    "link": "https://onlinetvnepal.com/2026/12/225017/",
-    "headline": "एनसेल बिजनेस आईसीटी अवार्ड २०२६ बाट सम्मानित, नेपाली व्यवसायहरुको डिजिटल रूपान्तरणमा योगदानको कदर",
-    "sent_at": "2026-12-25T10:32:22.212290+00:00"
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/314329",
-    "headline": "प्रसारणलाइनमा ८० प्रतिशत रुख काट्ने काम सकियो",
-    "sent_at": "2026-12-25T10:32:26.172545+00:00"
-  },
-  {
     "link": "https://clickmandu.com/2026/12/515168.html",
     "headline": "भारतमा महँगी गहिरिएपछि आरबीआईले ब्याजदर थप बढाउने आकलन, ऋणीमाथि भार पर्न सक्ने",
     "sent_at": "2026-12-25T10:32:30.107784+00:00"
@@ -7935,5 +7909,32 @@
     "headline": "Govt steps up to revive sick industries",
     "sent_at": "2027-01-02T00:02:05.447546+00:00",
     "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234699",
+    "headline": "स्थापना गरिँदै पूर्वाधार न्यायाधिकरण",
+    "sent_at": "2027-01-02T00:32:00.936052+00:00"
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234698",
+    "headline": "पर्यटक आगमन हालसम्मकै उच्च",
+    "sent_at": "2027-01-02T00:32:03.936218+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://baahrakhari.com/detail/512042",
+    "headline": "अमेरिका र इजरायलद्वारा इरानमाथि आक्रमण, तेहरानसहित विभिन्न सहरमा विस्फोट",
+    "sent_at": "2027-01-02T00:32:04.678425+00:00"
+  },
+  {
+    "link": "https://bizmandu.com/content/20270102060354.html",
+    "headline": "नयाँ वर्षमा इरानमा अमेरिका र इजराइलको फेरि आक्रमण, मुख्य निशाना सर्वोच्च नेता",
+    "sent_at": "2027-01-02T00:32:07.678582+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://gorkhapatraonline.com/news/234697",
+    "headline": "मोबाइल फोन चलाए झैँ सजिलो ई भोटिङ",
+    "sent_at": "2027-01-02T00:32:08.459412+00:00"
   }
 ]
