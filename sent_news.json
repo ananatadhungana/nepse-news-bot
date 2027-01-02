@@ -1,31 +1,5 @@
 [
   {
-    "link": "https://www.setopati.com/kinmel/economy/405666",
-    "headline": "विकास विकेन्द्रीकरण नभए काठमाडौंमा थेग्न नसक्ने भार थपिन्छ: गुणाकर भट्ट",
-    "sent_at": "2026-12-25T10:58:20.967165+00:00"
-  },
-  {
-    "link": "https://bizkhabar.com/270206",
-    "headline": "सेबोन अध्यक्ष भट्ट र कम्पनी संचालकको मिलेमतोमा ‘साहस’मा इन्साईडर ट्रेडिङ, अब कसले गर्छ कारबाही ?",
-    "sent_at": "2026-12-25T10:58:24.925197+00:00"
-  },
-  {
-    "link": "http://ictsamachar.com//story/100008133",
-    "headline": "नाइमाको दोस्रो साधारण सभा सम्पन्न, २०२७ मा एक्स्पोदेखि सडक सुरक्षा अभियानसम्म",
-    "sent_at": "2026-12-25T11:16:50.720522+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69944",
-    "headline": "Faded signs, growing risks: Dhading highway needs urgent repairs",
-    "sent_at": "2026-12-25T11:16:51.709249+00:00"
-  },
-  {
-    "link": "https://theannapurnaexpress.com/story/69943",
-    "headline": "Municipal folly in Manma Kalikot: A road dug away, a market left to suffer",
-    "sent_at": "2026-12-25T11:16:55.559782+00:00"
-  },
-  {
     "link": "https://theannapurnaexpress.com/story/69942",
     "headline": "With sugarcane unsold, Siraha farmers resort to jaggery production",
     "sent_at": "2026-12-25T11:16:58.559950+00:00",
@@ -7938,5 +7912,32 @@
     "link": "https://www.setopati.com/kinmel/banking/406202",
     "headline": "डलरको भाउ बढ्यो, युरो र पाउण्ड घटे",
     "sent_at": "2027-01-02T01:46:29.150582+00:00"
+  },
+  {
+    "link": "https://kathmandupost.com/money/2027/01/02/nepal-draws-record-tourists-despite-a-turbulent-year",
+    "headline": "Nepal draws record tourists despite a turbulent year",
+    "sent_at": "2027-01-02T02:02:07.496943+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90529",
+    "headline": "Lapsi processing keeps farmers busy",
+    "sent_at": "2027-01-02T02:02:08.180124+00:00"
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/517179.html",
+    "headline": "ठेकेदारको लापरबाहीले अलपत्र सडक अब सरकार आफैँले बनाउने, असारअघि सक्ने लक्ष्य",
+    "sent_at": "2027-01-02T02:02:11.952460+00:00"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2089185/iran-launches-operation-fatah-al-mubin-against-the-us-and-israel",
+    "headline": "इरानले थाल्यो अपरेसन फतह अल-मोबिन : इजरायलमा मिसाइल वर्षा, दुबईमा विस्फोट र साउदीमा उच्च सतर्कता",
+    "sent_at": "2027-01-02T02:02:14.952628+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://clickmandu.com/2027/01/517175.html",
+    "headline": "चीनबाट स्टिल रोकिँदा एसियाली राजमार्गका तीन पुल अलपत्र पर्ने जोखिम, भारतबाट आयात सुरु",
+    "sent_at": "2027-01-02T02:02:15.635970+00:00"
   }
 ]
