@@ -1,64 +1,5 @@
 [
   {
-    "link": "https://baahrakhari.com/detail/511277",
-    "headline": "भैँसे–लामीडाँडा सडकखण्ड नौ दिनसम्म  दैनिक चार घण्टा बन्द",
-    "sent_at": "2026-12-25T15:02:08.781411+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/234384/",
-    "headline": "आईपीओ ल्याउन लागेको आशुतोष इनर्जीको प्रतिसेयर आम्दानी कति ?, कस्तो छ वित्तीय विवरण ?",
-    "sent_at": "2026-12-25T15:02:13.841727+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/govt-proposes-visa-free-entry-and-stay-in-nepal-for-non-resident-nepalis-76-88.html",
-    "headline": "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
-    "sent_at": "2026-12-25T15:02:16.841872+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://www.thahakhabar.com/detail/314349",
-    "headline": "गृहमन्त्री पोखरामा, गुरुङ सङ्ग्रहालय अवलोकन",
-    "sent_at": "2026-12-25T15:02:17.739388+00:00"
-  },
-  {
-    "link": "https://kathmandupost.com/money/2026/12/25/shares-change-hands-before-the-ipo-rules-fall-short",
-    "headline": "Shares change hands before the IPO, rules fall short",
-    "sent_at": "2026-12-25T15:32:09.083147+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://bizmandu.com/content/20261225211140.html",
-    "headline": "फाइभजी विस्तारको तयारी, तर फ्रिक्वेन्सी र लगानीको गाँठो फुक्न बाँकी",
-    "sent_at": "2026-12-25T15:32:10.021014+00:00"
-  },
-  {
-    "link": "https://www.ratopati.com/story/614227/10-news-at-10-crisis-of-trust-between-ravi-and-balen-justice-stopped-complaints-of-high-prices-in-the-kitchen",
-    "headline": "१० बजे १० समाचार : रवि–बालेनबिच विश्वासको सङ्कट, रोकियो न्याय, भान्सामा महँगीको राप",
-    "sent_at": "2026-12-25T16:16:50.870031+00:00",
-    "dup": true
-  },
-  {
-    "link": "https://himalpress.com/2026/12/25/changing-dimensions-nepali-agricultural-entrepreneurship/",
-    "headline": "नेपाली कृषि उद्यमशीलताको बदलिँदो आयाम",
-    "sent_at": "2026-12-25T16:16:51.855777+00:00"
-  },
-  {
-    "link": "https://risingnepaldaily.com/news/90226",
-    "headline": "Street festival in Pokahra to greet English New Year, target to bring in 500,000 tourists",
-    "sent_at": "2026-12-25T16:16:56.304939+00:00"
-  },
-  {
-    "link": "https://bizpati.com/2026/12/234399/",
-    "headline": "स्वदेशमै रोजगारी सिर्जना गर्न सीप, उद्यमशीलता र उत्पादन वृद्धिलाई जोड्नुपर्छ : अध्यक्ष श्रेष्ठ",
-    "sent_at": "2026-12-25T17:02:26.987053+00:00"
-  },
-  {
-    "link": "https://gorkhapatraonline.com/news/233988",
-    "headline": "भैरहवा–बैंकक सिधा उडानका लागि पहल गरिने",
-    "sent_at": "2026-12-25T18:02:03.865754+00:00",
-    "dup": true
-  },
-  {
     "link": "https://risingnepaldaily.com/news/90229",
     "headline": "CIB concludes Rs 246M DDC fraud probe",
     "sent_at": "2026-12-26T00:31:56.263637+00:00",
@@ -7947,5 +7888,69 @@
     "link": "https://clickmandu.com/2027/01/517194.html",
     "headline": "आजदेखि काठमाडौंमा एनआरएनएको ग्लोबल कन्भेन्स सुरु हुँदै",
     "sent_at": "2027-01-02T06:02:11.983936+00:00"
+  },
+  {
+    "link": "https://newbusinessage.com/story/51199/",
+    "headline": "US, Israeli Strikes Rekindle Iran War",
+    "sent_at": "2027-01-02T06:32:07.743971+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://nepalipaisa.com/news-detail/97685",
+    "headline": "राष्ट्रपति ट्रम्पद्वारा इरानका सर्वोच्च नेता मारिएको सङ्केत    ",
+    "sent_at": "2027-01-02T06:32:07.743994+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2089294/iranian-military-to-stop-tankers-at-oil-terminals-in-persian-gulf-and-gulf-of-oman",
+    "headline": "इरानी सेनाले पर्सियन खाडी र ओमानको खाडीका तेल टर्मिनलमा ट्याङ्कर रोक्ने",
+    "sent_at": "2027-01-02T06:32:07.744001+00:00",
+    "dup": true
+  },
+  {
+    "link": "http://english.ratopati.com/story/92595/iran-fires-new-missile-at-israel-sirens-sound-in-jerusalem",
+    "headline": "Iran Launches Missile Strikes, Israel Experiences Sirens",
+    "sent_at": "2027-01-02T06:32:07.744006+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2027/01/2089291/saudi-arabia-urges-qatar-and-pakistan-to-mediate-tehran-visit-of-foreign-ministers-of-5-countries-uncertain",
+    "headline": "साउदीले गर्‍यो कतार र पाकिस्तानलाई मध्यस्थता थाल्न आग्रह, ५ देशका विदेशमन्त्रीको तेहरान भ्रमण अनिश्चित",
+    "sent_at": "2027-01-02T06:32:08.650251+00:00"
+  },
+  {
+    "link": "https://techpana.com/qatar-airways-flight-status-warning/",
+    "headline": "मध्यपूर्वमा तनाव चर्किएपछि कतार एयरवेजको आग्रह- ‘उडानको अवस्था बुझेर मात्र विमानस्थल जानू’",
+    "sent_at": "2027-01-02T06:32:11.650382+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://khabarhub.com/2027/02/1064255/",
+    "headline": "दूरसञ्चार प्रविधिमा रूपान्तरणकारी काम हुँदैछ : मन्त्री तिमिल्सिना",
+    "sent_at": "2027-01-02T06:32:12.306191+00:00"
+  },
+  {
+    "link": "https://myrepublica.com/news/iran-security-chief-calls-for-national-unity-after-renewed-us-israeli-strik-64-34.html",
+    "headline": "Iran security chief calls for national unity after renewed US-Israeli strikes",
+    "sent_at": "2027-01-02T06:32:15.306326+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://kathmandupress.com/detail/132962",
+    "headline": "अमेरिकी–इजरायली आक्रमणमा इरानी नेता सइद जलीली मारिएको दाबी, सर्वोच्च नेता खामेनीको अवस्थाबारे अन्योल",
+    "sent_at": "2027-01-02T06:32:15.306351+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.com/news/iran-warns-tankers-prohibited-from-gulf-oil-terminals-41-68.html",
+    "headline": "Iran warns tankers 'prohibited' from Gulf oil terminals",
+    "sent_at": "2027-01-02T06:32:15.306357+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://www.thahakhabar.com/detail/314827",
+    "headline": "दूरसञ्चार प्रविधिमा रूपान्तरणकारी काम हुँदैछ : मन्त्री तिमिल्सिना",
+    "sent_at": "2027-01-02T06:32:15.306362+00:00",
+    "dup": true
   }
 ]
