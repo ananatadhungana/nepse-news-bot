@@ -1,20 +1,5 @@
 [
   {
-    "link": "https://gorkhapatraonline.com/news/233977",
-    "headline": "गहुँको सिजनमा डिएपी मल नपाएको कृषकको गुनासो",
-    "sent_at": "2026-12-25T12:31:58.825242+00:00"
-  },
-  {
-    "link": "https://nepalpress.com/2026/12/25/793826/new-bldc-chimney-with-modern-technology-now-available-in-kent-brand/",
-    "headline": "आधुनिक प्रविधियुक्त नयाँ बीएलडीसी चिम्नी अब केन्ट ब्रान्डमा",
-    "sent_at": "2026-12-25T12:32:02.658898+00:00"
-  },
-  {
-    "link": "https://myrepublica.nagariknetwork.com/news/palun-khola-hydropower-calls-agm-to-approve-20-percent-ipo-proposal-25-19.html",
-    "headline": "Palun Khola Hydropower calls AGM to approve 20 percent IPO proposal",
-    "sent_at": "2026-12-25T12:32:07.607156+00:00"
-  },
-  {
     "link": "https://bizmandu.com/content/20261225180515.html",
     "headline": "घर बनाउने सपना देख्नेलाई बैंकहरुको दरिलो साथ, सस्तो कर्जा स्किम ल्याउने होडबाजी",
     "sent_at": "2026-12-25T12:32:12.174140+00:00"
@@ -7940,5 +7925,21 @@
     "link": "https://www.gorkhapatraonline.com/news/234725",
     "headline": "काठको लगत पुनः लिइने",
     "sent_at": "2027-01-02T03:31:57.968786+00:00"
+  },
+  {
+    "link": "https://www.ratopati.com/story/615776/butar-chumkhola-bridge-under-construction-for-12-years-work-in-full-swing-after-contract-termination-photos",
+    "headline": "१२ वर्षदेखि निर्माणाधीन बुटार-चुमखोला पुल : ठेक्का तोडेपछि काम धमाधम (तस्बिरहरू)",
+    "sent_at": "2027-01-02T04:02:00.079773+00:00"
+  },
+  {
+    "link": "http://english.ratopati.com/story/92579/butar-chumkhola-bridge-under-construction-for-12-years-work-in-full-swing-after-contract-termination-photos",
+    "headline": "Motorable Bridge Construction Gains Momentum Over Trishuli River",
+    "sent_at": "2027-01-02T04:02:03.079951+00:00",
+    "dup": true
+  },
+  {
+    "link": "https://myrepublica.com/news/empty-villages-idle-infrastructure-the-cost-of-migration-85-39.html",
+    "headline": "Empty villages, idle infrastructure: The cost of migration",
+    "sent_at": "2027-01-02T04:02:03.613291+00:00"
   }
 ]
