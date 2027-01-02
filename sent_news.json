@@ -1,10 +1,5 @@
 [
   {
-    "link": "https://bizpati.com/2026/12/234356/",
-    "headline": "सिद्धार्थ बैंकले पूरा गर्‍यो २४ वर्ष, वार्षिकोत्सवमा ४५० जनाद्वारा रक्तदान",
-    "sent_at": "2026-12-25T10:02:27.291115+00:00"
-  },
-  {
     "link": "https://arthasarokar.com/2026/12/the-government-has-ensured-a-resource-of-2-5-trillion-rupees-for-post-flood-reconstruction-and-rehabilitation.html",
     "headline": "सरकारद्वारा बाढीपछिको पुनर्निर्माण र पुनःस्थापनाका लागि साढे २ खर्ब रुपैयाँको स्रोत सुनिश्चित",
     "sent_at": "2026-12-25T10:02:30.291273+00:00",
@@ -7934,5 +7929,11 @@
     "link": "https://bizmandu.com/content/20270101220810.html",
     "headline": "‘एनएफएलको पहिलो सिजनमै धेरै क्लब ब्रेक इभनमा पुग्छन्, आम्दानीका आधार धेरै छन्’",
     "sent_at": "2027-01-01T16:32:15.037405+00:00"
+  },
+  {
+    "link": "https://risingnepaldaily.com/news/90512",
+    "headline": "Govt steps up to revive sick industries",
+    "sent_at": "2027-01-02T00:02:05.447546+00:00",
+    "dup": true
   }
 ]
